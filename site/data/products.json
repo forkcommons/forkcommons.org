@@ -958,6 +958,12 @@
       "line": "The app that became PatentForge.",
       "repo": "https://github.com/scottconverse/patent-analyzer-app",
       "site": "https://scottconverse.github.io/patent-analyzer-app/"
+    },
+    {
+      "name": "PatentForge Cloud (legacy)",
+      "line": "The first, self-hosted web version of PatentForge.",
+      "repo": "https://github.com/scottconverse/patentforge-cloud-legacy",
+      "site": "https://scottconverse.github.io/patentforge-cloud-legacy/"
     }
   ]
 }
