@@ -298,7 +298,7 @@
       "program": "local-news",
       "line": "A civic newsroom you run yourself: a public paper in front, an editor desk behind it.",
       "status": "live",
-      "version": "0.8.1",
+      "version": "0.8.3",
       "repo": "https://github.com/scottconverse/TownReporter",
       "live": "https://townreporter.org",
       "liveLabel": "townreporter.org",
@@ -342,6 +342,7 @@
       "program": "local-news",
       "line": "An agent skill that reports across a town's whole civic landscape.",
       "status": "released",
+      "version": "2.6.0",
       "repo": "https://github.com/scottconverse/civic-scanner",
       "site": "https://scottconverse.github.io/civic-scanner/"
     },
@@ -358,6 +359,7 @@
       "program": "local-news",
       "line": "A desktop app that turns city hall's public records into community news.",
       "status": "released",
+      "version": "1.0",
       "repo": "https://github.com/scottconverse/civic-transparency-toolkit",
       "site": "https://scottconverse.github.io/civic-transparency-toolkit/"
     },
@@ -374,7 +376,7 @@
       "program": "public-media",
       "line": "A station in a box: scheduling, playout, recording, captions and a resident portal.",
       "status": "beta",
-      "version": "1.0.0-rc.10",
+      "version": "1.0.0-rc.11",
       "repo": "https://github.com/scottconverse/civiccast",
       "site": "https://scottconverse.github.io/civiccast/",
       "localAI": "Offline captions with Whistle and Whisper, summaries through Ollama"
@@ -442,6 +444,7 @@
       "program": "makers",
       "line": "Clean-room, printable screw threads and hardware for OpenSCAD.",
       "status": "released",
+      "version": "0.6.0",
       "repo": "https://github.com/scottconverse/tq-threads",
       "site": "https://scottconverse.github.io/tq-threads/"
     },
@@ -450,6 +453,7 @@
       "program": "makers",
       "line": "Printability analysis and printer management engine in Rust.",
       "status": "preview",
+      "version": "0.6.2",
       "repo": "https://github.com/scottconverse/PrintProof3D",
       "site": "https://scottconverse.github.io/PrintProof3D/"
     },
@@ -470,9 +474,19 @@
       "program": "everyday",
       "line": "A native desktop app for patent work: feasibility, claims, compliance and a full application draft, kept on your machine.",
       "status": "released",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "repo": "https://github.com/scottconverse/patent-forge-lite",
       "site": "https://scottconverse.github.io/patent-forge-lite/"
+    },
+    {
+      "name": "PatentForge Prompts",
+      "alsoIn": ["makers"],
+      "program": "everyday",
+      "line": "Six prompts you paste into Claude or Gemini for a patent feasibility analysis. Nothing to install.",
+      "status": "released",
+      "version": "1.2.0",
+      "repo": "https://github.com/scottconverse/patentforge-prompts",
+      "site": "https://scottconverse.github.io/patentforge-prompts/"
     },
     {
       "name": "Local AI Control Center",
@@ -642,6 +656,7 @@
       "name": "VerdictLite",
       "line": "Makes the coding agent run the checks before it stops.",
       "status": "released",
+      "version": "0.1.16",
       "repo": "https://github.com/scottconverse/verdictlite",
       "site": "https://scottconverse.github.io/verdictlite/"
     },
@@ -680,6 +695,7 @@
       "name": "tampercheck",
       "line": "Reports whether a change weakened the project's own tests.",
       "status": "released",
+      "version": "0.1.1",
       "repo": "https://github.com/scottconverse/tampercheck",
       "site": "https://scottconverse.github.io/tampercheck/"
     },
@@ -694,15 +710,47 @@
       "name": "dev-rigor-stack-lite",
       "line": "The current home of the gate, proof and audit skills.",
       "status": "released",
+      "version": "0.7.0",
       "repo": "https://github.com/scottconverse/dev-rigor-stack-lite",
       "site": "https://scottconverse.github.io/dev-rigor-stack-lite/"
+    },
+    {
+      "name": "Codex Audit Skills",
+      "line": "Evidence-first audits for Codex: a quick audit, a full audit and the five-role team audit.",
+      "status": "released",
+      "repo": "https://github.com/scottconverse/codex-audit-skills",
+      "site": "https://scottconverse.github.io/codex-audit-skills/"
+    },
+    {
+      "name": "ScottDevSkills",
+      "line": "A Codex plugin for audits, interface walkthroughs, pipeline runs and prompt checks.",
+      "status": "beta",
+      "version": "0.1b",
+      "repo": "https://github.com/scottconverse/scottdevskills-suite",
+      "site": "https://scottconverse.github.io/scottdevskills-suite/"
     },
     {
       "name": "claude-hook-kit",
       "line": "Thirteen per-project Claude Code hooks that stop stalls, drift and unsupported claims.",
       "status": "released",
+      "version": "1.0.0",
       "repo": "https://github.com/scottconverse/claude-hook-kit",
       "site": "https://scottconverse.github.io/claude-hook-kit/"
+    },
+    {
+      "name": "claude-code-efficiency",
+      "line": "A Claude Code skill for long, costly sessions, with no hidden hooks or analytics.",
+      "status": "released",
+      "repo": "https://github.com/scottconverse/claude-code-efficiency",
+      "site": "https://scottconverse.github.io/claude-code-efficiency/"
+    },
+    {
+      "name": "claude-code-handoff-cowork",
+      "line": "Christopher Chadwick's session handoff hooks, packaged for the Claude desktop app and Windows.",
+      "status": "released",
+      "version": "0.1.0",
+      "repo": "https://github.com/scottconverse/claude-code-handoff-cowork",
+      "site": "https://scottconverse.github.io/claude-code-handoff-cowork/"
     },
     {
       "name": "Codex Hook Kit",
@@ -733,6 +781,7 @@
       "name": "AgentSuiteLocal",
       "line": "AgentSuite as an installable app on local models.",
       "status": "released",
+      "version": "1.0.0",
       "repo": "https://github.com/scottconverse/AgentSuiteLocal",
       "site": "https://scottconverse.github.io/AgentSuiteLocal/",
       "localAI": "Runs entirely on local models"
@@ -741,6 +790,7 @@
       "name": "ProductTeam",
       "line": "A supervised AI delivery pipeline where the builder never grades its own work.",
       "status": "released",
+      "version": "2.6.3",
       "repo": "https://github.com/scottconverse/productteam",
       "site": "https://scottconverse.github.io/productteam/",
       "localAI": "Runs free on local models"
@@ -757,6 +807,7 @@
       "name": "promptlint",
       "line": "35 rules that catch ambiguity, risk and bloat in prompts.",
       "status": "released",
+      "version": "0.3.0",
       "repo": "https://github.com/scottconverse/promptlint",
       "site": "https://scottconverse.github.io/promptlint/"
     },
@@ -798,6 +849,13 @@
       "repo": "https://github.com/scottconverse/antigravity-agent-studio",
       "site": "https://scottconverse.github.io/antigravity-agent-studio/",
       "localAI": "Bridges local GPU models in LM Studio"
+    },
+    {
+      "name": "Antigravity Agent Pipeline Suite",
+      "line": "Multi-stage pipeline and audit plugins for the Antigravity agent.",
+      "status": "released",
+      "repo": "https://github.com/scottconverse/agent-pipeline-antigravity-suite",
+      "site": "https://scottconverse.github.io/agent-pipeline-antigravity-suite/"
     }
   ],
   "archive": [
