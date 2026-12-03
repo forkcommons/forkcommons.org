@@ -488,7 +488,7 @@ const home = `<section class="hero">${topo()}<div class="wrap">
 <h1>Open-source the world. All of it.</h1>
 <p class="lede">Wall Street has learned to buy the software that runs our towns and charge rent on systems we can't afford to leave. We're building the way out: free, open-source software your town, newsroom or station owns outright.</p>
 <div class="actions"><a class="btn btn-primary" href="#trails">Find software for your town</a><a class="btn btn-quiet" href="${ESSAY}">Read why</a></div>
-<p class="byline">${total} products on five trails, ${totalShip} already shipping. Every line of code is public.</p>
+<p class="byline">${total} products on five trails, ${totalShip} already shipping. Some products serve more than one trail. Every line of code is public.</p>
 </div>
 <div>${signpost()}</div>
 </div></section>
@@ -591,7 +591,7 @@ for (const p of data.programs) {
   const body = `<section class="page-head"><div class="wrap">
 ${blaze(p.blaze)}
 <div class="text">
-${p.domain ? `<p class="muted"><strong>${esc(p.domain)}</strong></p>` : ""}
+${p.site ? `<p class="muted"><a href="${esc(p.site)}"><strong>${esc(p.site.replace(/^https?:\/\//, "").replace(/\/$/, ""))}</strong></a></p>` : ""}
 <h1>${esc(p.name)}</h1>
 <p class="lede">${esc(p.summary)}</p>
 ${p.release ? `<p class="legend-note"><strong>${esc(p.release.label)}:</strong> ${esc(p.release.summary)} <a href="${esc(p.release.url)}">${/candidate/i.test(p.release.label) ? "Candidate notes" : "Release notes and signed installer"}</a>.</p>` : ""}

@@ -9,9 +9,9 @@
       "org": "https://github.com/townlight",
       "site": "https://townlight.github.io/",
       "release": {
-        "label": "Townlight Windows public beta 1.11.0.1",
+        "label": "TownLight Windows public beta 1.11.0.1",
         "url": "https://github.com/townlight/townlight/releases/tag/townlight-windows-v1.11.0.1",
-        "summary": "Published 2026-11-28T17:16:23Z. Adds Utilities payment assistance and resident replies, Library program publication, and Elections official approval and corrections. The signed installer passed hosted Windows acceptance, and all three modules later passed the two-PC test."
+        "summary": "Published November 28, 2026. Adds Utilities payment assistance and resident replies, Library program publication, and Elections official approval and corrections. The signed installer passed hosted Windows acceptance, and all three modules later passed the two-PC test."
       },
       "blaze": "circle"
     },
@@ -39,6 +39,7 @@
       "domain": "tinkercommons.org",
       "for": "Makerspaces, tool libraries and people who print parts",
       "summary": "Workshop management plus local AI design tools that turn a plain description into a checked, printable part.",
+      "site": "https://scottconverse.github.io/tinkercommons/",
       "org": "https://github.com/scottconverse",
       "blaze": "triangle"
     },
@@ -310,7 +311,7 @@
       "program": "local-news",
       "line": "Cited recaps, news stories and a podcast episode for every public meeting.",
       "status": "live",
-      "version": "0.6.1",
+      "version": "1.0.0",
       "repo": "https://github.com/scottconverse/civiccast-brief",
       "site": "https://scottconverse.github.io/civiccast-brief/",
       "live": "https://civiccastbrief.org",
@@ -375,8 +376,8 @@
       "name": "CivicCast",
       "program": "public-media",
       "line": "A station in a box: scheduling, playout, recording, captions and a resident portal.",
-      "status": "beta",
-      "version": "1.0.0-rc.11",
+      "status": "released",
+      "version": "1.0.0",
       "repo": "https://github.com/scottconverse/civiccast",
       "site": "https://scottconverse.github.io/civiccast/",
       "localAI": "Offline captions with Whistle and Whisper, summaries through Ollama"
@@ -386,7 +387,7 @@
       "program": "public-media",
       "line": "A smaller CivicCast for smaller stations: live meetings and recorded shows to cable, YouTube and your own viewer website.",
       "status": "preview",
-      "version": "0.1.0.14",
+      "version": "0.1.0.16",
       "repo": "https://github.com/scottconverse/civiccast-lite",
       "site": "https://scottconverse.github.io/civiccast-lite/",
       "docs": "https://github.com/scottconverse/civiccast-lite/blob/main/docs/USER-MANUAL.md"
@@ -444,7 +445,7 @@
       "program": "makers",
       "line": "Clean-room, printable screw threads and hardware for OpenSCAD.",
       "status": "released",
-      "version": "0.6.0",
+      "version": "0.4.0",
       "repo": "https://github.com/scottconverse/tq-threads",
       "site": "https://scottconverse.github.io/tq-threads/"
     },
