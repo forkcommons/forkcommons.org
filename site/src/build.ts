@@ -591,11 +591,11 @@ for (const p of data.programs) {
   const body = `<section class="page-head"><div class="wrap">
 ${blaze(p.blaze)}
 <div class="text">
-${p.site ? `<p class="muted"><a href="${esc(p.site)}"><strong>${esc(p.site.replace(/^https?:\/\//, "").replace(/\/$/, ""))}</strong></a></p>` : ""}
 <h1>${esc(p.name)}</h1>
 <p class="lede">${esc(p.summary)}</p>
 ${p.release ? `<p class="legend-note"><strong>${esc(p.release.label)}:</strong> ${esc(p.release.summary)} <a href="${esc(p.release.url)}">${/candidate/i.test(p.release.label) ? "Candidate notes" : "Release notes and signed installer"}</a>.</p>` : ""}
-<div class="meta"><span>For <strong>${esc(p.for.toLowerCase())}</strong></span><span><strong>${esc(tallyText(items))}</strong></span>${p.site ? `<a href="${esc(p.site)}">${esc(p.name)} website</a>` : ""}<a href="${esc(p.org)}">Code on GitHub</a></div>
+<div class="meta"><span>For <strong>${esc(p.for.toLowerCase())}</strong></span><span><strong>${esc(tallyText(items))}</strong></span></div>
+<div class="actions">${p.site ? `<a class="btn btn-primary" href="${esc(p.site)}">Visit the ${esc(p.name)} website</a><a class="btn btn-quiet" href="${esc(p.org)}">Code on GitHub</a>` : `<a class="btn btn-primary" href="${esc(p.org)}">See the code on GitHub</a>`}</div>
 </div>
 </div></section>
 <section class="section flow-sec"><div class="wrap"><div class="figwrap">${flow(p.id)}</div></div></section>
