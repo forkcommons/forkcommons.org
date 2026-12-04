@@ -746,6 +746,14 @@
       "site": "https://scottconverse.github.io/claude-code-efficiency/"
     },
     {
+      "name": "multi-model-routing",
+      "line": "A skill that sends batch and routine work to the cheapest model that can do it: local, free cloud, Codex or Claude.",
+      "status": "released",
+      "version": "0.3.10",
+      "repo": "https://github.com/scottconverse/multi-model-routing-skill",
+      "site": "https://scottconverse.github.io/multi-model-routing-skill/"
+    },
+    {
       "name": "claude-code-handoff-cowork",
       "line": "Christopher Chadwick's session handoff hooks, packaged for the Claude desktop app and Windows.",
       "status": "released",
@@ -795,6 +803,14 @@
       "repo": "https://github.com/scottconverse/productteam",
       "site": "https://scottconverse.github.io/productteam/",
       "localAI": "Runs free on local models"
+    },
+    {
+      "name": "WorkflowWright",
+      "line": "Designs agent workflows that give each step to code, an agent or a person, from one spec file.",
+      "status": "released",
+      "version": "0.3.0",
+      "repo": "https://github.com/scottconverse/WorkflowWright",
+      "site": "https://scottconverse.github.io/WorkflowWright/"
     },
     {
       "name": "prompttools",
