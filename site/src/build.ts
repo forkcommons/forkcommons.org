@@ -87,7 +87,7 @@ function signpost(): string {
     const t = tally(byProgram(p.id));
     return { name: p.name, href: pageFor(p.id), count: t.dev ? `${t.ship} shipping, ${t.dev} coming` : `${t.ship} shipping` };
   });
-  list.push({ name: "Community AI", href: "community-ai.html", count: "Planned: being designed now", planned: true });
+  list.push({ name: "Community AI", href: "community-ai.html", count: "TownCompute, in development", planned: true });
   const boards = list.map((p, i) => {
     const y = top + i * (boardH + gap);
     const right = i % 2 === 0;
@@ -108,7 +108,7 @@ function signpost(): string {
 </g></a>`;
   }).join("\n");
   const H = top + list.length * (boardH + gap) + 50;
-  return `<svg class="signpost" viewBox="0 0 ${W} ${H}" role="group" aria-label="Five programs and one planned trail">
+  return `<svg class="signpost" viewBox="0 0 ${W} ${H}" role="group" aria-label="Five programs and one trail in development">
 <rect class="post" x="${postX - 13}" y="18" width="26" height="${H - 18}" rx="3"/>
 <path class="cap" d="M${postX - 20},26 L${postX},6 L${postX + 20},26 Z"/>
 ${boards}
@@ -134,14 +134,15 @@ function utilities(): string {
   const progs = data.programs;
   const head = `<tr><th scope="col" class="cm-part">Shared part</th>${progs.map((p) => `<th scope="col"><a href="${pageFor(p.id)}">${esc(p.name)}</a></th>`).join("")}</tr>`;
   const rows = data.core.map((c) => {
-    const planned = c.status === "planned";
+    const planned = c.status === "planned" || c.status === "development";
+    const tag = c.status === "development" ? "in development" : "planned";
     const cells = progs.map((p) => (c.usedBy ?? []).includes(p.id)
       ? `<td><span class="cm-dot${planned ? " planned" : ""}" role="img" aria-label="${planned ? "Will use" : "Uses"}"></span></td>`
       : `<td><span class="cm-none" role="img" aria-label="Does not use"></span></td>`).join("");
-    return `<tr><th scope="row" class="cm-part"><span class="cm-name">${esc(c.name)}${planned ? " <em>(planned)</em>" : ""}</span><span class="cm-role">${esc(c.line)}</span></th>${cells}</tr>`;
+    return `<tr><th scope="row" class="cm-part"><span class="cm-name">${esc(c.name)}${planned ? ` <em>(${tag})</em>` : ""}</span><span class="cm-role">${esc(c.line)}</span></th>${cells}</tr>`;
   }).join("");
   return `<div class="ledger-wrap"><table class="coremap"><caption>Which program uses which shared part</caption><thead>${head}</thead><tbody>${rows}</tbody></table></div>
-<p class="legend-note"><span class="cm-dot"></span> uses it today &nbsp; <span class="cm-dot planned"></span> will use it (planned) &nbsp; <span class="cm-none"></span> does not use it</p>`;
+<p class="legend-note"><span class="cm-dot"></span> uses it today &nbsp; <span class="cm-dot planned"></span> will use it (coming) &nbsp; <span class="cm-none"></span> does not use it</p>`;
 }
 
 const chip = `<svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="9" height="9" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="6" y="6" width="4" height="4" fill="currentColor"/><path d="M6 1v2.5M10 1v2.5M6 12.5V15M10 12.5V15M1 6h2.5M1 10h2.5M12.5 6H15M12.5 10H15" stroke="currentColor" stroke-width="1.4"/></svg>`;
@@ -162,11 +163,11 @@ ${house(-96, 18)}${house(-62, 8)}${house(-28, 0)}${house(28, 0)}${house(62, 8)}$
   const label = (x: number, t: string, sub: string, st: string, cls: string) => `<text x="${x}" y="296" text-anchor="middle" class="sc-t">${t}</text><text x="${x}" y="320" text-anchor="middle" class="sc-s">${sub}</text><g transform="translate(${x},350)"><rect x="-64" y="-15" width="128" height="26" rx="3" class="${cls}"/><text y="3" text-anchor="middle" class="sc-p ${cls}-t">${st}</text></g>`;
   return `<svg class="scales" viewBox="0 0 960 380" role="img" aria-labelledby="sc-t sc-d">
 <title id="sc-t">Local AI at three scales</title>
-<desc id="sc-d">Your computer: shipping now, ${localCount} products run on local models. Your town: planned community AI utility. Your region: planned linked cooperatives.</desc>
+<desc id="sc-d">Your computer: shipping now, ${localCount} products run on local models. Your town: TownCompute, a community AI utility, in development. Your region: planned linked cooperatives.</desc>
 <circle cx="110" cy="128" r="96" class="ring now"/><circle cx="470" cy="128" r="128" class="ring plan"/><circle cx="850" cy="128" r="108" class="ring plan"/>
 ${pc}${town}${region}${arrow(222)}${arrow(612)}
 ${label(110, "Your computer", `${localCount} products run on local models`, "Shipping now", "sc-now")}
-${label(470, "Your town", "A community AI utility on the fiber", "Planned", "sc-plan")}
+${label(470, "Your town", "TownCompute, a community AI utility", "In development", "sc-plan")}
 ${label(850, "Your region", "Town utilities linked together", "Planned", "sc-plan")}
 </svg>`;
 }
@@ -462,9 +463,10 @@ ${blaze(p.blaze)}
 
 const aiUtility = `<div class="survey">
 <div>
-<span class="stake">Planned: in design now</span>
+<span class="stake">In development: TownCompute</span>
 <h2>Next: AI the community owns</h2>
 <p style="margin-top:16px">The civic tools here lean on AI. The next step is making sure that intelligence belongs to the community too, so a town that leaves one landlord doesn't move in with another.</p>
+<p style="margin-top:14px">The first piece is <a href="https://forkcommons.github.io/towncompute/">TownCompute</a>. It already runs in a developer setup: a private chat page for members, a staff dashboard, monthly allowances, usage receipts and backups. Local machines answer first. Its installers are built but not published yet.</p>
 <p style="margin-top:14px">The plan: own the core, rent the overflow, keep the switch. Openly licensed models run on machines the community owns, connected over Longmont's own fiber. One gateway meters every request, enforces the cooperative's rules, and can send overflow to whichever host is serving the same open models best that week.</p>
 </div>
 <div>
@@ -634,7 +636,7 @@ const core = `<section class="page-head plain"><div class="wrap"><div class="tex
 </div></section>
 <section class="section"><div class="wrap">${ledger("Components", data.core, { role: true, uses: true })}</div></section>
 <section class="section"><div class="wrap">${aiUtility}</div></section>`;
-writeFileSync(join(out, "core.html"), layout("core.html", "The shared core", "The shared components under every Fork Commons program, and the planned community AI utility.", core));
+writeFileSync(join(out, "core.html"), layout("core.html", "The shared core", "The shared components under every Fork Commons program, and TownCompute, the community AI utility in development.", core));
 
 // ---------- Community AI ----------
 const SRC = {
@@ -665,10 +667,11 @@ const startSteps = [
   "Package it so the next town can run the same system, and start linking up with the neighbors.",
 ];
 const communityAI = `<section class="page-head ai-head"><div class="wrap"><div class="text">
-<span class="stake">Planned: being designed now</span>
+<span class="stake">In development: TownCompute</span>
 <h1>Community AI</h1>
 <p class="lede">Every civic tool here gets smarter with AI. The plan is to make that intelligence belong to the community too: openly licensed models, running on machines the town owns, over the fiber Longmont already built.</p>
-<div class="actions"><a class="btn btn-primary" href="#start">See how Longmont could start</a><a class="btn btn-quiet" href="${ESSAY}">Read the essay</a></div>
+<p class="legend-note"><strong>TownCompute is the first piece, and it is in development.</strong> It already runs in a developer setup: a private chat page for members, a staff dashboard, monthly allowances, usage receipts and backups. Local machines answer first, and paid backup providers answer only when they cannot. Installers for Windows, macOS and Linux are built but not published yet.</p>
+<div class="actions"><a class="btn btn-primary" href="https://forkcommons.github.io/towncompute/">See TownCompute</a><a class="btn btn-quiet" href="#start">See how Longmont could start</a><a class="btn btn-quiet" href="${ESSAY}">Read the essay</a></div>
 </div></div></section>
 
 <section class="section"><div class="wrap">
