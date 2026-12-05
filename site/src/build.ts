@@ -87,7 +87,7 @@ function signpost(): string {
     const t = tally(byProgram(p.id));
     return { name: p.name, href: pageFor(p.id), count: t.dev ? `${t.ship} shipping, ${t.dev} coming` : `${t.ship} shipping` };
   });
-  list.push({ name: "Community AI", href: "community-ai.html", count: "TownCompute, in development", planned: true });
+  list.push({ name: "Community AI", href: "community-ai.html", count: "TownCompute, in development" });
   const boards = list.map((p, i) => {
     const y = top + i * (boardH + gap);
     const right = i % 2 === 0;
