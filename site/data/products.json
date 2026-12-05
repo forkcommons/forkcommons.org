@@ -630,11 +630,12 @@
       "site": "https://scottconverse.github.io/halo-research-gateway/"
     },
     {
-      "name": "Community AI Utility",
+      "name": "TownCompute (community AI)",
       "role": "Shared intelligence",
-      "line": "Openly licensed models on community-owned machines, behind one gateway that meters use, enforces the rules and can rent overflow from competing hosts.",
-      "status": "planned",
-      "repo": "",
+      "line": "A community AI hub an organization runs on its own computers. Members get a private chat page; staff get a dashboard, allowances and usage receipts. Local machines answer first.",
+      "status": "development",
+      "repo": "https://github.com/forkcommons/towncompute",
+      "site": "https://forkcommons.github.io/towncompute/",
       "usedBy": [
         "townlight",
         "local-news",
@@ -663,9 +664,9 @@
     },
     {
       "name": "Rigwell",
-      "line": "A local workbench for coding agents: workstreams, missions, review and pull requests.",
-      "status": "beta",
-      "version": "0.5.2",
+      "line": "A local workbench for coding agents: workstreams, model choice, Git worktrees and review, with signed installers for Windows, macOS and Linux.",
+      "status": "released",
+      "version": "0.6.1",
       "repo": "https://github.com/scottconverse/rigwell",
       "site": "https://scottconverse.github.io/rigwell/"
     },
