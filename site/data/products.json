@@ -299,7 +299,7 @@
       "program": "local-news",
       "line": "A civic newsroom you run yourself: a public paper in front, an editor desk behind it.",
       "status": "live",
-      "version": "0.8.3",
+      "version": "0.8.5",
       "repo": "https://github.com/scottconverse/TownReporter",
       "live": "https://townreporter.org",
       "liveLabel": "townreporter.org",
@@ -368,7 +368,8 @@
       "name": "CuePorch",
       "program": "public-media",
       "line": "Helps organizations and independent creators preserve, publish and control access to their video. Imports from Vimeo.",
-      "status": "development",
+      "status": "released",
+      "version": "0.3.0",
       "repo": "https://github.com/forkcommons/CuePorch",
       "site": "https://forkcommons.github.io/CuePorch/"
     },
