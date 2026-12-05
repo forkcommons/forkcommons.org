@@ -699,7 +699,7 @@ ${scales()}
 </div></section>
 
 <section class="section"><div class="wrap">
-<div class="head"><h2>How it fits together</h2><p>A tap, a meter and rules, a treatment plant, pipes, and separate secure plumbing where it's needed. Here is the whole system on one page.</p></div>
+<div class="head"><h2>How it fits together</h2><p>A tap, a meter and rules, a treatment plant, pipes, and separate secure plumbing where it's needed. Here is the whole system on one page.</p><p class="legend-note">This is the full blueprint. TownCompute, the first build, already has its own member chat page, staff dashboard and chat router, and runs local models through LUCID. Library-card sign-in is not built yet.</p></div>
 <div class="figwrap">${aiArch()}</div>
 <h3 style="margin:48px 0 18px">The five layers</h3>
 <ol class="layers">${layers.map(([n, d, t]) => `<li><div class="lname">${esc(n)}</div><p>${esc(d)}</p><p class="tool">${esc(t)}</p></li>`).join("")}</ol>
