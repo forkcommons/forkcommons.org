@@ -484,6 +484,7 @@ const aiUtility = `<div class="survey">
 // ---------- Home ----------
 const workshopLog = data.workshop.slice(0, 7).map((w) => `<span class="k">$</span> ${esc(w.name.toLowerCase().replace(/ /g, "-"))}\n<span class="c">  ${esc(w.line)}</span>`).join("\n");
 
+const VIDEO = "https://www.youtube.com/watch?v=TMEKbOPEVXg";
 const home = `<section class="hero">${topo()}<div class="wrap">
 <div>
 <p class="kicker">${forkIcon}<span>Fork Commons is public software, held in trust</span></p>
@@ -503,6 +504,14 @@ const home = `<section class="hero">${topo()}<div class="wrap">
 <li><strong>${localCount}</strong>products run on local AI</li>
 <li><strong>$0</strong>in license fees, ever</li>
 </ul></section>
+
+<section class="section video-sec" id="video"><div class="wrap">
+<div class="head"><h2>Watch: why cities rent their software</h2><p>A four-minute overview: how towns got locked into rented software, and what Fork Commons, TownLight and TownCompute are building instead.</p></div>
+<div class="video"><a class="video-play" href="${VIDEO}" data-yt="TMEKbOPEVXg"><img src="assets/video-overview.jpg" width="1280" height="720" alt="Open-Source the World: Why Cities Rent Their Software. Play the video, 3 minutes 56 seconds." loading="lazy"><span class="video-btn" aria-hidden="true"></span></a></div>
+<p class="legend-note">The video loads from YouTube in privacy mode only after you press play. <a href="${VIDEO}">Watch it on YouTube</a>.</p>
+<details class="transcript"><summary>Read the transcript</summary><p>Here's a strange business model. Buy the software your city can't live without, then charge it rent forever. City Hall runs on software. Meeting agendas, building permits, public records, the codes that say what you can build. Most of us never think about who owns it. Wall Street does. Vista Equity Partners took a majority stake in Granicus back in 2016. Insight Partners back CivicPlus, which bought Municode, SeeClickFix, and NextRequest, and Bain Capital paid $5.6 billion for PowerSchool, the software behind tens of millions of students. Why government software? Because a city can't just stop issuing permits. Switching means moving years of records, retraining staff, and rebuilding everything that connects to it. The vendor knows that. So does the investor.</p><p>Taxpayers paid to create those records, but more and more they live on a vendor's servers. A federal watchdog found a case where an agency's data was moved into a vendor's cloud and the agency had to pay to get it back. That's a strange arrangement for a democracy.</p><p>Longmont's heard "you can't do that" before. So, we built our own fiber network, NextLight. More than 28,000 homes and businesses signed up, about two-thirds of the town. And this year, PCMag's readers named it the best internet provider in America. So why keep renting our software? AI coding tools let a handful of people build what used to take a whole company. And this isn't just a theory anymore. We're already building the replacement right out in the open.</p><p>It lives at Fork Commons, at forkcommons.org. Fork Commons is forming as a nonprofit to hold free open-source public software in trust with zero investors and open books. Today, there are 52 products across five programs, and 47 of them are already shipping for town halls, local newsrooms, public media, maker spaces, and everyday use.</p><p>At the center, for cities, is TownLight. TownLight is an Apache 2.0 municipal operations suite with 22 shipping modules on one shared core: public records, meetings, municipal code, zoning, permits, 311 service requests, budgets, grants, parks, utilities, library programs, and elections. Its Windows public beta, version 1.11, ships today as a signed installer you can run on your own hardware.</p><p>And it's built for how city staff actually work. It's a native desktop app where each employee sign-in travels with every request. The database and untouched original files stay on the town's own computer. Local AI is optional and works right on that same machine. Nothing goes out to the public until staff explicitly approve the release.</p><p>Then there's the AI underneath. TownCompute, an AGPL open-source community AI hub in active development. It's early and public installers aren't published yet, but the core already works today. A familiar English and Spanish chat page, fair monthly allowances, a staff dashboard with two-factor sign-in and nightly backups, and signed receipts showing which machine answered. Your own computers answer first, and backup providers step in only if you allow them.</p><p>Everything is public right now. Start at forkcommons.org to browse all 52 tools. Grab the signed TownLight Windows beta and source code at github.com/townlight. Follow or test TownCompute at github.com/forkcommons/towncompute. Use the software, report what breaks or help build it.</p><p>Public money should build public assets. Own the software. Keep public data under public control. And when it works, give it away.</p></details>
+</div></section>
+<script>document.querySelectorAll(".video-play").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+a.dataset.yt+"?autoplay=1&rel=0";f.title="Open-Source the World: Why Cities Rent Their Software";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.referrerPolicy="strict-origin-when-cross-origin";a.replaceWith(f);});});</script>
 
 <section class="section"><div class="wrap rent">
 <div class="prose">
@@ -596,6 +605,7 @@ ${blaze(p.blaze)}
 <h1>${esc(p.name)}</h1>
 <p class="lede">${esc(p.summary)}</p>
 ${p.release ? `<p class="legend-note"><strong>${esc(p.release.label)}:</strong> ${esc(p.release.summary)} <a href="${esc(p.release.url)}">${/candidate/i.test(p.release.label) ? "Candidate notes" : "Release notes and signed installer"}</a>.</p>` : ""}
+${p.id === "townlight" ? `<p class="legend-note"><a href="${VIDEO}&amp;t=121s">Watch the TownLight part of our overview video</a> (starts at 2:01, under a minute).</p>` : ""}
 <div class="meta"><span>For <strong>${esc(p.for.toLowerCase())}</strong></span><span><strong>${esc(tallyText(items))}</strong></span></div>
 <div class="actions">${p.site ? `<a class="btn btn-primary" href="${esc(p.site)}">Visit the ${esc(p.name)} website</a><a class="btn btn-quiet" href="${esc(p.org)}">Code on GitHub</a>` : `<a class="btn btn-primary" href="${esc(p.org)}">See the code on GitHub</a>`}</div>
 </div>
@@ -671,6 +681,7 @@ const communityAI = `<section class="page-head ai-head"><div class="wrap"><div c
 <h1>Community AI</h1>
 <p class="lede">Every civic tool here gets smarter with AI. The plan is to make that intelligence belong to the community too: openly licensed models, running on machines the town owns, over the fiber Longmont already built.</p>
 <p class="legend-note"><strong>TownCompute is the first piece, and it is in development.</strong> It already runs in a developer setup: a private chat page for members, a staff dashboard, monthly allowances, usage receipts and backups. Local machines answer first, and paid backup providers answer only when they cannot. Installers for Windows, macOS and Linux are built but not published yet.</p>
+<p class="legend-note"><a href="${VIDEO}&amp;t=171s">Watch the TownCompute part of our overview video</a> (starts at 2:51, about 30 seconds).</p>
 <div class="actions"><a class="btn btn-primary" href="https://forkcommons.github.io/towncompute/">See TownCompute</a><a class="btn btn-quiet" href="#start">See how Longmont could start</a><a class="btn btn-quiet" href="${ESSAY}">Read the essay</a></div>
 </div></div></section>
 
@@ -848,5 +859,6 @@ writeFileSync(join(out, "get-involved.html"), layout("get-involved.html", "Get i
 
 copyFileSync(join(root, "src", "styles.css"), join(out, "styles.css"));
 copyFileSync(join(root, "src", "assets", "scott-converse.jpg"), join(out, "assets", "scott-converse.jpg"));
+copyFileSync(join(root, "src", "assets", "video-overview.jpg"), join(out, "assets", "video-overview.jpg"));
 const repoCount = data.products.length + data.core.filter((c) => c.repo).length + data.workshop.length + data.archive.length;
 console.log(`Built ${NAV.length} pages, ${repoCount} listed repositories.`);
