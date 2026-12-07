@@ -299,7 +299,7 @@
       "program": "local-news",
       "line": "A civic newsroom you run yourself: a public paper in front, an editor desk behind it.",
       "status": "live",
-      "version": "0.8.5",
+      "version": "0.8.6",
       "repo": "https://github.com/scottconverse/TownReporter",
       "live": "https://townreporter.org",
       "liveLabel": "townreporter.org",
@@ -667,7 +667,7 @@
       "name": "Rigwell",
       "line": "A local workbench for coding agents: workstreams, model choice, Git worktrees and review, with signed installers for Windows, macOS and Linux.",
       "status": "released",
-      "version": "0.6.1",
+      "version": "0.6.2",
       "repo": "https://github.com/scottconverse/rigwell",
       "site": "https://scottconverse.github.io/rigwell/"
     },
@@ -857,7 +857,7 @@
       "name": "DSH Halo for Windows",
       "line": "A community configuration for DeepSeek Harness with research tools.",
       "status": "preview",
-      "version": "0.3.22",
+      "version": "0.3.23",
       "repo": "https://github.com/scottconverse/dsh-halo-research",
       "site": "https://scottconverse.github.io/dsh-halo-research/"
     },
