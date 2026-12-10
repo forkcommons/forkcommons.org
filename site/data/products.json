@@ -633,7 +633,7 @@
     {
       "name": "TownCompute (community AI)",
       "role": "Shared intelligence",
-      "line": "A community AI hub an organization runs on its own computers. Members get a private chat page; staff get a dashboard, allowances and usage receipts. Local machines answer first.",
+      "line": "A community AI hub that a school, nonprofit, library or town runs on its own computers. Members get a private chat page; staff get a dashboard, allowances and usage receipts. Local machines answer first.",
       "status": "development",
       "repo": "https://github.com/forkcommons/towncompute",
       "site": "https://forkcommons.github.io/towncompute/",

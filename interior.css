@@ -310,6 +310,8 @@
   .layers .lname { font: 700 1.6rem/1.14 var(--display); }
   .layers .tool { color: var(--muted); font-size: 1rem; }
   .pool h3 { margin-bottom: 8px; }
+  .sizes .pool p + p { margin-top: 10px; }
+  .size-tool { font: 600 .85rem/1.4 var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--forest); margin-bottom: 6px; }
   .pool.protected { background: var(--forest-deep); color: #f7f5ec; }
   .pool.protected h3 { color: #f7f5ec; }
   .pool.member { background: transparent; border: 1px dashed #7b8f81; }
