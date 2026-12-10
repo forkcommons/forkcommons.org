@@ -582,6 +582,9 @@
   margin-top: 10px;
   text-underline-offset: 3px;
 }
+.tech-rows details > a:not(:last-child) {
+  margin-right: 24px;
+}
 .film {
   display: grid;
   grid-template-columns: 1fr 1fr;

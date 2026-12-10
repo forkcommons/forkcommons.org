@@ -311,6 +311,16 @@
   .layers .tool { color: var(--muted); font-size: 1rem; }
   .pool h3 { margin-bottom: 8px; }
   .sizes .pool p + p { margin-top: 10px; }
+  ol.path { list-style: none; padding: 0; margin: 0; }
+  .lucid-plate { background: var(--forest-deep); color: #f7f5ec; border-top: 4px solid var(--blaze); padding: clamp(24px, 5vw, 64px); display: grid; gap: 16px; }
+  .lucid-plate h2 { color: #f7f5ec; }
+  .lucid-plate p { max-width: 62ch; }
+  .lucid-plate .lucid-lede { font-size: clamp(1.15rem, 1.7vw, 1.4rem); line-height: 1.45; }
+  .lucid-plate .size-tool { color: #ffb08f; margin: 0; }
+  .lucid-plate a:not(.btn):hover { color: #ffb08f; }
+  .lucid-plate .actions .btn-primary { background: var(--blaze); color: #1c241e; border-color: var(--blaze); }
+  .lucid-plate .actions .btn-quiet { color: #f7f5ec; border-color: #f7f5ec; }
+  .lucid-plate .actions .btn:hover { background: #f7f5ec; color: #1c241e; }
   .size-tool { font: 600 .85rem/1.4 var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--forest); margin-bottom: 6px; }
   .pool.protected { background: var(--forest-deep); color: #f7f5ec; }
   .pool.protected h3 { color: #f7f5ec; }
