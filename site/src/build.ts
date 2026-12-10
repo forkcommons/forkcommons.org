@@ -229,7 +229,7 @@ for (const t of templates) {
   });
   writeFileSync(join(out, page), html);
 }
-for (const f of ["site.css", "interior.css", "home.css", "site.js", "interior.js", "home.js"]) copyFileSync(join(src, f), join(out, f));
+for (const f of ["site.css", "interior.css", "home.css", "dark.css", "site.js", "interior.js", "home.js"]) copyFileSync(join(src, f), join(out, f));
 cpSync(join(src, "assets"), join(out, "assets"), { recursive: true });
 const repoCount = data.products.length + data.core.filter((c) => c.repo).length + data.workshop.length + data.archive.length;
 console.log(`Built ${templates.length} pages, ${repoCount} listed repositories.`);

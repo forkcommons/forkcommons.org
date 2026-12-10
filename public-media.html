@@ -6,8 +6,10 @@
   <meta name="description" content="Broadcast, publishing, captioning and audio description for stations and creators who are tired of renting their own archive back.">
   <title>PublicCast | Fork Commons</title>
   <link rel="icon" href="assets/fork.svg" type="image/svg+xml">
+  <script>try{if(localStorage.getItem("fc-theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
   <link rel="stylesheet" href="site.css">
   <link rel="stylesheet" href="interior.css">
+  <link rel="stylesheet" href="dark.css" />
   <script src="site.js" defer></script>
   
 </head>
@@ -16,6 +18,7 @@
 <header class="site-header">
   <div class="nav-wrap">
     <a class="wordmark" href="index.html" aria-label="Fork Commons home"><img src="assets/fork.svg" alt="" width="42" height="42">Fork Commons</a>
+    <button class="theme-toggle" type="button" hidden><span aria-hidden="true">☾</span> Dark</button>
     <button class="menu-toggle" aria-controls="site-nav" aria-expanded="false" hidden>Menu <span aria-hidden="true">☰</span></button>
     <nav id="site-nav" class="site-nav" aria-label="Main navigation">
       <a href="index.html#projects">Projects</a><a href="index.html#mission">Mission</a><a href="community-ai.html">Community AI</a><a href="about.html">About</a>

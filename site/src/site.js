@@ -21,3 +21,29 @@ if (menuButton && mainNav) {
     }
   });
 }
+
+const themeButton = document.querySelector(".theme-toggle");
+if (themeButton) {
+  const root = document.documentElement;
+  const showLabel = () => {
+    const dark = root.dataset.theme === "dark";
+    themeButton.innerHTML = dark
+      ? '<span aria-hidden="true">☀</span> Light'
+      : '<span aria-hidden="true">☾</span> Dark';
+    themeButton.setAttribute(
+      "aria-label",
+      dark ? "Switch to light mode" : "Switch to dark mode",
+    );
+  };
+  themeButton.hidden = false;
+  showLabel();
+  themeButton.addEventListener("click", () => {
+    const next = root.dataset.theme === "dark" ? "light" : "dark";
+    if (next === "dark") root.dataset.theme = "dark";
+    else delete root.dataset.theme;
+    try {
+      localStorage.setItem("fc-theme", next);
+    } catch (e) {}
+    showLabel();
+  });
+}

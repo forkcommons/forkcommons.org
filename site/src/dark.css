@@ -1,0 +1,360 @@
+/* Dark mode. Each rule repeats a color rule from site.css, home.css or
+   interior.css with a color for a dark page. It applies only when the
+   header button sets data-theme="dark" on <html>. Light mode ignores it.
+   If you change a color in those files, change it here too. */
+html[data-theme="dark"] { color-scheme: dark; }
+html[data-theme="dark"] body {
+  background: #1f1d18;
+  color: #d5d9d5;
+}
+html[data-theme="dark"] .site-header {
+  border-bottom: 1px solid #5a5a52;
+  background: #1f1d18;
+}
+html[data-theme="dark"] .menu-toggle {
+  border: 1px solid #5a5a52;
+}
+html[data-theme="dark"] .theme-toggle {
+  border: 1px solid #5a5a52;
+}
+html[data-theme="dark"] .site-footer {
+  background: #25241f;
+  color: #d5d9d5;
+}
+html[data-theme="dark"] .footer-top {
+  border-bottom: 1px solid #61635b;
+}
+html[data-theme="dark"] .footer-bottom {
+  color: #bcbfba;
+}
+html[data-theme="dark"] .hero-intro {
+  color: #c1c5c1;
+}
+html[data-theme="dark"] .blueprint {
+  border-top: 2px solid #323025;
+}
+html[data-theme="dark"] .scale {
+  border: 1px solid #1c1e2e;
+  background: repeating-linear-gradient(
+    90deg,
+    transparent 0 8px,
+    #1e202e 8px 16px
+  );
+}
+html[data-theme="dark"] .plate-counter {
+  color: #b7b9b6;
+  border-right: 1px solid #72746e;
+}
+html[data-theme="dark"] .plate-controls button {
+  border: 1px solid #646660;
+}
+html[data-theme="dark"] .stats {
+  border-block: 1px solid #5a5a52;
+  background: #22221c;
+}
+html[data-theme="dark"] .stats-inner > div {
+  border-left: 1px solid #5a5a52;
+}
+html[data-theme="dark"] .section-head > p {
+  color: #bcbfba;
+}
+html[data-theme="dark"] .program {
+  border: 1px solid #5a5a52;
+  background: #1c1b14;
+}
+html[data-theme="dark"] .program:hover {
+  border-color: #b7b9b4;
+}
+html[data-theme="dark"] .card-news {
+  background: repeating-linear-gradient(45deg, #464036 0 1px, #332e25 1px 5px);
+}
+html[data-theme="dark"] .paper-graphic {
+  box-shadow: 4px 5px 0 #b0ada8,
+    8px 10px 0 #494231;
+  border: 1px solid #c6c6c1;
+  background: #24221a;
+  color: #d1d2cd;
+}
+html[data-theme="dark"] .small-label {
+  color: #babcb7;
+}
+html[data-theme="dark"] .card-copy > p:last-child {
+  color: #bcbfba;
+}
+html[data-theme="dark"] .core-card {
+  background: #24251f;
+}
+html[data-theme="dark"] .light {
+  background: #1f1d18;
+  color: #d5d9d5;
+}
+html[data-theme="dark"] .tech-rows details {
+  border-top: 1px solid #6b6d65;
+}
+html[data-theme="dark"] .tech-rows details:last-child {
+  border-bottom: 1px solid #6b6d65;
+}
+html[data-theme="dark"] .tech-rows details p,
+html[data-theme="dark"] .film p:not(.eyebrow) {
+  color: #bcbfba;
+}
+html[data-theme="dark"] .film {
+  border-top: 1px solid #5a5a52;
+}
+html[data-theme="dark"] .network-study figcaption {
+  border: 1px solid #5a5a52;
+  background: #23231d;
+}
+html[data-theme="dark"] .route-buttons button {
+  border: 1px solid #707269;
+}
+html[data-theme="dark"] .route-buttons button[aria-pressed="true"] {
+  border-color: #ccd1cc;
+}
+html[data-theme="dark"] #route-description {
+  color: #bcbfba;
+}
+html[data-theme="dark"] .credits-grid figure {
+  border: 1px solid #5a5a52;
+}
+html[data-theme="dark"] .trust {
+  border-top: 1px solid #acafaa;
+}
+html[data-theme="dark"] .interior-page #main {
+  background: #1f1d18;
+  color: #d5d9d5;
+}
+html[data-theme="dark"] .interior-page #main a:not(.btn):hover {
+  color: #f18f74;
+}
+html[data-theme="dark"] .interior-page #main :focus-visible {
+  outline: 2px solid #ee7d5d;
+}
+html[data-theme="dark"] .interior-page #main h1,
+html[data-theme="dark"] .interior-page #main h2,
+html[data-theme="dark"] .interior-page #main h3 {
+  color: #d5d9d5;
+}
+html[data-theme="dark"] .interior-page #main .page-head {
+  background-color: #22231f;
+  background-image: linear-gradient(90deg, rgba(227, 232, 228, 0.055) 1px, transparent 1px),
+      linear-gradient(rgba(227, 232, 228, 0.055) 1px, transparent 1px);
+}
+html[data-theme="dark"] .interior-page #main .interior-overline {
+  color: #bdccc3;
+}
+html[data-theme="dark"] .interior-page #main .meta {
+  border-top: 1px solid #6f756f;
+  color: #bcbfba;
+}
+html[data-theme="dark"] .interior-page #main .meta strong {
+  color: #d5d9d5;
+}
+html[data-theme="dark"] .interior-page #main .stake {
+  color: #ef9476;
+}
+html[data-theme="dark"] .interior-page #main .legend-note,
+html[data-theme="dark"] .interior-page #main .srcnote {
+  color: #bcbfba;
+}
+html[data-theme="dark"] .interior-page #main .actions .btn {
+  border: 1px solid #ccd1cc;
+}
+html[data-theme="dark"] .interior-page #main .actions .btn-quiet {
+  color: #d5d9d5;
+}
+html[data-theme="dark"] .interior-page #main .page-index {
+  border-bottom: 1px solid #555750;
+}
+html[data-theme="dark"] .interior-page #main .page-index span {
+  color: #bcbfba;
+}
+html[data-theme="dark"] .interior-page #main .section {
+  border-bottom: 1px solid #555750;
+}
+html[data-theme="dark"] .interior-page #main .ledger th,
+html[data-theme="dark"] .interior-page #main .ledger td,
+html[data-theme="dark"] .interior-page #main .coremap th,
+html[data-theme="dark"] .interior-page #main .coremap td {
+  border-bottom: 1px solid #555750;
+}
+html[data-theme="dark"] .interior-page #main .ledger thead,
+html[data-theme="dark"] .interior-page #main .coremap thead {
+  border-top: 2px solid #ccd1cc;
+}
+html[data-theme="dark"] .interior-page #main .ledger thead th,
+html[data-theme="dark"] .interior-page #main .coremap thead th {
+  background: #242621;
+  color: #d5d9d5;
+}
+html[data-theme="dark"] .interior-page #main .ledger tbody tr:hover,
+html[data-theme="dark"] .interior-page #main .coremap tbody tr:hover {
+  background: #25231d;
+}
+html[data-theme="dark"] .interior-page #main .ledger .ver {
+  color: #bcbfba;
+}
+html[data-theme="dark"] .interior-page #main .cm-name em,
+html[data-theme="dark"] .interior-page #main .cm-role {
+  color: #bcbfba;
+}
+html[data-theme="dark"] .interior-page #main .cm-dot.planned {
+  border: 2px dashed #b7c5bd;
+}
+html[data-theme="dark"] .interior-page #main .cm-none {
+  background: #525451;
+}
+html[data-theme="dark"] .interior-page #main .status {
+  color: #cedbd4;
+  border: 1px solid #a0a5a1;
+}
+html[data-theme="dark"] .interior-page #main .status-released {
+  border-color: #b7c5bd;
+}
+html[data-theme="dark"] .interior-page #main .status-live {
+  color: #eeaa8a;
+  background-color: #2a1d14;
+}
+html[data-theme="dark"] .interior-page #main .status-beta {
+  background: #212420;
+}
+html[data-theme="dark"] .interior-page #main .status-archived,
+html[data-theme="dark"] .interior-page #main .status-parked {
+  color: #bcbfba;
+  border-color: #7d837d;
+}
+html[data-theme="dark"] .interior-page #main .lai {
+  color: #bcbfba;
+}
+html[data-theme="dark"] .interior-page #main .lai svg {
+  color: #bdccc3;
+}
+html[data-theme="dark"] .interior-page #main .directory-search {
+  background: #22241f;
+  border: 1px solid #5c625b;
+}
+html[data-theme="dark"] .interior-page #main .directory-search input {
+  color: #d5d9d5;
+  background: #1f1d18;
+  border: 1px solid #7f8781;
+}
+html[data-theme="dark"] .interior-page #main .directory-results {
+  color: #bcbfba;
+}
+html[data-theme="dark"] .interior-page #main .founder .pull {
+  color: #cedbd4;
+}
+html[data-theme="dark"] .interior-page #main .books {
+  border-top: 3px solid #c6d2cc;
+  border-bottom: 1px solid #5e655f;
+  background: #222420;
+}
+html[data-theme="dark"] .interior-page #main .books dt,
+html[data-theme="dark"] .interior-page #main .books dd {
+  border-bottom: 1px solid #4f544e;
+}
+html[data-theme="dark"] .interior-page #main .timeline {
+  border-top: 2px solid #ccd1cc;
+}
+html[data-theme="dark"] .interior-page #main .timeline li {
+  border-bottom: 1px solid #555750;
+}
+html[data-theme="dark"] .interior-page #main .timeline .yr {
+  color: #f18f74;
+}
+html[data-theme="dark"] .interior-page #main .portrait {
+  border-top: 1px solid #555750;
+}
+html[data-theme="dark"] .interior-page #main .muted {
+  color: #bcbfba;
+}
+html[data-theme="dark"] .interior-page #main .ways {
+  border-top: 2px solid #ccd1cc;
+}
+html[data-theme="dark"] .interior-page #main .ways li {
+  border: 1px solid #555750;
+}
+html[data-theme="dark"] .interior-page #main .trails {
+  border-top: 2px solid #ccd1cc;
+}
+html[data-theme="dark"] .interior-page #main .trail {
+  border-bottom: 1px solid #555750;
+}
+html[data-theme="dark"] .interior-page #main .trail .for {
+  color: #bcbfba;
+}
+html[data-theme="dark"] .interior-page #main .tally {
+  color: #bdccc3;
+}
+html[data-theme="dark"] .interior-page #main .motto > div,
+html[data-theme="dark"] .interior-page #main .pool {
+  border-top: 2px solid #c6d2cc;
+  background: #23251f;
+}
+html[data-theme="dark"] .interior-page #main .mword {
+  color: #cedbd4;
+}
+html[data-theme="dark"] .interior-page #main .wins li,
+html[data-theme="dark"] .interior-page #main .steps li {
+  border-top: 1px solid #555750;
+}
+html[data-theme="dark"] .interior-page #main .steps li::before,
+html[data-theme="dark"] .interior-page #main .layers li::before {
+  color: #f18f74;
+}
+html[data-theme="dark"] .interior-page #main .layers li {
+  border-top: 1px solid #555750;
+}
+html[data-theme="dark"] .interior-page #main .layers .tool {
+  color: #bcbfba;
+}
+html[data-theme="dark"] .interior-page #main .size-tool {
+  color: #bdccc3;
+}
+html[data-theme="dark"] .interior-page #main .pool.member {
+  border: 1px dashed #89908b;
+}
+html[data-theme="dark"] .interior-page #main .final .plate {
+  background: #242721;
+  border: 1px solid #545b53;
+}
+@media (max-width: 650px) {
+html[data-theme="dark"] .interior-page #main .ledger tr {
+  border-top: 1px solid #555750;
+}
+}
+@media (max-width: 650px) {
+html[data-theme="dark"] .interior-page #main .ledger tr:last-child {
+  border-bottom: 1px solid #555750;
+}
+}
+html[data-theme="dark"] .interior-page #main .page-notices {
+  background: #22231f;
+  border-bottom: 1px solid #555750;
+}
+@media (max-width: 900px) {
+html[data-theme="dark"] .interior-core #main .ledger tr {
+  border-top: 1px solid #555750;
+}
+}
+@media (max-width: 900px) {
+html[data-theme="dark"] .interior-core #main .ledger tr:last-child {
+  border-bottom: 1px solid #555750;
+}
+}
+/* By hand: the orange band keeps dark text. */
+html[data-theme="dark"] .join {
+  color: #202820;
+}
+/* By hand: lift the Community AI band so it stands out from the dark page. */
+html[data-theme="dark"] .lucid-home {
+  background: #2b392d;
+}
+html[data-theme="dark"] .lucid-steps li {
+  background: #35453a;
+}
+/* By hand: the header button stays easy to see. */
+html[data-theme="dark"] .site-nav .nav-action {
+  background: #eceee4;
+  color: #202820;
+}

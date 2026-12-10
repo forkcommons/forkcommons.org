@@ -6,8 +6,10 @@
   <meta name="description" content="A plan for community-owned AI: open models on town-owned machines, over Longmont's own fiber.">
   <title>Community AI | Fork Commons</title>
   <link rel="icon" href="assets/fork.svg" type="image/svg+xml">
+  <script>try{if(localStorage.getItem("fc-theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
   <link rel="stylesheet" href="site.css">
   <link rel="stylesheet" href="interior.css">
+  <link rel="stylesheet" href="dark.css" />
   <script src="site.js" defer></script>
   
 </head>
@@ -16,6 +18,7 @@
 <header class="site-header">
   <div class="nav-wrap">
     <a class="wordmark" href="index.html" aria-label="Fork Commons home"><img src="assets/fork.svg" alt="" width="42" height="42">Fork Commons</a>
+    <button class="theme-toggle" type="button" hidden><span aria-hidden="true">☾</span> Dark</button>
     <button class="menu-toggle" aria-controls="site-nav" aria-expanded="false" hidden>Menu <span aria-hidden="true">☰</span></button>
     <nav id="site-nav" class="site-nav" aria-label="Main navigation">
       <a href="index.html#projects">Projects</a><a href="index.html#mission">Mission</a><a href="community-ai.html" aria-current="page">Community AI</a><a href="about.html">About</a>
@@ -46,7 +49,7 @@
 <h2>Start with LUCID</h2>
 <p class="lucid-lede">LUCID is free, open-source AI that runs on your own computer. Install the app and chat with a model in minutes. Then invite family and friends with a private link.</p>
 <p>Your computers can share their models, and even split one big model across several machines. There are no accounts, no fees and no cloud company in the middle. LUCID runs on Mac, Windows and Linux, with signed installers.</p>
-<p>Michael Sitarzewski builds LUCID as part of his open <a href="https://github.com/msitarzewski/phase">Phase project</a>. LUCID gave us the idea for TownCompute, and it is the engine inside it. If LUCID helps you, try it, give it a star on GitHub and tell Michael what you need.</p>
+<p>Michael Sitarzewski builds LUCID as part of his open <a href="https://github.com/msitarzewski/phase">Phase project</a>. LUCID gave us the idea for TownCompute. TownCompute uses LUCID inside it to run the AI models. If LUCID helps you, try it, give it a star on GitHub and tell Michael what you need.</p>
 <div class="actions"><a class="btn btn-primary" href="https://phasebased.net/">Get LUCID</a><a class="btn btn-quiet" href="https://github.com/msitarzewski/phase/blob/main/docs/friends-and-family-quickstart.md">Friends and family guide</a><a class="btn btn-quiet" href="https://github.com/msitarzewski/phase">LUCID on GitHub</a></div>
 </div>
 </div></section>
