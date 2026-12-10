@@ -58,7 +58,7 @@
   .page-head .text { display: grid; gap: 18px; justify-items: start; }
   .interior-overline {
     color: var(--forest);
-    font: 600 .74rem/1.4 var(--mono);
+    font: 600 1rem/1.4 var(--mono);
     letter-spacing: .12em;
     text-transform: uppercase;
     display: flex;
@@ -87,19 +87,19 @@
     display: flex;
     flex-wrap: wrap;
     gap: 8px 20px;
-    font: 400 .8rem/1.5 var(--mono);
+    font: 400 1rem/1.5 var(--mono);
   }
   .meta strong { color: var(--ink); }
   .stake {
     color: #913111;
-    font: 600 .74rem/1.4 var(--mono);
+    font: 600 1rem/1.4 var(--mono);
     text-transform: uppercase;
     letter-spacing: .05em;
   }
   .page-head .stake { order: -1; }
   .legend-note, .srcnote {
     color: var(--muted);
-    font-size: .9rem;
+    font-size: 1rem;
     max-width: 76ch;
     margin-top: 12px;
   }
@@ -117,7 +117,7 @@
     color: var(--paper);
     border: 1px solid var(--ink);
     padding: 12px 16px;
-    font: 600 .8rem/1.35 var(--mono);
+    font: 600 1rem/1.35 var(--mono);
     text-decoration: none;
     transition: background .16s ease, color .16s ease;
   }
@@ -142,7 +142,7 @@
   .interior-blueprint svg { width: 100%; height: auto; }
   .interior-blueprint figcaption {
     color: #d3e0cf;
-    font: 400 .68rem/1.35 var(--mono);
+    font: 400 .84rem/1.35 var(--mono);
     letter-spacing: .1em;
     text-transform: uppercase;
     padding: 0 16px 8px;
@@ -153,9 +153,9 @@
 
   .page-index { border-bottom: 1px solid var(--rule); }
   .page-index .wrap { display: flex; gap: 8px 25px; align-items: baseline; padding-block: 14px; flex-wrap: wrap; }
-  .page-index span { color: var(--muted); font: 500 .74rem/1.5 var(--mono); text-transform: uppercase; letter-spacing: .06em; }
+  .page-index span { color: var(--muted); font: 500 1rem/1.5 var(--mono); text-transform: uppercase; letter-spacing: .06em; }
   .page-index ul { display: flex; flex-wrap: wrap; gap: 6px 20px; list-style: none; padding: 0; margin: 0; }
-  .page-index li { font-size: .88rem; }
+  .page-index li { font-size: 1rem; }
   .page-index a { text-decoration: underline; text-decoration-color: #95a299; }
   .page-index a:hover { text-decoration-color: currentColor; }
   .section { padding-block: clamp(43px, 7.4vw, 100px); border-bottom: 1px solid var(--rule); }
@@ -185,7 +185,7 @@
   .ledger thead, .coremap thead { border-top: 2px solid var(--ink); }
   .ledger thead th, .coremap thead th {
     background: #e3e7db;
-    font: 500 .78rem/1.4 var(--mono);
+    font: 500 1rem/1.4 var(--mono);
     color: var(--ink);
     text-align: inherit;
   }
@@ -194,9 +194,9 @@
   .ledger .what { width: 47%; }
   .ledger .st { width: 12%; }
   .ledger .links { min-width: 109px; }
-  .ledger .links a { display: inline-block; margin: 0 12px 4px 0; font-size: .9rem; }
+  .ledger .links a { display: inline-block; margin: 0 12px 4px 0; font-size: 1rem; }
   .ledger .ver {
-    font: 400 .76rem/1.5 var(--mono);
+    font: 400 1rem/1.5 var(--mono);
     display: block;
     color: var(--muted);
     margin-top: 4px;
@@ -208,7 +208,7 @@
   .coremap .cm-part { text-align: left; width: 45%; }
   .cm-name { display: block; font-weight: 700; }
   .cm-name em, .cm-role { color: var(--muted); font-style: normal; font-weight: 400; }
-  .cm-role { display: block; font-size: .92rem; margin-top: 3px; }
+  .cm-role { display: block; font-size: 1rem; margin-top: 3px; }
   .cm-dot, .cm-none { display: inline-block; vertical-align: middle; }
   .cm-dot { width: 13px; height: 13px; border-radius: 50%; background: var(--forest); }
   .cm-dot.planned { border: 2px dashed var(--forest); background: transparent; }
@@ -218,7 +218,7 @@
     color: var(--forest-deep);
     border: 1px solid #728577;
     padding: 5px 7px;
-    font: 500 .71rem/1.15 var(--mono);
+    font: 500 .84rem/1.15 var(--mono);
     white-space: nowrap;
   }
   .status-released { background-color: var(--forest); color: #fff; border-color: var(--forest); }
@@ -226,7 +226,7 @@
   .status-beta { background: #e1e9df; }
   .status-preview, .status-development, .status-parked { border-style: dashed; }
   .status-archived, .status-parked { color: #525a4d; border-color: #8e9a8c; }
-  .lai { display: flex; align-items: flex-start; gap: 6px; margin-top: 7px; color: var(--muted); font-size: .83rem; }
+  .lai { display: flex; align-items: flex-start; gap: 6px; margin-top: 7px; color: var(--muted); font-size: 1rem; }
   .lai svg { width: 14px; height: 14px; flex: none; margin-top: 4px; color: var(--forest); }
   .lai.inline { display: inline-flex; margin: 0 3px; }
   .ledger tr[hidden], .directory-search[hidden] { display: none !important; }
@@ -239,9 +239,9 @@
     margin-bottom: 38px;
     max-width: 46rem;
   }
-  .directory-search label { font: 600 .8rem/1.4 var(--mono); text-transform: uppercase; letter-spacing: .06em; }
+  .directory-search label { font: 600 1rem/1.4 var(--mono); text-transform: uppercase; letter-spacing: .06em; }
   .directory-search input { color: var(--ink); background: var(--paper); padding: 10px 13px; min-height: 44px; border: 1px solid #87988a; width: 100%; font: inherit; }
-  .directory-results { color: var(--muted); font-size: .9rem; min-height: 1.5em; }
+  .directory-results { color: var(--muted); font-size: 1rem; min-height: 1.5em; }
 
   .rent, .founder, .two-up, .survey { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: clamp(26px, 6vw, 80px); align-items: start; }
   .prose { display: grid; gap: 16px; }
@@ -255,16 +255,16 @@
     padding: clamp(18px, 3vw, 30px);
   }
   .books h3 { margin-bottom: 14px; }
-  .books dl { display: grid; grid-template-columns: max-content 1fr; column-gap: 16px; font-size: .95rem; }
+  .books dl { display: grid; grid-template-columns: max-content 1fr; column-gap: 16px; font-size: 1rem; }
   .books dt, .books dd { padding-block: 7px; border-bottom: 1px solid #c4cdc1; }
   .books dt { font-weight: 700; }
-  .books p { font-size: .85rem; margin-top: 14px; }
+  .books p { font-size: 1rem; margin-top: 14px; }
   .timeline { list-style: none; border-top: 2px solid var(--ink); padding: 0; margin: 0; }
-  .timeline li { display: grid; gap: 0 12px; grid-template-columns: 3.75rem 1fr; padding: 12px 0; border-bottom: 1px solid var(--rule); font-size: .92rem; }
-  .timeline .yr { font: 600 .85rem/1.6 var(--mono); color: #a43111; }
+  .timeline li { display: grid; gap: 0 12px; grid-template-columns: 3.75rem 1fr; padding: 12px 0; border-bottom: 1px solid var(--rule); font-size: 1rem; }
+  .timeline .yr { font: 600 1rem/1.6 var(--mono); color: #a43111; }
   .portrait { display: grid; grid-template-columns: minmax(85px, 150px) 1fr; align-items: center; gap: 17px; border-top: 1px solid var(--rule); padding-top: 20px; }
   .portrait img { display: block; width: 100%; height: auto; }
-  .portrait figcaption { font-size: .91rem; display: grid; gap: 4px; }
+  .portrait figcaption { font-size: 1rem; display: grid; gap: 4px; }
   .portrait strong { font: 700 1.6rem/1.1 var(--display); }
   .elsewhere { display: flex; flex-wrap: wrap; gap: 4px 10px; }
   .muted { color: var(--muted); }
@@ -287,7 +287,7 @@
   .trail .bark { fill: var(--forest-deep); }
   .trail .blaze { fill: var(--blaze); }
   .trail .for { color: var(--muted); margin-top: 7px; }
-  .tally { font: 600 .77rem/1.7 var(--mono); color: var(--forest); }
+  .tally { font: 600 .82rem/1.7 var(--mono); color: var(--forest); }
   .picks { list-style: none; padding: 0; margin: 10px 0 14px; display: flex; flex-wrap: wrap; gap: 10px 16px; }
   .picks a { display: inline-flex; align-items: center; gap: 6px; }
   .more { font-weight: 700; }
@@ -308,7 +308,7 @@
   .layers li { counter-increment: layers; display: grid; grid-template-columns: 2rem minmax(140px, .7fr) 1.4fr 1fr; gap: 9px 18px; border-top: 1px solid var(--rule); padding: 16px 0; }
   .layers li::before { content: counter(layers); padding-top: 4px; }
   .layers .lname { font: 700 1.6rem/1.14 var(--display); }
-  .layers .tool { color: var(--muted); font-size: .9rem; }
+  .layers .tool { color: var(--muted); font-size: 1rem; }
   .pool h3 { margin-bottom: 8px; }
   .pool.protected { background: var(--forest-deep); color: #f7f5ec; }
   .pool.protected h3 { color: #f7f5ec; }
