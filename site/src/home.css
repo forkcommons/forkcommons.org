@@ -52,6 +52,9 @@
   color: #444d43;
   max-width: 35ch;
 }
+.hero-intro + .hero-intro {
+  margin-top: 0.75em;
+}
 .actions {
   display: flex;
   align-items: center;
