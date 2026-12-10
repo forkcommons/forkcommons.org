@@ -1,371 +1,384 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Workshop | Fork Commons</title>
-<meta name="description" content="The open-source tools Fork Commons uses to build and verify its software.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Rokkitt:wght@600;700;800;900&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The open-source tools Fork Commons uses to build and verify its software.">
+  <title>The workshop | Fork Commons</title>
+  <link rel="icon" href="assets/fork.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="interior.css">
+  <script src="site.js" defer></script>
+  <script src="interior.js" defer></script>
 </head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="site-head"><div class="wrap">
-<a class="mark wood routed" href="index.html"><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 3v12"/><path d="M5 10.5c0-3.5 8-3 8-6.5V3"/></g><circle cx="5" cy="15" r="2" fill="currentColor"/><circle cx="13" cy="3" r="2" fill="currentColor"/><circle cx="5" cy="3" r="2" fill="currentColor"/></svg><span>Fork Commons</span></a>
-<nav aria-label="Main" class="nav-wide"><ul class="nav">
-<li><details class="drop"><summary>Programs</summary><ul><li><a href="townlight.html"><svg class="mini" viewBox="0 0 52 52" aria-hidden="true" focusable="false"><rect class="bark" x="4" y="0" width="44" height="52" rx="10"/><circle class="blaze" cx="26" cy="26" r="13"/></svg>TownLight</a></li><li><a href="local-news.html"><svg class="mini" viewBox="0 0 52 52" aria-hidden="true" focusable="false"><rect class="bark" x="4" y="0" width="44" height="52" rx="10"/><rect class="blaze" x="15" y="15" width="22" height="22" rx="1.5"/></svg>Local News Network</a></li><li><a href="public-media.html"><svg class="mini" viewBox="0 0 52 52" aria-hidden="true" focusable="false"><rect class="bark" x="4" y="0" width="44" height="52" rx="10"/><rect class="blaze" x="16" y="16" width="20" height="20" transform="rotate(45 26 26)"/></svg>PublicCast</a></li><li><a href="makers.html"><svg class="mini" viewBox="0 0 52 52" aria-hidden="true" focusable="false"><rect class="bark" x="4" y="0" width="44" height="52" rx="10"/><path class="blaze" d="M26 11 L40 37 L12 37 Z"/></svg>TinkerCommons</a></li><li><a href="everyday.html"><svg class="mini" viewBox="0 0 52 52" aria-hidden="true" focusable="false"><rect class="bark" x="4" y="0" width="44" height="52" rx="10"/><rect class="blaze" x="19" y="9" width="14" height="34" rx="1.5"/></svg>Everyday</a></li></ul></details></li>
-<li><a href="core.html">The core</a></li><li><a href="community-ai.html">Community AI</a></li><li><a href="workshop.html" aria-current="page">Workshop</a></li><li><a href="about.html">About</a></li>
-<li><a class="nav-cta" href="get-involved.html">Get involved</a></li>
-</ul></nav>
-<details class="menu"><summary aria-label="Open menu">Menu</summary><nav aria-label="Main, small screens"><ul class="nav"><li><a href="index.html">Home</a></li><li><a href="townlight.html">TownLight</a></li><li><a href="local-news.html">Local News Network</a></li><li><a href="public-media.html">PublicCast</a></li><li><a href="makers.html">TinkerCommons</a></li><li><a href="everyday.html">Everyday</a></li><li><a href="core.html">The core</a></li><li><a href="community-ai.html">Community AI</a></li><li><a href="workshop.html" aria-current="page">Workshop</a></li><li><a href="about.html">About</a></li><li><a href="get-involved.html">Get involved</a></li></ul></nav></details>
-</div></header>
+<body class="interior-page interior-workshop">
+  <a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="wordmark" href="index.html" aria-label="Fork Commons home"><img src="assets/fork.svg" alt="" width="42" height="42">Fork Commons</a>
+    <button class="menu-toggle" aria-controls="site-nav" aria-expanded="false" hidden>Menu <span aria-hidden="true">☰</span></button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a href="index.html#projects">Projects</a><a href="index.html#mission">Mission</a><a href="community-ai.html">Community AI</a><a href="about.html">About</a>
+      <a class="nav-action" href="get-involved.html">Get involved <span aria-hidden="true">→</span></a>
+    </nav>
+  </div>
+</header>
 <main id="main">
-<section class="page-head plain"><div class="wrap"><div class="text">
+<section class="page-head"><div class="wrap"><div class="text">
+<p class="interior-overline">Open development</p>
 <h1>The workshop</h1>
 <p class="lede">How one developer directing AI coding agents ships software a town can trust. The agent writes claims, never verdicts, and open tools check every claim against evidence.</p>
 <div class="meta"><span><strong>29 current tools</strong></span><span><strong>18 earlier tools</strong> kept for the record</span></div>
-</div></div></section>
+</div>
+<figure class="interior-blueprint" aria-hidden="true">
+  <svg viewBox="0 0 380 320" fill="none">
+    <path class="blueprint-frame" d="M15 31V15h16m318 0h16v16m0 258v16h-16m-318 0H15v-16M185 15h10m-5-5v10m-5 285h10m-5-5v10M15 155v10m-5-5h10m345-5v10m-5-5h10"/>
+    <path class="blueprint-drawing" d="M45 65h116v82H45zM220 65h116v82H220zM61 80h83m-83 15h60m-60 15h74m-74 15h55M234 80h83m-83 15h60m-60 15h74m-74 15h55M128 178h125v75H128zM143 195h96m-96 15h72m-72 15h86M190 147v31M98 147v68h30m150-68v68h-25"/>
+    <path class="blueprint-measure" d="M161 105h59m-6-6 6 6-6 6M273 248l13 12 28-27"/>
+  </svg>
+  <figcaption>Evidence flow diagram</figcaption>
+</figure>
+</div></section>
+<nav class="page-index" aria-label="On this page"><div class="wrap"><span>On this page</span><ul><li><a href="#current-tools">Current tools</a></li><li><a href="#earlier-tools-kept-for-the-record">Earlier tools, kept for the record</a></li></ul></div></nav>
 <section class="section"><div class="wrap">
-<div class="ledger-wrap"><table class="ledger"><caption>Current tools</caption><thead><tr><th scope="col">Product</th><th scope="col">What it does</th><th scope="col">Status</th><th scope="col">Links</th></tr></thead><tbody><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/verdict/">Verdict</a><span class="ver">1.1.0</span></td>
+<div class="ledger-wrap" id="current-tools"><div class="directory-search" hidden>
+  <label for="tool-search">Search the workshop</label>
+  <input type="search" id="tool-search" placeholder="Search by name, description, or status">
+  <p class="directory-results" aria-live="polite"></p>
+</div>
+<div class="interior-table-head"><h2>Current tools</h2></div><table class="ledger" role="table"><caption class="interior-sr-only">Current tools</caption><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Product</th><th role="columnheader" scope="col">What it does</th><th role="columnheader" scope="col">Status</th><th role="columnheader" scope="col">Links</th></tr></thead><tbody role="rowgroup"><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/verdict/">Verdict</a><span class="ver">1.1.0</span></td>
 
-<td class="what">Evidence-first verification for AI coding agents. The agent writes claims, never verdicts.</td>
+<td role="cell" class="what">Evidence-first verification for AI coding agents. The agent writes claims, never verdicts.</td>
 
-<td class="st"><span class="status status-released">Released</span></td>
-<td class="links"><a href="https://scottconverse.github.io/verdict/">Website</a><a href="https://github.com/scottconverse/verdict">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/verdictlite/">VerdictLite</a><span class="ver">0.1.16</span></td>
+<td role="cell" class="st"><span class="status status-released">Released</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/verdict/">Website</a><a href="https://github.com/scottconverse/verdict">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/verdictlite/">VerdictLite</a><span class="ver">0.1.16</span></td>
 
-<td class="what">Makes the coding agent run the checks before it stops.</td>
+<td role="cell" class="what">Makes the coding agent run the checks before it stops.</td>
 
-<td class="st"><span class="status status-released">Released</span></td>
-<td class="links"><a href="https://scottconverse.github.io/verdictlite/">Website</a><a href="https://github.com/scottconverse/verdictlite">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/rigwell/">Rigwell</a><span class="ver">0.6.2</span></td>
+<td role="cell" class="st"><span class="status status-released">Released</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/verdictlite/">Website</a><a href="https://github.com/scottconverse/verdictlite">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/rigwell/">Rigwell</a><span class="ver">0.6.2</span></td>
 
-<td class="what">A local workbench for coding agents: workstreams, model choice, Git worktrees and review, with signed installers for Windows, macOS and Linux.</td>
+<td role="cell" class="what">A local workbench for coding agents: workstreams, model choice, Git worktrees and review, with signed installers for Windows, macOS and Linux.</td>
 
-<td class="st"><span class="status status-released">Released</span></td>
-<td class="links"><a href="https://scottconverse.github.io/rigwell/">Website</a><a href="https://github.com/scottconverse/rigwell">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/DevHarmonics/">DevHarmonics</a></td>
+<td role="cell" class="st"><span class="status status-released">Released</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/rigwell/">Website</a><a href="https://github.com/scottconverse/rigwell">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/DevHarmonics/">DevHarmonics</a></td>
 
-<td class="what">A local, host-agnostic software factory built to survive any one vendor disappearing.<span class="lai"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="9" height="9" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="6" y="6" width="4" height="4" fill="currentColor"/><path d="M6 1v2.5M10 1v2.5M6 12.5V15M10 12.5V15M1 6h2.5M1 10h2.5M12.5 6H15M12.5 10H15" stroke="currentColor" stroke-width="1.4"/></svg><span>Workers can be local models over HTTP</span></span></td>
+<td role="cell" class="what">A local, host-agnostic software factory built to survive any one vendor disappearing.<span class="lai"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="9" height="9" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="6" y="6" width="4" height="4" fill="currentColor"/><path d="M6 1v2.5M10 1v2.5M6 12.5V15M10 12.5V15M1 6h2.5M1 10h2.5M12.5 6H15M12.5 10H15" stroke="currentColor" stroke-width="1.4"/></svg><span>Workers can be local models over HTTP</span></span></td>
 
-<td class="st"><span class="status status-development">In development</span></td>
-<td class="links"><a href="https://scottconverse.github.io/DevHarmonics/">Website</a><a href="https://github.com/scottconverse/DevHarmonics">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/prover/">Prover</a><span class="ver">0.1.0</span></td>
+<td role="cell" class="st"><span class="status status-development">In development</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/DevHarmonics/">Website</a><a href="https://github.com/scottconverse/DevHarmonics">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/prover/">Prover</a><span class="ver">0.1.0</span></td>
 
-<td class="what">Checks exactly which bytes and claims a release actually contains.</td>
+<td role="cell" class="what">Checks exactly which bytes and claims a release actually contains.</td>
 
-<td class="st"><span class="status status-released">Released</span></td>
-<td class="links"><a href="https://scottconverse.github.io/prover/">Website</a><a href="https://github.com/scottconverse/prover">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/installer-ci/">installer-ci</a></td>
+<td role="cell" class="st"><span class="status status-released">Released</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/prover/">Website</a><a href="https://github.com/scottconverse/prover">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/installer-ci/">installer-ci</a></td>
 
-<td class="what">Tests real installs end to end across 13 installer types, built never to false-pass.</td>
+<td role="cell" class="what">Tests real installs end to end across 13 installer types, built never to false-pass.</td>
 
-<td class="st"><span class="status status-released">Released</span></td>
-<td class="links"><a href="https://scottconverse.github.io/installer-ci/">Website</a><a href="https://github.com/scottconverse/installer-ci">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/tampercheck/">tampercheck</a><span class="ver">0.1.1</span></td>
+<td role="cell" class="st"><span class="status status-released">Released</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/installer-ci/">Website</a><a href="https://github.com/scottconverse/installer-ci">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/tampercheck/">tampercheck</a><span class="ver">0.1.1</span></td>
 
-<td class="what">Reports whether a change weakened the project's own tests.</td>
+<td role="cell" class="what">Reports whether a change weakened the project's own tests.</td>
 
-<td class="st"><span class="status status-released">Released</span></td>
-<td class="links"><a href="https://scottconverse.github.io/tampercheck/">Website</a><a href="https://github.com/scottconverse/tampercheck">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/deterministic-detector/">deterministic-detector</a></td>
+<td role="cell" class="st"><span class="status status-released">Released</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/tampercheck/">Website</a><a href="https://github.com/scottconverse/tampercheck">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/deterministic-detector/">deterministic-detector</a></td>
 
-<td class="what">Lint, randomized test order and mutation reporting for coding agents.</td>
+<td role="cell" class="what">Lint, randomized test order and mutation reporting for coding agents.</td>
 
-<td class="st"><span class="status status-released">Released</span></td>
-<td class="links"><a href="https://scottconverse.github.io/deterministic-detector/">Website</a><a href="https://github.com/scottconverse/deterministic-detector">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/dev-rigor-stack-lite/">dev-rigor-stack-lite</a><span class="ver">0.7.0</span></td>
+<td role="cell" class="st"><span class="status status-released">Released</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/deterministic-detector/">Website</a><a href="https://github.com/scottconverse/deterministic-detector">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/dev-rigor-stack-lite/">dev-rigor-stack-lite</a><span class="ver">0.7.0</span></td>
 
-<td class="what">The current home of the gate, proof and audit skills.</td>
+<td role="cell" class="what">The current home of the gate, proof and audit skills.</td>
 
-<td class="st"><span class="status status-released">Released</span></td>
-<td class="links"><a href="https://scottconverse.github.io/dev-rigor-stack-lite/">Website</a><a href="https://github.com/scottconverse/dev-rigor-stack-lite">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/codex-audit-skills/">Codex Audit Skills</a></td>
+<td role="cell" class="st"><span class="status status-released">Released</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/dev-rigor-stack-lite/">Website</a><a href="https://github.com/scottconverse/dev-rigor-stack-lite">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/codex-audit-skills/">Codex Audit Skills</a></td>
 
-<td class="what">Evidence-first audits for Codex: a quick audit, a full audit and the five-role team audit.</td>
+<td role="cell" class="what">Evidence-first audits for Codex: a quick audit, a full audit and the five-role team audit.</td>
 
-<td class="st"><span class="status status-released">Released</span></td>
-<td class="links"><a href="https://scottconverse.github.io/codex-audit-skills/">Website</a><a href="https://github.com/scottconverse/codex-audit-skills">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/scottdevskills-suite/">ScottDevSkills</a><span class="ver">0.1b</span></td>
+<td role="cell" class="st"><span class="status status-released">Released</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/codex-audit-skills/">Website</a><a href="https://github.com/scottconverse/codex-audit-skills">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/scottdevskills-suite/">ScottDevSkills</a><span class="ver">0.1b</span></td>
 
-<td class="what">A Codex plugin for audits, interface walkthroughs, pipeline runs and prompt checks.</td>
+<td role="cell" class="what">A Codex plugin for audits, interface walkthroughs, pipeline runs and prompt checks.</td>
 
-<td class="st"><span class="status status-beta">Beta</span></td>
-<td class="links"><a href="https://scottconverse.github.io/scottdevskills-suite/">Website</a><a href="https://github.com/scottconverse/scottdevskills-suite">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/claude-hook-kit/">claude-hook-kit</a><span class="ver">1.0.0</span></td>
+<td role="cell" class="st"><span class="status status-beta">Beta</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/scottdevskills-suite/">Website</a><a href="https://github.com/scottconverse/scottdevskills-suite">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/claude-hook-kit/">claude-hook-kit</a><span class="ver">1.0.0</span></td>
 
-<td class="what">Thirteen per-project Claude Code hooks that stop stalls, drift and unsupported claims.</td>
+<td role="cell" class="what">Thirteen per-project Claude Code hooks that stop stalls, drift and unsupported claims.</td>
 
-<td class="st"><span class="status status-released">Released</span></td>
-<td class="links"><a href="https://scottconverse.github.io/claude-hook-kit/">Website</a><a href="https://github.com/scottconverse/claude-hook-kit">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/claude-code-efficiency/">claude-code-efficiency</a></td>
+<td role="cell" class="st"><span class="status status-released">Released</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/claude-hook-kit/">Website</a><a href="https://github.com/scottconverse/claude-hook-kit">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/claude-code-efficiency/">claude-code-efficiency</a></td>
 
-<td class="what">A Claude Code skill for long, costly sessions, with no hidden hooks or analytics.</td>
+<td role="cell" class="what">A Claude Code skill for long, costly sessions, with no hidden hooks or analytics.</td>
 
-<td class="st"><span class="status status-released">Released</span></td>
-<td class="links"><a href="https://scottconverse.github.io/claude-code-efficiency/">Website</a><a href="https://github.com/scottconverse/claude-code-efficiency">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/multi-model-routing-skill/">multi-model-routing</a><span class="ver">0.3.10</span></td>
+<td role="cell" class="st"><span class="status status-released">Released</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/claude-code-efficiency/">Website</a><a href="https://github.com/scottconverse/claude-code-efficiency">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/multi-model-routing-skill/">multi-model-routing</a><span class="ver">0.3.10</span></td>
 
-<td class="what">A skill that sends batch and routine work to the cheapest model that can do it: local, free cloud, Codex or Claude.</td>
+<td role="cell" class="what">A skill that sends batch and routine work to the cheapest model that can do it: local, free cloud, Codex or Claude.</td>
 
-<td class="st"><span class="status status-released">Released</span></td>
-<td class="links"><a href="https://scottconverse.github.io/multi-model-routing-skill/">Website</a><a href="https://github.com/scottconverse/multi-model-routing-skill">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/claude-code-handoff-cowork/">claude-code-handoff-cowork</a><span class="ver">0.1.0</span></td>
+<td role="cell" class="st"><span class="status status-released">Released</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/multi-model-routing-skill/">Website</a><a href="https://github.com/scottconverse/multi-model-routing-skill">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/claude-code-handoff-cowork/">claude-code-handoff-cowork</a><span class="ver">0.1.0</span></td>
 
-<td class="what">Christopher Chadwick's session handoff hooks, packaged for the Claude desktop app and Windows.</td>
+<td role="cell" class="what">Christopher Chadwick's session handoff hooks, packaged for the Claude desktop app and Windows.</td>
 
-<td class="st"><span class="status status-released">Released</span></td>
-<td class="links"><a href="https://scottconverse.github.io/claude-code-handoff-cowork/">Website</a><a href="https://github.com/scottconverse/claude-code-handoff-cowork">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/codex-hook-kit/">Codex Hook Kit</a><span class="ver">1.1.0</span></td>
+<td role="cell" class="st"><span class="status status-released">Released</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/claude-code-handoff-cowork/">Website</a><a href="https://github.com/scottconverse/claude-code-handoff-cowork">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/codex-hook-kit/">Codex Hook Kit</a><span class="ver">1.1.0</span></td>
 
-<td class="what">The same workflow checks for Codex sessions.</td>
+<td role="cell" class="what">The same workflow checks for Codex sessions.</td>
 
-<td class="st"><span class="status status-released">Released</span></td>
-<td class="links"><a href="https://scottconverse.github.io/codex-hook-kit/">Website</a><a href="https://github.com/scottconverse/codex-hook-kit">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/antistallcodex/">AntiStallCodex</a><span class="ver">0.1.0</span></td>
+<td role="cell" class="st"><span class="status status-released">Released</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/codex-hook-kit/">Website</a><a href="https://github.com/scottconverse/codex-hook-kit">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/antistallcodex/">AntiStallCodex</a><span class="ver">0.1.0</span></td>
 
-<td class="what">Keeps autonomous Codex work from ending early.</td>
+<td role="cell" class="what">Keeps autonomous Codex work from ending early.</td>
 
-<td class="st"><span class="status status-released">Released</span></td>
-<td class="links"><a href="https://scottconverse.github.io/antistallcodex/">Website</a><a href="https://github.com/scottconverse/antistallcodex">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/AgentSuite/">AgentSuite</a><span class="ver">1.1.1</span></td>
+<td role="cell" class="st"><span class="status status-released">Released</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/antistallcodex/">Website</a><a href="https://github.com/scottconverse/antistallcodex">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/AgentSuite/">AgentSuite</a><span class="ver">1.1.1</span></td>
 
-<td class="what">Seven role agents that turn vague intent into precise operating documents.<span class="lai"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="9" height="9" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="6" y="6" width="4" height="4" fill="currentColor"/><path d="M6 1v2.5M10 1v2.5M6 12.5V15M10 12.5V15M1 6h2.5M1 10h2.5M12.5 6H15M12.5 10H15" stroke="currentColor" stroke-width="1.4"/></svg><span>Runs on Ollama and Gemma</span></span></td>
+<td role="cell" class="what">Seven role agents that turn vague intent into precise operating documents.<span class="lai"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="9" height="9" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="6" y="6" width="4" height="4" fill="currentColor"/><path d="M6 1v2.5M10 1v2.5M6 12.5V15M10 12.5V15M1 6h2.5M1 10h2.5M12.5 6H15M12.5 10H15" stroke="currentColor" stroke-width="1.4"/></svg><span>Runs on Ollama and Gemma</span></span></td>
 
-<td class="st"><span class="status status-released">Released</span></td>
-<td class="links"><a href="https://scottconverse.github.io/AgentSuite/">Website</a><a href="https://github.com/scottconverse/AgentSuite">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/AgentSuiteLocal/">AgentSuiteLocal</a><span class="ver">1.0.0</span></td>
+<td role="cell" class="st"><span class="status status-released">Released</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/AgentSuite/">Website</a><a href="https://github.com/scottconverse/AgentSuite">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/AgentSuiteLocal/">AgentSuiteLocal</a><span class="ver">1.0.0</span></td>
 
-<td class="what">AgentSuite as an installable app on local models.<span class="lai"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="9" height="9" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="6" y="6" width="4" height="4" fill="currentColor"/><path d="M6 1v2.5M10 1v2.5M6 12.5V15M10 12.5V15M1 6h2.5M1 10h2.5M12.5 6H15M12.5 10H15" stroke="currentColor" stroke-width="1.4"/></svg><span>Runs entirely on local models</span></span></td>
+<td role="cell" class="what">AgentSuite as an installable app on local models.<span class="lai"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="9" height="9" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="6" y="6" width="4" height="4" fill="currentColor"/><path d="M6 1v2.5M10 1v2.5M6 12.5V15M10 12.5V15M1 6h2.5M1 10h2.5M12.5 6H15M12.5 10H15" stroke="currentColor" stroke-width="1.4"/></svg><span>Runs entirely on local models</span></span></td>
 
-<td class="st"><span class="status status-released">Released</span></td>
-<td class="links"><a href="https://scottconverse.github.io/AgentSuiteLocal/">Website</a><a href="https://github.com/scottconverse/AgentSuiteLocal">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/productteam/">ProductTeam</a><span class="ver">2.6.3</span></td>
+<td role="cell" class="st"><span class="status status-released">Released</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/AgentSuiteLocal/">Website</a><a href="https://github.com/scottconverse/AgentSuiteLocal">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/productteam/">ProductTeam</a><span class="ver">2.6.3</span></td>
 
-<td class="what">A supervised AI delivery pipeline where the builder never grades its own work.<span class="lai"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="9" height="9" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="6" y="6" width="4" height="4" fill="currentColor"/><path d="M6 1v2.5M10 1v2.5M6 12.5V15M10 12.5V15M1 6h2.5M1 10h2.5M12.5 6H15M12.5 10H15" stroke="currentColor" stroke-width="1.4"/></svg><span>Runs free on local models</span></span></td>
+<td role="cell" class="what">A supervised AI delivery pipeline where the builder never grades its own work.<span class="lai"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="9" height="9" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="6" y="6" width="4" height="4" fill="currentColor"/><path d="M6 1v2.5M10 1v2.5M6 12.5V15M10 12.5V15M1 6h2.5M1 10h2.5M12.5 6H15M12.5 10H15" stroke="currentColor" stroke-width="1.4"/></svg><span>Runs free on local models</span></span></td>
 
-<td class="st"><span class="status status-released">Released</span></td>
-<td class="links"><a href="https://scottconverse.github.io/productteam/">Website</a><a href="https://github.com/scottconverse/productteam">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/WorkflowWright/">WorkflowWright</a><span class="ver">0.3.0</span></td>
+<td role="cell" class="st"><span class="status status-released">Released</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/productteam/">Website</a><a href="https://github.com/scottconverse/productteam">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/WorkflowWright/">WorkflowWright</a><span class="ver">0.3.0</span></td>
 
-<td class="what">Designs agent workflows that give each step to code, an agent or a person, from one spec file.</td>
+<td role="cell" class="what">Designs agent workflows that give each step to code, an agent or a person, from one spec file.</td>
 
-<td class="st"><span class="status status-released">Released</span></td>
-<td class="links"><a href="https://scottconverse.github.io/WorkflowWright/">Website</a><a href="https://github.com/scottconverse/WorkflowWright">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/prompttools/">prompttools</a><span class="ver">1.0.1</span></td>
+<td role="cell" class="st"><span class="status status-released">Released</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/WorkflowWright/">Website</a><a href="https://github.com/scottconverse/WorkflowWright">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/prompttools/">prompttools</a><span class="ver">1.0.1</span></td>
 
-<td class="what">Lint, format, test and cost out LLM prompt files.</td>
+<td role="cell" class="what">Lint, format, test and cost out LLM prompt files.</td>
 
-<td class="st"><span class="status status-released">Released</span></td>
-<td class="links"><a href="https://scottconverse.github.io/prompttools/">Website</a><a href="https://github.com/scottconverse/prompttools">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/promptlint/">promptlint</a><span class="ver">0.3.0</span></td>
+<td role="cell" class="st"><span class="status status-released">Released</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/prompttools/">Website</a><a href="https://github.com/scottconverse/prompttools">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/promptlint/">promptlint</a><span class="ver">0.3.0</span></td>
 
-<td class="what">35 rules that catch ambiguity, risk and bloat in prompts.</td>
+<td role="cell" class="what">35 rules that catch ambiguity, risk and bloat in prompts.</td>
 
-<td class="st"><span class="status status-released">Released</span></td>
-<td class="links"><a href="https://scottconverse.github.io/promptlint/">Website</a><a href="https://github.com/scottconverse/promptlint">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/landing-page/">landing-page</a></td>
+<td role="cell" class="st"><span class="status status-released">Released</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/promptlint/">Website</a><a href="https://github.com/scottconverse/promptlint">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/landing-page/">landing-page</a></td>
 
-<td class="what">A skill that builds a project's website from what the code actually does.</td>
+<td role="cell" class="what">A skill that builds a project's website from what the code actually does.</td>
 
-<td class="st"><span class="status status-released">Released</span></td>
-<td class="links"><a href="https://scottconverse.github.io/landing-page/">Website</a><a href="https://github.com/scottconverse/landing-page">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/cowork-autonomy-kit/">Claude Code Windows Autonomy Kit</a><span class="ver">2.1.1</span></td>
+<td role="cell" class="st"><span class="status status-released">Released</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/landing-page/">Website</a><a href="https://github.com/scottconverse/landing-page">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/cowork-autonomy-kit/">Claude Code Windows Autonomy Kit</a><span class="ver">2.1.1</span></td>
 
-<td class="what">Full-permission Claude Code setup for Windows development machines.</td>
+<td role="cell" class="what">Full-permission Claude Code setup for Windows development machines.</td>
 
-<td class="st"><span class="status status-released">Released</span></td>
-<td class="links"><a href="https://scottconverse.github.io/cowork-autonomy-kit/">Website</a><a href="https://github.com/scottconverse/cowork-autonomy-kit">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/codex-desktop-autonomy-kit/">Codex Desktop Autonomy Kit</a><span class="ver">2.0.1</span></td>
+<td role="cell" class="st"><span class="status status-released">Released</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/cowork-autonomy-kit/">Website</a><a href="https://github.com/scottconverse/cowork-autonomy-kit">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/codex-desktop-autonomy-kit/">Codex Desktop Autonomy Kit</a><span class="ver">2.0.1</span></td>
 
-<td class="what">A click-first autonomy setup for Codex Desktop on Windows.</td>
+<td role="cell" class="what">A click-first autonomy setup for Codex Desktop on Windows.</td>
 
-<td class="st"><span class="status status-released">Released</span></td>
-<td class="links"><a href="https://scottconverse.github.io/codex-desktop-autonomy-kit/">Website</a><a href="https://github.com/scottconverse/codex-desktop-autonomy-kit">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/dsh-halo-research/">DSH Halo for Windows</a><span class="ver">0.3.23</span></td>
+<td role="cell" class="st"><span class="status status-released">Released</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/codex-desktop-autonomy-kit/">Website</a><a href="https://github.com/scottconverse/codex-desktop-autonomy-kit">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/dsh-halo-research/">DSH Halo for Windows</a><span class="ver">0.3.23</span></td>
 
-<td class="what">A community configuration for DeepSeek Harness with research tools.</td>
+<td role="cell" class="what">A community configuration for DeepSeek Harness with research tools.</td>
 
-<td class="st"><span class="status status-preview">Preview</span></td>
-<td class="links"><a href="https://scottconverse.github.io/dsh-halo-research/">Website</a><a href="https://github.com/scottconverse/dsh-halo-research">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/antigravity-agent-studio/">Antigravity Agent Studio</a></td>
+<td role="cell" class="st"><span class="status status-preview">Preview</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/dsh-halo-research/">Website</a><a href="https://github.com/scottconverse/dsh-halo-research">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/antigravity-agent-studio/">Antigravity Agent Studio</a></td>
 
-<td class="what">A multi-session agent studio bridging local GPU models and cloud models.<span class="lai"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="9" height="9" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="6" y="6" width="4" height="4" fill="currentColor"/><path d="M6 1v2.5M10 1v2.5M6 12.5V15M10 12.5V15M1 6h2.5M1 10h2.5M12.5 6H15M12.5 10H15" stroke="currentColor" stroke-width="1.4"/></svg><span>Bridges local GPU models in LM Studio</span></span></td>
+<td role="cell" class="what">A multi-session agent studio bridging local GPU models and cloud models.<span class="lai"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="9" height="9" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="6" y="6" width="4" height="4" fill="currentColor"/><path d="M6 1v2.5M10 1v2.5M6 12.5V15M10 12.5V15M1 6h2.5M1 10h2.5M12.5 6H15M12.5 10H15" stroke="currentColor" stroke-width="1.4"/></svg><span>Bridges local GPU models in LM Studio</span></span></td>
 
-<td class="st"><span class="status status-released">Released</span></td>
-<td class="links"><a href="https://scottconverse.github.io/antigravity-agent-studio/">Website</a><a href="https://github.com/scottconverse/antigravity-agent-studio">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/agent-pipeline-antigravity-suite/">Antigravity Agent Pipeline Suite</a></td>
+<td role="cell" class="st"><span class="status status-released">Released</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/antigravity-agent-studio/">Website</a><a href="https://github.com/scottconverse/antigravity-agent-studio">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/agent-pipeline-antigravity-suite/">Antigravity Agent Pipeline Suite</a></td>
 
-<td class="what">Multi-stage pipeline and audit plugins for the Antigravity agent.</td>
+<td role="cell" class="what">Multi-stage pipeline and audit plugins for the Antigravity agent.</td>
 
-<td class="st"><span class="status status-released">Released</span></td>
-<td class="links"><a href="https://scottconverse.github.io/agent-pipeline-antigravity-suite/">Website</a><a href="https://github.com/scottconverse/agent-pipeline-antigravity-suite">Code</a></td>
+<td role="cell" class="st"><span class="status status-released">Released</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/agent-pipeline-antigravity-suite/">Website</a><a href="https://github.com/scottconverse/agent-pipeline-antigravity-suite">Code</a></td>
 </tr></tbody></table></div>
-<div class="ledger-wrap"><table class="ledger"><caption>Earlier tools, kept for the record</caption><thead><tr><th scope="col">Product</th><th scope="col">What it does</th><th scope="col">Status</th><th scope="col">Links</th></tr></thead><tbody><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/devharmonics-v1/">DevHarmonics v1</a></td>
+<div class="ledger-wrap" id="earlier-tools-kept-for-the-record"><div class="interior-table-head"><h2>Earlier tools, kept for the record</h2></div><table class="ledger" role="table"><caption class="interior-sr-only">Earlier tools, kept for the record</caption><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Product</th><th role="columnheader" scope="col">What it does</th><th role="columnheader" scope="col">Status</th><th role="columnheader" scope="col">Links</th></tr></thead><tbody role="rowgroup"><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/devharmonics-v1/">DevHarmonics v1</a></td>
 
-<td class="what">The first DevHarmonics, rewritten as the current one.</td>
+<td role="cell" class="what">The first DevHarmonics, rewritten as the current one.</td>
 
-<td class="st"><span class="status status-archived">Archived</span></td>
-<td class="links"><a href="https://scottconverse.github.io/devharmonics-v1/">Website</a><a href="https://github.com/scottconverse/devharmonics-v1">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/GauntletGate/">GauntletGate</a></td>
+<td role="cell" class="st"><span class="status status-archived">Archived</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/devharmonics-v1/">Website</a><a href="https://github.com/scottconverse/devharmonics-v1">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/GauntletGate/">GauntletGate</a></td>
 
-<td class="what">A stage-gate a product must survive to advance.</td>
+<td role="cell" class="what">A stage-gate a product must survive to advance.</td>
 
-<td class="st"><span class="status status-archived">Archived</span></td>
-<td class="links"><a href="https://scottconverse.github.io/GauntletGate/">Website</a><a href="https://github.com/scottconverse/GauntletGate">Code</a></td>
-</tr><tr>
-<td class="name">proof-gate</td>
+<td role="cell" class="st"><span class="status status-archived">Archived</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/GauntletGate/">Website</a><a href="https://github.com/scottconverse/GauntletGate">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name">proof-gate</td>
 
-<td class="what">An adversarial build-and-verify loop for high-stakes work.</td>
+<td role="cell" class="what">An adversarial build-and-verify loop for high-stakes work.</td>
 
-<td class="st"><span class="status status-archived">Archived</span></td>
-<td class="links"><a href="https://github.com/scottconverse/proof-gate">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/coder-tdd-qa/">coder-tdd-qa</a></td>
+<td role="cell" class="st"><span class="status status-archived">Archived</span></td>
+<td role="cell" class="links"><a href="https://github.com/scottconverse/proof-gate">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/coder-tdd-qa/">coder-tdd-qa</a></td>
 
-<td class="what">A portable rulebook for test-driven, honestly verified agent coding.</td>
+<td role="cell" class="what">A portable rulebook for test-driven, honestly verified agent coding.</td>
 
-<td class="st"><span class="status status-archived">Archived</span></td>
-<td class="links"><a href="https://scottconverse.github.io/coder-tdd-qa/">Website</a><a href="https://github.com/scottconverse/coder-tdd-qa">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/visitor-audit/">visitor-audit</a></td>
+<td role="cell" class="st"><span class="status status-archived">Archived</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/coder-tdd-qa/">Website</a><a href="https://github.com/scottconverse/coder-tdd-qa">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/visitor-audit/">visitor-audit</a></td>
 
-<td class="what">Checks public pages the way a first-time visitor sees them.</td>
+<td role="cell" class="what">Checks public pages the way a first-time visitor sees them.</td>
 
-<td class="st"><span class="status status-archived">Archived</span></td>
-<td class="links"><a href="https://scottconverse.github.io/visitor-audit/">Website</a><a href="https://github.com/scottconverse/visitor-audit">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/hallucination-firewall/">hallucination-firewall</a></td>
+<td role="cell" class="st"><span class="status status-archived">Archived</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/visitor-audit/">Website</a><a href="https://github.com/scottconverse/visitor-audit">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/hallucination-firewall/">hallucination-firewall</a></td>
 
-<td class="what">A structure a hallucination can't get through. Now a hook.</td>
+<td role="cell" class="what">A structure a hallucination can't get through. Now a hook.</td>
 
-<td class="st"><span class="status status-archived">Archived</span></td>
-<td class="links"><a href="https://scottconverse.github.io/hallucination-firewall/">Website</a><a href="https://github.com/scottconverse/hallucination-firewall">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/AntiStallClaude/">AntiStallClaude</a></td>
+<td role="cell" class="st"><span class="status status-archived">Archived</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/hallucination-firewall/">Website</a><a href="https://github.com/scottconverse/hallucination-firewall">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/AntiStallClaude/">AntiStallClaude</a></td>
 
-<td class="what">Stopped agents from quitting early. Now the sprint gate.</td>
+<td role="cell" class="what">Stopped agents from quitting early. Now the sprint gate.</td>
 
-<td class="st"><span class="status status-archived">Archived</span></td>
-<td class="links"><a href="https://scottconverse.github.io/AntiStallClaude/">Website</a><a href="https://github.com/scottconverse/AntiStallClaude">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/agent-pipeline-claude/">agent-pipeline-claude</a></td>
+<td role="cell" class="st"><span class="status status-archived">Archived</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/AntiStallClaude/">Website</a><a href="https://github.com/scottconverse/AntiStallClaude">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/agent-pipeline-claude/">agent-pipeline-claude</a></td>
 
-<td class="what">Scope contracts for multi-step Claude Code work.</td>
+<td role="cell" class="what">Scope contracts for multi-step Claude Code work.</td>
 
-<td class="st"><span class="status status-archived">Archived</span></td>
-<td class="links"><a href="https://scottconverse.github.io/agent-pipeline-claude/">Website</a><a href="https://github.com/scottconverse/agent-pipeline-claude">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/agent-pipeline-codex/">agent-pipeline-codex</a></td>
+<td role="cell" class="st"><span class="status status-archived">Archived</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/agent-pipeline-claude/">Website</a><a href="https://github.com/scottconverse/agent-pipeline-claude">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/agent-pipeline-codex/">agent-pipeline-codex</a></td>
 
-<td class="what">The Codex counterpart.</td>
+<td role="cell" class="what">The Codex counterpart.</td>
 
-<td class="st"><span class="status status-archived">Archived</span></td>
-<td class="links"><a href="https://scottconverse.github.io/agent-pipeline-codex/">Website</a><a href="https://github.com/scottconverse/agent-pipeline-codex">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/claude-dev-loop/">claude-dev-loop</a></td>
+<td role="cell" class="st"><span class="status status-archived">Archived</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/agent-pipeline-codex/">Website</a><a href="https://github.com/scottconverse/agent-pipeline-codex">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/claude-dev-loop/">claude-dev-loop</a></td>
 
-<td class="what">A vault-and-loop development operating system.</td>
+<td role="cell" class="what">A vault-and-loop development operating system.</td>
 
-<td class="st"><span class="status status-archived">Archived</span></td>
-<td class="links"><a href="https://scottconverse.github.io/claude-dev-loop/">Website</a><a href="https://github.com/scottconverse/claude-dev-loop">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/codex-dev-loop/">codex-dev-loop</a></td>
+<td role="cell" class="st"><span class="status status-archived">Archived</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/claude-dev-loop/">Website</a><a href="https://github.com/scottconverse/claude-dev-loop">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/codex-dev-loop/">codex-dev-loop</a></td>
 
-<td class="what">The Codex counterpart.</td>
+<td role="cell" class="what">The Codex counterpart.</td>
 
-<td class="st"><span class="status status-archived">Archived</span></td>
-<td class="links"><a href="https://scottconverse.github.io/codex-dev-loop/">Website</a><a href="https://github.com/scottconverse/codex-dev-loop">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/codex-factory/">Codex Factory</a></td>
+<td role="cell" class="st"><span class="status status-archived">Archived</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/codex-dev-loop/">Website</a><a href="https://github.com/scottconverse/codex-dev-loop">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/codex-factory/">Codex Factory</a></td>
 
-<td class="what">Gave AI workers a shift, not a blank check. Now the Codex lane of DevHarmonics.</td>
+<td role="cell" class="what">Gave AI workers a shift, not a blank check. Now the Codex lane of DevHarmonics.</td>
 
-<td class="st"><span class="status status-archived">Archived</span></td>
-<td class="links"><a href="https://scottconverse.github.io/codex-factory/">Website</a><a href="https://github.com/scottconverse/codex-factory">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/rigor-suite/">rigor-suite</a></td>
+<td role="cell" class="st"><span class="status status-archived">Archived</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/codex-factory/">Website</a><a href="https://github.com/scottconverse/codex-factory">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/rigor-suite/">rigor-suite</a></td>
 
-<td class="what">One-command install for the first verification toolset.</td>
+<td role="cell" class="what">One-command install for the first verification toolset.</td>
 
-<td class="st"><span class="status status-archived">Archived</span></td>
-<td class="links"><a href="https://scottconverse.github.io/rigor-suite/">Website</a><a href="https://github.com/scottconverse/rigor-suite">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/stack/">stack</a></td>
+<td role="cell" class="st"><span class="status status-archived">Archived</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/rigor-suite/">Website</a><a href="https://github.com/scottconverse/rigor-suite">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/stack/">stack</a></td>
 
-<td class="what">The first-generation bundle.</td>
+<td role="cell" class="what">The first-generation bundle.</td>
 
-<td class="st"><span class="status status-archived">Archived</span></td>
-<td class="links"><a href="https://scottconverse.github.io/stack/">Website</a><a href="https://github.com/scottconverse/stack">Code</a></td>
-</tr><tr>
-<td class="name">fleet-smoke</td>
+<td role="cell" class="st"><span class="status status-archived">Archived</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/stack/">Website</a><a href="https://github.com/scottconverse/stack">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name">fleet-smoke</td>
 
-<td class="what">A two-minute health check for an agent tool fleet.</td>
+<td role="cell" class="what">A two-minute health check for an agent tool fleet.</td>
 
-<td class="st"><span class="status status-archived">Archived</span></td>
-<td class="links"><a href="https://github.com/scottconverse/fleet-smoke">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/hardgate/">hardgate</a></td>
+<td role="cell" class="st"><span class="status status-archived">Archived</span></td>
+<td role="cell" class="links"><a href="https://github.com/scottconverse/fleet-smoke">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/hardgate/">hardgate</a></td>
 
-<td class="what">Hard enforcement that made Claude Code follow its rules. Now the command gate.</td>
+<td role="cell" class="what">Hard enforcement that made Claude Code follow its rules. Now the command gate.</td>
 
-<td class="st"><span class="status status-archived">Archived</span></td>
-<td class="links"><a href="https://scottconverse.github.io/hardgate/">Website</a><a href="https://github.com/scottconverse/hardgate">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/patent-analyzer-app/">Patent Analyzer</a></td>
+<td role="cell" class="st"><span class="status status-archived">Archived</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/hardgate/">Website</a><a href="https://github.com/scottconverse/hardgate">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/patent-analyzer-app/">Patent Analyzer</a></td>
 
-<td class="what">The app that became PatentForge.</td>
+<td role="cell" class="what">The app that became PatentForge.</td>
 
-<td class="st"><span class="status status-archived">Archived</span></td>
-<td class="links"><a href="https://scottconverse.github.io/patent-analyzer-app/">Website</a><a href="https://github.com/scottconverse/patent-analyzer-app">Code</a></td>
-</tr><tr>
-<td class="name"><a class="pname" href="https://scottconverse.github.io/patentforge-cloud-legacy/">PatentForge Cloud (legacy)</a></td>
+<td role="cell" class="st"><span class="status status-archived">Archived</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/patent-analyzer-app/">Website</a><a href="https://github.com/scottconverse/patent-analyzer-app">Code</a></td>
+</tr><tr role="row">
+<td role="cell" class="name"><a class="pname" href="https://scottconverse.github.io/patentforge-cloud-legacy/">PatentForge Cloud (legacy)</a></td>
 
-<td class="what">The first, self-hosted web version of PatentForge.</td>
+<td role="cell" class="what">The first, self-hosted web version of PatentForge.</td>
 
-<td class="st"><span class="status status-archived">Archived</span></td>
-<td class="links"><a href="https://scottconverse.github.io/patentforge-cloud-legacy/">Website</a><a href="https://github.com/scottconverse/patentforge-cloud-legacy">Code</a></td>
+<td role="cell" class="st"><span class="status status-archived">Archived</span></td>
+<td role="cell" class="links"><a href="https://scottconverse.github.io/patentforge-cloud-legacy/">Website</a><a href="https://github.com/scottconverse/patentforge-cloud-legacy">Code</a></td>
 </tr></tbody></table></div>
 </div></section>
 </main>
-<footer class="site-foot"><div class="wrap">
-<div><h2>Fork Commons</h2><p>Free, open-source software for town halls, newsrooms, public media and workshops, held in trust for the public. Forming as a nonprofit.</p></div>
-<div><h2>Programs</h2><ul><li><a href="townlight.html">TownLight</a></li><li><a href="local-news.html">Local News Network</a></li><li><a href="public-media.html">PublicCast</a></li><li><a href="makers.html">TinkerCommons</a></li><li><a href="everyday.html">Everyday</a></li></ul></div>
-<div><h2>Read</h2><ul><li><a href="https://scottconverse.substack.com/p/open-source-the-world-all-of-it">Open-Source the World. All of It.</a></li><li><a href="core.html">The shared core</a></li><li><a href="community-ai.html">Community AI</a></li><li><a href="workshop.html">How it's built</a></li><li><a href="about.html">About</a></li></ul></div>
-<div><h2>Code</h2><ul><li><a href="https://github.com/forkcommons">Fork Commons on GitHub</a></li><li><a href="https://github.com/townlight">TownLight on GitHub</a></li><li><a href="https://github.com/scottconverse">Scott Converse on GitHub</a></li><li><a href="https://www.linkedin.com/in/scottgconverse/">Scott Converse on LinkedIn</a></li></ul></div>
-</div></footer>
+<footer class="site-footer"><div class="site-width"><div class="footer-top"><a class="wordmark" href="index.html"><img src="assets/fork.svg" alt="" width="42" height="42">Fork Commons</a><nav aria-label="Footer navigation"><a href="index.html#projects">Projects</a><a href="core.html">Shared core</a><a href="workshop.html">Workshop</a><a href="about.html">About</a><a href="get-involved.html">Get involved</a></nav></div><div class="footer-bottom"><span>Public-interest software · Longmont, Colorado</span><div><a href="credits.html">Image credits</a><a href="https://github.com/forkcommons">GitHub ↗</a></div></div></div></footer>
 </body>
 </html>

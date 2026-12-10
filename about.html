@@ -1,32 +1,45 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>About | Fork Commons</title>
-<meta name="description" content="Why Fork Commons exists, who builds it, and where things stand.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Rokkitt:wght@600;700;800;900&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Why Fork Commons exists, who builds it, and where things stand.">
+  <title>About Fork Commons | Fork Commons</title>
+  <link rel="icon" href="assets/fork.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="interior.css">
+  <script src="site.js" defer></script>
+  
 </head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="site-head"><div class="wrap">
-<a class="mark wood routed" href="index.html"><svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 3v12"/><path d="M5 10.5c0-3.5 8-3 8-6.5V3"/></g><circle cx="5" cy="15" r="2" fill="currentColor"/><circle cx="13" cy="3" r="2" fill="currentColor"/><circle cx="5" cy="3" r="2" fill="currentColor"/></svg><span>Fork Commons</span></a>
-<nav aria-label="Main" class="nav-wide"><ul class="nav">
-<li><details class="drop"><summary>Programs</summary><ul><li><a href="townlight.html"><svg class="mini" viewBox="0 0 52 52" aria-hidden="true" focusable="false"><rect class="bark" x="4" y="0" width="44" height="52" rx="10"/><circle class="blaze" cx="26" cy="26" r="13"/></svg>TownLight</a></li><li><a href="local-news.html"><svg class="mini" viewBox="0 0 52 52" aria-hidden="true" focusable="false"><rect class="bark" x="4" y="0" width="44" height="52" rx="10"/><rect class="blaze" x="15" y="15" width="22" height="22" rx="1.5"/></svg>Local News Network</a></li><li><a href="public-media.html"><svg class="mini" viewBox="0 0 52 52" aria-hidden="true" focusable="false"><rect class="bark" x="4" y="0" width="44" height="52" rx="10"/><rect class="blaze" x="16" y="16" width="20" height="20" transform="rotate(45 26 26)"/></svg>PublicCast</a></li><li><a href="makers.html"><svg class="mini" viewBox="0 0 52 52" aria-hidden="true" focusable="false"><rect class="bark" x="4" y="0" width="44" height="52" rx="10"/><path class="blaze" d="M26 11 L40 37 L12 37 Z"/></svg>TinkerCommons</a></li><li><a href="everyday.html"><svg class="mini" viewBox="0 0 52 52" aria-hidden="true" focusable="false"><rect class="bark" x="4" y="0" width="44" height="52" rx="10"/><rect class="blaze" x="19" y="9" width="14" height="34" rx="1.5"/></svg>Everyday</a></li></ul></details></li>
-<li><a href="core.html">The core</a></li><li><a href="community-ai.html">Community AI</a></li><li><a href="workshop.html">Workshop</a></li><li><a href="about.html" aria-current="page">About</a></li>
-<li><a class="nav-cta" href="get-involved.html">Get involved</a></li>
-</ul></nav>
-<details class="menu"><summary aria-label="Open menu">Menu</summary><nav aria-label="Main, small screens"><ul class="nav"><li><a href="index.html">Home</a></li><li><a href="townlight.html">TownLight</a></li><li><a href="local-news.html">Local News Network</a></li><li><a href="public-media.html">PublicCast</a></li><li><a href="makers.html">TinkerCommons</a></li><li><a href="everyday.html">Everyday</a></li><li><a href="core.html">The core</a></li><li><a href="community-ai.html">Community AI</a></li><li><a href="workshop.html">Workshop</a></li><li><a href="about.html" aria-current="page">About</a></li><li><a href="get-involved.html">Get involved</a></li></ul></nav></details>
-</div></header>
+<body class="interior-page interior-about">
+  <a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="wordmark" href="index.html" aria-label="Fork Commons home"><img src="assets/fork.svg" alt="" width="42" height="42">Fork Commons</a>
+    <button class="menu-toggle" aria-controls="site-nav" aria-expanded="false" hidden>Menu <span aria-hidden="true">☰</span></button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a href="index.html#projects">Projects</a><a href="index.html#mission">Mission</a><a href="community-ai.html">Community AI</a><a href="about.html" aria-current="page">About</a>
+      <a class="nav-action" href="get-involved.html">Get involved <span aria-hidden="true">→</span></a>
+    </nav>
+  </div>
+</header>
 <main id="main">
-<section class="page-head plain"><div class="wrap"><div class="text">
+<section class="page-head"><div class="wrap"><div class="text">
+<p class="interior-overline">Public-interest stewardship</p>
 <h1>About Fork Commons</h1>
 <p class="lede">An emerging home for public-interest software: a permanent place for free software that can't be taken away from the people who depend on it.</p>
-</div></div></section>
-<section class="section"><div class="wrap rent">
+</div>
+<figure class="interior-blueprint" aria-hidden="true">
+  <svg viewBox="0 0 380 320" fill="none">
+    <path class="blueprint-frame" d="M15 31V15h16m318 0h16v16m0 258v16h-16m-318 0H15v-16M185 15h10m-5-5v10m-5 285h10m-5-5v10M15 155v10m-5-5h10m345-5v10m-5-5h10"/>
+    <path class="blueprint-drawing" d="M58 246h262M70 241v-77l59-47 59 47v77M109 241v-47h40v47m-79-77h118M215 241V83h78v158m-90-158h102l-51-35zM232 100v35h15v-35zm29 0v35h15v-35zm-29 53v35h15v-35zm29 0v35h15v-35zm11 52v36m-36 0v-32h36M53 200h17m118 0h28m77 0h22"/>
+    <path class="blueprint-measure" d="M47 265h281m-281-9v18m281-18v18M92 145V78m-17 0h34"/>
+  </svg>
+  <figcaption>Civic infrastructure cross-section</figcaption>
+</figure>
+</div></section>
+<nav class="page-index" aria-label="On this page"><div class="wrap"><span>On this page</span><ul><li><a href="#why-this-exists">Why this exists</a></li><li><a href="#founder">Who builds it</a></li></ul></div></nav>
+<section class="section" id="why-this-exists"><div class="wrap rent">
 <div class="prose">
 <h2>Why this exists</h2>
 <p>Open-source code is a beginning, not an institution. Keeping essential software useful for decades takes maintenance, governance, documentation, security, money, and a way for communities to cooperate.</p>
@@ -34,14 +47,14 @@
 <p><a href="https://scottconverse.substack.com/p/open-source-the-world-all-of-it">Read Open-Source the World. All of It.</a></p>
 </div>
 <div class="books">
-<h3 style="font-size:1.3rem;margin-bottom:14px">Open books</h3>
+<h3>Open books</h3>
 <dl>
 <dt>Legal status</dt><dd>Forming as a nonprofit. Not yet incorporated.</dd>
 <dt>Money taken</dt><dd>None yet. No donations, grants or investors.</dd>
 <dt>Products</dt><dd>52 in five programs, 47 shipping</dd>
 <dt>Source code</dt><dd>All public on GitHub</dd>
 </dl>
-<p class="muted" style="margin-top:14px;font-size:.875rem">Filings, funding and spending will be published here once there are any.</p>
+<p class="muted">Filings, funding and spending will be published here once there are any.</p>
 </div>
 </div></section>
 <section class="section" id="founder"><div class="wrap founder">
@@ -54,7 +67,7 @@
 <p>In his mid-fifties he decided he had enough money and stopped chasing more. Since then he has built what nobody will pay to build because it needs to exist. Fork Commons is where that work now lives, held in trust so it outlasts him.</p>
 <p>His philosophy fits in two words, said happily while looking up at the sun: nothing matters. If nothing matters in the cosmic sense, you're free to choose what does. He chose infrastructure, community, and the stubborn belief that broken systems can be replaced with better ones.</p>
 <figure class="portrait">
-<img src="assets/scott-converse.jpg" width="400" height="400" alt="Scott Converse, white-haired, in a dark jacket and black turtleneck">
+<img loading="lazy" decoding="async" src="assets/scott-converse.jpg" width="400" height="400" alt="Scott Converse, white-haired, in a dark jacket and black turtleneck">
 <figcaption><strong>Scott Converse</strong><span>Longmont, Colorado. CU Boulder, economics and philosophy.</span>
 <span class="elsewhere"><a href="https://www.linkedin.com/in/scottgconverse/">LinkedIn</a><a href="https://scottconverse.substack.com/">Substack</a><a href="https://github.com/scottconverse">GitHub</a></span></figcaption>
 </figure>
@@ -75,11 +88,6 @@
 </ol>
 </div></section>
 </main>
-<footer class="site-foot"><div class="wrap">
-<div><h2>Fork Commons</h2><p>Free, open-source software for town halls, newsrooms, public media and workshops, held in trust for the public. Forming as a nonprofit.</p></div>
-<div><h2>Programs</h2><ul><li><a href="townlight.html">TownLight</a></li><li><a href="local-news.html">Local News Network</a></li><li><a href="public-media.html">PublicCast</a></li><li><a href="makers.html">TinkerCommons</a></li><li><a href="everyday.html">Everyday</a></li></ul></div>
-<div><h2>Read</h2><ul><li><a href="https://scottconverse.substack.com/p/open-source-the-world-all-of-it">Open-Source the World. All of It.</a></li><li><a href="core.html">The shared core</a></li><li><a href="community-ai.html">Community AI</a></li><li><a href="workshop.html">How it's built</a></li><li><a href="about.html">About</a></li></ul></div>
-<div><h2>Code</h2><ul><li><a href="https://github.com/forkcommons">Fork Commons on GitHub</a></li><li><a href="https://github.com/townlight">TownLight on GitHub</a></li><li><a href="https://github.com/scottconverse">Scott Converse on GitHub</a></li><li><a href="https://www.linkedin.com/in/scottgconverse/">Scott Converse on LinkedIn</a></li></ul></div>
-</div></footer>
+<footer class="site-footer"><div class="site-width"><div class="footer-top"><a class="wordmark" href="index.html"><img src="assets/fork.svg" alt="" width="42" height="42">Fork Commons</a><nav aria-label="Footer navigation"><a href="index.html#projects">Projects</a><a href="core.html">Shared core</a><a href="workshop.html">Workshop</a><a href="about.html">About</a><a href="get-involved.html">Get involved</a></nav></div><div class="footer-bottom"><span>Public-interest software · Longmont, Colorado</span><div><a href="credits.html">Image credits</a><a href="https://github.com/forkcommons">GitHub ↗</a></div></div></div></footer>
 </body>
 </html>

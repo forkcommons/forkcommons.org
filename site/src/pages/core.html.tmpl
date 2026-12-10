@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The shared components under every Fork Commons program, and TownCompute, the community AI utility in development.">
+  <title>The shared core | Fork Commons</title>
+  <link rel="icon" href="assets/fork.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="interior.css">
+  <script src="site.js" defer></script>
+  
+</head>
+<body class="interior-page interior-core">
+  <a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="wordmark" href="index.html" aria-label="Fork Commons home"><img src="assets/fork.svg" alt="" width="42" height="42">Fork Commons</a>
+    <button class="menu-toggle" aria-controls="site-nav" aria-expanded="false" hidden>Menu <span aria-hidden="true">☰</span></button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a href="index.html#projects">Projects</a><a href="index.html#mission">Mission</a><a href="community-ai.html">Community AI</a><a href="about.html">About</a>
+      <a class="nav-action" href="get-involved.html">Get involved <span aria-hidden="true">→</span></a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-head"><div class="wrap"><div class="text">
+<p class="interior-overline">Shared infrastructure</p>
+<h1>The shared core</h1>
+<p class="lede">The parts every program needs, built once: turning recordings into text, pulling records from the systems towns already use, answering questions with the source attached, and soon, the intelligence underneath it all.</p>
+</div>
+<figure class="interior-blueprint" aria-hidden="true">
+  <svg viewBox="0 0 380 320" fill="none">
+    <path class="blueprint-frame" d="M15 31V15h16m318 0h16v16m0 258v16h-16m-318 0H15v-16M185 15h10m-5-5v10m-5 285h10m-5-5v10M15 155v10m-5-5h10m345-5v10m-5-5h10"/>
+    <path class="blueprint-drawing" d="M55 110l135-72 135 72-135 73zM55 110v19l135 72 135-72v-19M190 183v18M55 156l135 73 135-73M55 156v19l135 73 135-73v-19M190 229v19M55 202l135 73 135-73M55 202v19l135 73 135-73v-19M190 275v19M106 110l84-45 83 45-83 45z"/>
+    <path class="blueprint-measure" d="M190 97L237 121 190 147 143 121Z M81 145v57m218-57v57M125 235v28m130-28v28"/>
+  </svg>
+  <figcaption>Exploded system drawing</figcaption>
+</figure>
+</div></section>
+<nav class="page-index" aria-label="On this page"><div class="wrap"><span>On this page</span><ul><li><a href="#which-program-uses-which-shared-part">Which program uses which shared part</a></li><li><a href="#inside-townlight-core-how-a-town-s-records-stay-safe">Inside TownLight Core: how a town&#x27;s records stay safe</a></li><li><a href="#components">Components</a></li><li><a href="#next-ai-the-community-owns">Next: AI the community owns</a></li></ul></div></nav>
+<section class="section"><div class="wrap"><div class="ledger-wrap" id="which-program-uses-which-shared-part"><div class="interior-table-head"><h2>Which program uses which shared part</h2></div><div class="matrix-scroll" role="region" aria-label="Program and component matrix" tabindex="0">{{table:which-program-uses-which-shared-part}}</div></div>
+<p class="legend-note"><span class="cm-dot"></span> uses it today &nbsp; <span class="cm-dot planned"></span> will use it (coming) &nbsp; <span class="cm-none"></span> does not use it</p></div></section>
+<section class="section flow-sec" id="inside-townlight-core-how-a-town-s-records-stay-safe"><div class="wrap">
+<div class="head"><h2>Inside TownLight Core: how a town's records stay safe</h2><p>Core is the foundation under every TownLight product. This is its main path, from a named sign-in to a backup you can actually restore.</p></div>
+<div class="figwrap" tabindex="0" role="region" aria-label="Scrollable architecture diagram">
+<svg class="flow" viewBox="0 0 1100 210" role="img" aria-label="TownLight Core safekeeping workflow: Sign in, then Check health, then Apply the rules, then Keep every version, then Back up, then Restore"><path d="M91.66666666666667 78 C183.33333333333334 116 183.33333333333331 116 275 78 C366.6666666666667 40 366.6666666666667 40 458.33333333333337 78 C550 116 550 116 641.6666666666666 78 C733.3333333333333 40 733.3333333333334 40 825 78 C916.6666666666666 116 916.6666666666667 116 1008.3333333333334 78" class="fl-trail"/><g transform="translate(91.66666666666667,78)"><circle r="52" class="fl-disc"/><circle r="52" class="fl-ring"/><g transform="translate(-24,-24)" class="fl-icon"><circle cx="24" cy="15" r="8"/><path d="M9 41 C9 30 16 26 24 26 C32 26 39 30 39 41"/></g></g>
+<text x="91.66666666666667" y="166" text-anchor="middle" class="fl-t">Sign in</text><text x="91.66666666666667" y="188" text-anchor="middle" class="fl-s">A named staff account</text><g transform="translate(275,78)"><circle r="52" class="fl-disc"/><circle r="52" class="fl-ring"/><g transform="translate(-24,-24)" class="fl-icon"><circle cx="24" cy="24" r="16"/><path d="M16 24 L22 30 L33 18"/></g></g>
+<text x="275" y="166" text-anchor="middle" class="fl-t">Check health</text><text x="275" y="188" text-anchor="middle" class="fl-s">Setup, settings, readiness</text><g transform="translate(458.33333333333337,78)"><circle r="52" class="fl-disc"/><circle r="52" class="fl-ring"/><g transform="translate(-24,-24)" class="fl-icon"><circle cx="24" cy="24" r="7"/><path d="M24 6 V12 M24 36 V42 M6 24 H12 M36 24 H42 M11 11 L15 15 M33 33 L37 37 M37 11 L33 15 M15 33 L11 37"/><circle cx="24" cy="24" r="13"/></g></g>
+<text x="458.33333333333337" y="166" text-anchor="middle" class="fl-t">Apply the rules</text><text x="458.33333333333337" y="188" text-anchor="middle" class="fl-s">Identity and validation</text><g transform="translate(641.6666666666666,78)"><circle r="52" class="fl-disc"/><circle r="52" class="fl-ring"/><g transform="translate(-24,-24)" class="fl-icon"><rect x="10" y="21" width="28" height="20" rx="3"/><path d="M16 21 V15 C16 6 32 6 32 15 V21"/><circle cx="24" cy="31" r="3"/></g></g>
+<text x="641.6666666666666" y="166" text-anchor="middle" class="fl-t">Keep every version</text><text x="641.6666666666666" y="188" text-anchor="middle" class="fl-s">Originals and provenance</text><g transform="translate(825,78)"><circle r="52" class="fl-disc"/><circle r="52" class="fl-ring"/><g transform="translate(-24,-24)" class="fl-icon"><rect x="7" y="14" width="34" height="24" rx="3"/><circle cx="24" cy="26" r="7"/><path d="M17 14 L20 9 H28 L31 14"/></g></g>
+<text x="825" y="166" text-anchor="middle" class="fl-t">Back up</text><text x="825" y="188" text-anchor="middle" class="fl-s">Stop writers, then snapshot</text><g transform="translate(1008.3333333333334,78)"><circle r="52" class="fl-disc"/><circle r="52" class="fl-ring"/><g transform="translate(-24,-24)" class="fl-icon"><rect x="12" y="7" width="24" height="34" rx="2"/><circle cx="30" cy="25" r="2"/><path d="M6 41 H42"/></g></g>
+<text x="1008.3333333333334" y="166" text-anchor="middle" class="fl-t">Restore</text><text x="1008.3333333333334" y="188" text-anchor="middle" class="fl-s">Start, then check it</text></svg></div>
+<p class="legend-note">Drawn from TownLight Core's architecture. <a href="https://townlight.github.io/manuals/core.html">Read the Core manual</a></p>
+</div></section>
+<section class="section"><div class="wrap"><div class="ledger-wrap" id="components"><div class="interior-table-head"><h2>Components</h2></div>{{table:components}}</div></div></section>
+<section class="section" id="next-ai-the-community-owns"><div class="wrap"><div class="survey">
+<div>
+<span class="stake">In development: TownCompute</span>
+<h2>Next: AI the community owns</h2>
+<p>The civic tools here lean on AI. The next step is making sure that intelligence belongs to the community too, so a town that leaves one landlord doesn't move in with another.</p>
+<p>The first piece is <a href="https://forkcommons.github.io/towncompute/">TownCompute</a>. It already runs in a developer setup: a private chat page for members, a staff dashboard, monthly allowances, usage receipts and backups. Local machines answer first. Its installers are built but not published yet.</p>
+<p>The plan: own the core, rent the overflow, keep the switch. Openly licensed models run on machines the community owns, connected over Longmont's own fiber. One gateway meters every request, enforces the cooperative's rules, and can send overflow to whichever host is serving the same open models best that week.</p>
+</div>
+<div>
+<ul>
+<li><strong>Shared machines get more done.</strong> Serving many people at once lets one machine produce many times the output it would for a single user. That's the math that makes a town-sized utility work.</li>
+<li><strong>Open models are close behind.</strong> Independent tracking puts the best open models a matter of months behind the best closed ones, plenty for summarizing a meeting, searching records or drafting a grant letter.</li>
+<li><strong>Sensitive records stay home.</strong> City work runs on separate, locked-down hardware that never touches the public service.</li>
+<li><strong>Library card sign-in.</strong> Residents get an allowance, and the civic apps here become the first users on day one.</li>
+<li><strong>Neighbors can share capacity.</strong> Members can lend spare machines overnight, and town utilities can link up, settling accounts the way libraries handle interlibrary loans.</li>
+</ul>
+<p><a class="more" href="community-ai.html">See the full plan for a community AI utility</a></p>
+</div>
+</div></div></section>
+</main>
+<footer class="site-footer"><div class="site-width"><div class="footer-top"><a class="wordmark" href="index.html"><img src="assets/fork.svg" alt="" width="42" height="42">Fork Commons</a><nav aria-label="Footer navigation"><a href="index.html#projects">Projects</a><a href="core.html">Shared core</a><a href="workshop.html">Workshop</a><a href="about.html">About</a><a href="get-involved.html">Get involved</a></nav></div><div class="footer-bottom"><span>Public-interest software · Longmont, Colorado</span><div><a href="credits.html">Image credits</a><a href="https://github.com/forkcommons">GitHub ↗</a></div></div></div></footer>
+</body>
+</html>

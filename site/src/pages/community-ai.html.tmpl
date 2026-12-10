@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A plan for community-owned AI: open models on town-owned machines, over Longmont's own fiber.">
+  <title>Community AI | Fork Commons</title>
+  <link rel="icon" href="assets/fork.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="interior.css">
+  <script src="site.js" defer></script>
+  
+</head>
+<body class="interior-page interior-community-ai">
+  <a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="wordmark" href="index.html" aria-label="Fork Commons home"><img src="assets/fork.svg" alt="" width="42" height="42">Fork Commons</a>
+    <button class="menu-toggle" aria-controls="site-nav" aria-expanded="false" hidden>Menu <span aria-hidden="true">☰</span></button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a href="index.html#projects">Projects</a><a href="index.html#mission">Mission</a><a href="community-ai.html" aria-current="page">Community AI</a><a href="about.html">About</a>
+      <a class="nav-action" href="get-involved.html">Get involved <span aria-hidden="true">→</span></a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-head"><div class="wrap"><div class="text">
+<p class="interior-overline">Community-owned infrastructure</p>
+<span class="stake">In development: TownCompute</span>
+<h1>Community AI</h1>
+<p class="lede">Every civic tool here gets smarter with AI. The plan is to make that intelligence belong to the community too: openly licensed models, running on machines the town owns, over the fiber Longmont already built.</p>
+<div class="actions"><a class="btn btn-primary" href="https://forkcommons.github.io/towncompute/">See TownCompute</a><a class="btn btn-quiet" href="#start">See how Longmont could start</a><a class="btn btn-quiet" href="https://scottconverse.substack.com/p/open-source-the-world-all-of-it">Read the essay</a></div>
+</div>
+<figure class="interior-blueprint" aria-hidden="true">
+  <svg viewBox="0 0 380 320" fill="none">
+    <path class="blueprint-frame" d="M15 31V15h16m318 0h16v16m0 258v16h-16m-318 0H15v-16M185 15h10m-5-5v10m-5 285h10m-5-5v10M15 155v10m-5-5h10m345-5v10m-5-5h10"/>
+    <path class="blueprint-drawing" d="M149 111h82v76h-82zM162 126h56v11h-56zm0 17h56v11h-56zm0 17h56v11h-56zM47 58h66v54H47zm221 0h66v54h-66zM47 193h66v54H47zm221 0h66v54h-66zM59 73h42m-42 12h42m-42 12h42m179-24h42m-42 12h42m-42 12h42M59 208h42m-42 12h42m-42 12h42m179-24h42m-42 12h42m-42 12h42"/>
+    <path class="blueprint-measure" d="M113 84h77v27m77-27h-77m-77 136h77v-33m77 33h-77M149 149h-39m121 0h39"/>
+  </svg>
+  <figcaption>Federated compute plan</figcaption>
+</figure>
+</div></section>
+<nav class="page-index" aria-label="On this page"><div class="wrap"><span>On this page</span><ul><li><a href="#ownership-model">Ownership model</a></li><li><a href="#from-one-computer-to-a-whole-region">From one computer to a whole region</a></li><li><a href="#why-a-town-can-pull-this-off">Why a town can pull this off</a></li><li><a href="#architecture">How it fits together</a></li><li><a href="#three-pools-of-computers">Three pools of computers</a></li><li><a href="#answers-with-the-receipts">Answers with the receipts</a></li><li><a href="#then-towns-link-up">Then towns link up</a></li><li><a href="#start">How Longmont could start</a></li><li><a href="#share-the-computing-keep-the-public-s-data-public">Share the computing. Keep the public&#x27;s data public.</a></li></ul></div></nav><div class="page-notices"><div class="wrap"><p class="legend-note"><strong>TownCompute is the first piece, and it is in development.</strong> It already runs in a developer setup: a private chat page for members, a staff dashboard, monthly allowances, usage receipts and backups. Local machines answer first, and paid backup providers answer only when they cannot. Installers for Windows, macOS and Linux are built but not published yet.</p><p class="legend-note"><a href="https://www.youtube.com/watch?v=TMEKbOPEVXg&amp;t=171s">Watch the TownCompute part of our overview video</a> (starts at 2:51, about 30 seconds).</p></div></div>
+
+<section class="section" id="ownership-model"><div class="wrap">
+<h2 class="interior-sr-only">Ownership model</h2>
+<div class="motto">
+<div><span class="mword">Own</span><span>the core</span><p>Community machines run the public service and the civic apps, and hold the city's sensitive work.</p></div>
+<div><span class="mword">Rent</span><span>the overflow</span><p>When demand spikes, the gateway sends routine work to whichever host serves the same open models best that week.</p></div>
+<div><span class="mword">Keep</span><span>the switch</span><p>Open models and a standard API mean no single company can raise the price or change the terms on you.</p></div>
+</div>
+</div></section>
+
+<section class="section" id="from-one-computer-to-a-whole-region"><div class="wrap">
+<div class="head"><h2>From one computer to a whole region</h2><p>Local AI already works on one machine. The utility takes it to the town, and linked utilities take it to the region.</p></div>
+<div class="figwrap" tabindex="0" role="region" aria-label="Scrollable architecture diagram">
+{{scales}}</div>
+</div></section>
+
+<section class="section" id="why-a-town-can-pull-this-off"><div class="wrap">
+<div class="head"><h2>Why a town can pull this off</h2><p>Five things are already true.</p></div>
+<ul class="wins">
+<li><strong>Sharing multiplies the machine.</strong><span>A machine can serve many people at once for barely more effort than one. LMSYS measured a small model on a single desktop AI machine going from 20.5 tokens per second for one user to 368 for 32 requests, about 18 times the output from the same box. <a href="https://www.lmsys.org/blog/2025-10-13-nvidia-dgx-spark">LMSYS</a></span></li>
+<li><strong>Civic questions share their homework.</strong><span>When many residents ask about the same public records, the shared part is worked out once and reused. The SGLang research reported up to 6.4 times the throughput on that kind of workload. <a href="https://arxiv.org/abs/2312.07104">SGLang paper</a></span></li>
+<li><strong>Open models are right behind.</strong><span>Epoch AI found the best open models have trailed the best closed ones by about four months on average in 2026. That's plenty for summarizing a meeting, searching records or drafting a grant letter. <a href="https://epoch.ai/data-insights/open-closed-eci-gap">Epoch AI</a></span></li>
+<li><strong>The fiber is in the ground.</strong><span>NextLight already connects the town. In 2026 PCMag's readers named it the top internet provider in America. <a href="https://broadbandbreakfast.com/next/">Broadband Breakfast</a></span></li>
+<li><strong>The software exists.</strong><span>Almost every piece is already open source: the serving engines, the gateway, the chat page and the encrypted network. The work is putting them together for a town.</span></li>
+</ul>
+</div></section>
+
+<section class="section" id="architecture"><div class="wrap">
+<div class="head"><h2>How it fits together</h2><p>A tap, a meter and rules, a treatment plant, pipes, and separate secure plumbing where it's needed. Here is the whole system on one page.</p><p class="legend-note">This is the full blueprint. TownCompute, the first build, already has its own member chat page, staff dashboard and chat router, and runs local models through LUCID. Library-card sign-in is not built yet.</p></div>
+<div class="figwrap" tabindex="0" role="region" aria-label="Scrollable architecture diagram">
+<svg class="aiarch" viewBox="0 0 1180 600" role="img" aria-labelledby="aa-t aa-d">
+<title id="aa-t">How the community AI utility fits together</title>
+<desc id="aa-d">Residents, civic apps and local organizations come in through the front door, then the gateway, which sends work to the core pool or the member pool, or out to competing hosts for overflow. City staff reach a separate protected pool directly. Everything runs over NextLight fiber with an encrypted private network.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#4b3424"/></marker></defs>
+<g><rect x="20" y="30" width="230" height="92" rx="8" class="ab-user"/><text x="38" y="60" class="ab-t ab-user-t">Residents</text><text x="38" y="84" class="ab-l ab-user-l">Sign in with a library card</text></g>
+<g><rect x="20" y="140" width="230" height="112" rx="8" class="ab-user"/><text x="38" y="170" class="ab-t ab-user-t">Civic apps</text><text x="38" y="194" class="ab-l ab-user-l">TownReporter, CivicCast Brief,</text><text x="38" y="214" class="ab-l ab-user-l">TownRecord, TownLight</text></g>
+<g><rect x="20" y="270" width="230" height="92" rx="8" class="ab-user"/><text x="38" y="300" class="ab-t ab-user-t">Local groups</text><text x="38" y="324" class="ab-l ab-user-l">Nonprofits and businesses</text><text x="38" y="344" class="ab-l ab-user-l">with an API key</text></g>
+<g><rect x="20" y="400" width="230" height="92" rx="8" class="ab-staff"/><text x="38" y="430" class="ab-t ab-staff-t">City staff</text><text x="38" y="454" class="ab-l ab-staff-l">Separate accounts</text></g>
+<g><rect x="300" y="120" width="190" height="150" rx="8" class="ab-door"/><text x="318" y="150" class="ab-t ab-door-t">Front door</text><text x="318" y="174" class="ab-l ab-door-l">Chat page</text><text x="318" y="194" class="ab-l ab-door-l">Standard API</text></g>
+<g><rect x="540" y="60" width="260" height="270" rx="8" class="ab-gate"/><text x="558" y="90" class="ab-t ab-gate-t">Gateway</text><text x="558" y="114" class="ab-l ab-gate-l">Identity for every key</text><text x="558" y="134" class="ab-l ab-gate-l">Meter on every request</text><text x="558" y="154" class="ab-l ab-gate-l">Fair allowances</text><text x="558" y="174" class="ab-l ab-gate-l">Routing</text><text x="558" y="194" class="ab-l ab-gate-l">Fallback</text></g>
+<g><rect x="860" y="30" width="300" height="100" rx="8" class="ab-core"/><text x="878" y="60" class="ab-t ab-core-t">Core pool</text><text x="878" y="84" class="ab-l ab-core-l">Owned by the community</text><text x="878" y="104" class="ab-l ab-core-l">Public service and civic apps</text></g>
+<g><rect x="860" y="150" width="300" height="100" rx="8" class="ab-member"/><text x="878" y="180" class="ab-t ab-member-t">Member pool</text><text x="878" y="204" class="ab-l ab-member-l">Machines neighbors lend</text><text x="878" y="224" class="ab-l ab-member-l">Public, patient work only</text></g>
+<g><rect x="860" y="270" width="300" height="92" rx="8" class="ab-over"/><text x="878" y="300" class="ab-t ab-over-t">Overflow</text><text x="878" y="324" class="ab-l ab-over-l">Competing hosts, same open models</text></g>
+<g><rect x="860" y="400" width="300" height="100" rx="8" class="ab-prot"/><text x="878" y="430" class="ab-t ab-prot-t">Protected pool</text><text x="878" y="454" class="ab-l ab-prot-l">City records stay here</text><text x="878" y="474" class="ab-l ab-prot-l">Own network, full audit log</text></g>
+<path d="M250 76 C275 76 275 160 296 168" class="ab-a" marker-end="url(#ah)"/><path d="M250 196 L296 196" class="ab-a" marker-end="url(#ah)"/><path d="M250 316 C275 316 275 230 296 222" class="ab-a" marker-end="url(#ah)"/>
+<path d="M490 195 L536 195" class="ab-a" marker-end="url(#ah)"/>
+<path d="M800 120 C830 120 830 80 856 80" class="ab-a" marker-end="url(#ah)"/><path d="M800 195 L856 200" class="ab-a" marker-end="url(#ah)"/><path d="M800 270 C830 270 830 316 856 316" class="ab-a" stroke-dasharray="8 7" marker-end="url(#ah)"/>
+<path d="M250 446 L856 450" class="ab-a" marker-end="url(#ah)"/>
+<text x="300" y="478" class="ab-note">A separate, locked path. Never through the public service.</text>
+<rect x="20" y="530" width="1140" height="50" rx="8" class="ab-net"/>
+<text x="590" y="561" text-anchor="middle" class="ab-net-t">NextLight fiber, with an encrypted private network on top</text>
+</svg></div>
+<h3>The five layers</h3>
+<ol class="layers"><li><div class="lname">The front door</div><p>A chat page residents sign into with their library card, plus a standard API that any app can point at by changing one web address.</p><p class="tool">LibreChat for the page. The OpenAI-style API that nearly every open tool already speaks.</p></li><li><div class="lname">The gateway</div><p>Where the cooperative's rules become code: a key for every member and app, a meter on every request, fair monthly allowances, routing, and automatic fallback when a machine is down.</p><p class="tool">LiteLLM already does keys, budgets and routing.</p></li><li><div class="lname">The serving engines</div><p>Software that batches many people's requests through one machine at once, plus specialty models for meeting transcription and records search.</p><p class="tool">vLLM and SGLang on the core. llama.cpp on member desktops.</p></li><li><div class="lname">The hardware</div><p>Three pools: a core the community owns, a locked-down protected pool for city records, and spare capacity members lend.</p><p class="tool">A few 128 GB-class machines to start. Grow with measured demand.</p></li><li><div class="lname">The network</div><p>NextLight fiber underneath, with an encrypted private network on top. Member machines only ever call out, so nobody reaches into a home network.</p><p class="tool">WireGuard-style encryption. Outbound-only nodes.</p></li></ol>
+</div></section>
+
+<section class="section" id="three-pools-of-computers"><div class="wrap">
+<div class="head"><h2>Three pools of computers</h2></div>
+<div class="pools">
+<div class="pool"><h3>The core</h3><p>Owned by the cooperative or nonprofit, in a real room with real power, cooling and backups. Runs the public service and the civic apps. Starts with a few machines, not a rack.</p></div>
+<div class="pool protected"><h3>The protected pool</h3><p>Separate, locked-down hardware for city records. Its own network, its own accounts, full audit logs, and nothing leaves the building.</p></div>
+<div class="pool member"><h3>The member pool</h3><p>Spare capacity lent by residents, businesses and the makerspace for patient public work, like overnight transcription of a backlog of meeting video.</p></div>
+</div>
+</div></section>
+
+<section class="section" id="answers-with-the-receipts"><div class="wrap two-up">
+<div class="prose">
+<h2>Answers with the receipts</h2>
+<p>When a resident asks when the city first considered a development proposal, the answer shouldn't come from a model's memory. The system searches an index of the real public records, hands the right passages to the model, and the model writes an answer that cites them.</p>
+<p>The records do the remembering. The model does the reading and writing. It's cheaper, more accurate and easy to check.</p>
+</div>
+<div class="prose">
+<h2>Neighbors lending spare machines</h2>
+<p>A member installs a small program, picks which models to host and when, and the machine asks the cooperative for whole jobs, one machine start to finish. Only public, low-sensitivity work ever goes to a member's computer.</p>
+<p>The cooperative checks the work with compact fingerprints of each job, a method called TOPLOC that catches swapped models without rerunning anything, and pays credits under a published formula. <a href="https://proceedings.mlr.press/v267/ong25a.html">TOPLOC</a></p>
+</div>
+</div></section>
+
+<section class="section" id="then-towns-link-up"><div class="wrap two-up">
+<div class="prose">
+<h2>Then towns link up</h2>
+<svg class="fed" viewBox="0 0 600 370" role="img" aria-labelledby="fd-t fd-d">
+<title id="fd-t">Community AI utilities linked across a region</title>
+<desc id="fd-d">An illustration: Longmont's utility linked to neighboring towns, a rural county and a university, each running its own service and sharing capacity.</desc>
+<path d="M300 210 L250 300" class="fd-l"/><path d="M300 210 L330 135" class="fd-l"/><path d="M330 135 L330 60" class="fd-l"/><path d="M300 210 L380 300" class="fd-l"/><path d="M250 300 L380 300" class="fd-l"/><path d="M300 210 L120 150" class="fd-l"/><path d="M300 210 L470 220" class="fd-l"/><path d="M380 300 L470 220" class="fd-l"/><path d="M120 150 L330 60" class="fd-l"/>
+<g><circle cx="300" cy="210" r="18" class="fd-home"/><text x="300" y="250" text-anchor="middle" class="fd-t">Longmont</text></g><g><circle cx="250" cy="300" r="11" class="fd-node"/><text x="250" y="330" text-anchor="middle" class="fd-t">Boulder</text></g><g><circle cx="330" cy="60" r="11" class="fd-node"/><text x="330" y="90" text-anchor="middle" class="fd-t">Fort Collins</text></g><g><circle cx="330" cy="135" r="11" class="fd-node"/><text x="330" y="165" text-anchor="middle" class="fd-t">Loveland</text></g><g><circle cx="380" cy="300" r="11" class="fd-node"/><text x="380" y="330" text-anchor="middle" class="fd-t">Lafayette</text></g><g><circle cx="120" cy="150" r="11" class="fd-node"/><text x="120" y="180" text-anchor="middle" class="fd-t">A rural county</text></g><g><circle cx="470" cy="220" r="11" class="fd-node"/><text x="470" y="250" text-anchor="middle" class="fd-t">A university</text></g>
+</svg>
+<p class="muted">An illustration of the plan. No other town has signed on yet.</p>
+<p>Once one community has a working service, joining others mostly means agreeing on a few standards: the same API, a shared catalog of models, data-sensitivity tags that travel with every request, and plain settlement between cooperatives, the way libraries handle interlibrary loans.</p>
+<p>If one cooperative stumbles, the others keep running. Every improvement is shared.</p>
+</div>
+<div class="prose">
+<h2>Paid for by the people who use it</h2>
+<p>Member dues tiered for residents, nonprofits and businesses. Metered use above an included allowance. Contracts with the city, the library and the schools. Grants for a public allocation, so people without money or hardware still get access.</p>
+<p>And every quarter, the cooperative publishes what it costs and what it delivered.</p>
+</div>
+</div></section>
+
+<section class="section" id="start"><div class="wrap">
+<div class="head"><h2>How Longmont could start</h2><p>Ten steps, each one useful on its own.</p></div>
+<ol class="steps"><li>Form the organization and its rules: membership, pricing, data classes, privacy and retention.</li><li>Stand up the core: a handful of machines on the fiber, a small and a mid-size model, speech-to-text and records search, behind the gateway.</li><li>Connect the civic apps. TownReporter, CivicCast Brief, TownRecord and TownLight become the first users on day one.</li><li>Build the public records index, so residents get answers linked to the source documents.</li><li>Open the public door, starting with library card holders.</li><li>Build the protected environment for approved city work, with its own hardware, network and audit trail.</li><li>Add member machines, starting with makerspace and business computers for overnight batch work.</li><li>Wire in rented overflow for low-sensitivity work, from competing hosts serving the same open models.</li><li>Measure and publish cost, quality, uptime and use.</li><li>Package it so the next town can run the same system, and start linking up with the neighbors.</li></ol>
+</div></section>
+
+<section class="section final" id="share-the-computing-keep-the-public-s-data-public"><div class="wrap">
+<div class="plate wood">
+<h2>Share the computing. Keep the public's data public.</h2>
+<p>Longmont already proved it can own world-class digital infrastructure. The fiber is in the ground, and almost all of the software exists. When it works, give it away.</p>
+<div class="actions"><a class="btn btn-primary" href="get-involved.html">Help build it</a><a class="btn btn-quiet" href="core.html">See the shared core</a></div>
+</div>
+<p class="srcnote">Adapted from Scott Converse's blueprint for a community AI utility. Research cited: <a href="https://www.lmsys.org/blog/2025-10-13-nvidia-dgx-spark">LMSYS DGX Spark benchmarks</a>, <a href="https://arxiv.org/abs/2309.06180">vLLM (SOSP 2023)</a>, <a href="https://arxiv.org/abs/2312.07104">SGLang (NeurIPS 2024)</a>, <a href="https://epoch.ai/data-insights/open-closed-eci-gap">Epoch AI</a>, <a href="https://docs.litellm.ai/docs/proxy/users">LiteLLM docs</a>, <a href="https://proceedings.mlr.press/v267/ong25a.html">TOPLOC (ICML 2025)</a>.</p>
+</div></section>
+</main>
+<footer class="site-footer"><div class="site-width"><div class="footer-top"><a class="wordmark" href="index.html"><img src="assets/fork.svg" alt="" width="42" height="42">Fork Commons</a><nav aria-label="Footer navigation"><a href="index.html#projects">Projects</a><a href="core.html">Shared core</a><a href="workshop.html">Workshop</a><a href="about.html">About</a><a href="get-involved.html">Get involved</a></nav></div><div class="footer-bottom"><span>Public-interest software · Longmont, Colorado</span><div><a href="credits.html">Image credits</a><a href="https://github.com/forkcommons">GitHub ↗</a></div></div></div></footer>
+</body>
+</html>

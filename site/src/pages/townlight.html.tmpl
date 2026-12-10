@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{summary}}">
+  <title>{{name}} | Fork Commons</title>
+  <link rel="icon" href="assets/fork.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="interior.css">
+  <script src="site.js" defer></script>
+  
+</head>
+<body class="interior-page interior-townlight">
+  <a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="wordmark" href="index.html" aria-label="Fork Commons home"><img src="assets/fork.svg" alt="" width="42" height="42">Fork Commons</a>
+    <button class="menu-toggle" aria-controls="site-nav" aria-expanded="false" hidden>Menu <span aria-hidden="true">☰</span></button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a href="index.html#projects">Projects</a><a href="index.html#mission">Mission</a><a href="community-ai.html">Community AI</a><a href="about.html">About</a>
+      <a class="nav-action" href="get-involved.html">Get involved <span aria-hidden="true">→</span></a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-head"><div class="wrap"><div class="text">
+<p class="interior-overline">Municipal software</p>
+<h1>{{name}}</h1>
+<p class="lede">{{shipWord}} municipal tools on one shared core, from public records and meetings to permits, library programs and elections. Local staff run it on the town’s own computer.</p>
+<div class="meta"><span>For <strong>{{for}}</strong></span><span><strong>{{tally}}</strong></span></div>
+{{actions}}
+</div>
+<figure class="interior-blueprint" aria-hidden="true">
+  <svg viewBox="0 0 380 320" fill="none">
+    <path class="blueprint-frame" d="M15 31V15h16m318 0h16v16m0 258v16h-16m-318 0H15v-16M185 15h10m-5-5v10m-5 285h10m-5-5v10M15 155v10m-5-5h10m345-5v10m-5-5h10"/>
+    <path class="blueprint-drawing" d="M44 231h290M72 226v-96h234v96M57 132h264L190 60 57 132ZM92 140v78m36-78v78m36-78v78m52-78v78m36-78v78m36-78v78M173 177h34v49h-34zM116 121h148M63 239h254"/>
+    <path class="blueprint-measure" d="M43 258h293M44 251v14m292-14v14M192 57v-30m-16 0h32"/>
+  </svg>
+  <figcaption>Town hall elevation</figcaption>
+</figure>
+</div></section>
+<nav class="page-index" aria-label="On this page"><div class="wrap"><span>On this page</span><ul><li><a href="#workflow">Workflow</a></li><li><a href="#architecture">How TownLight is built</a></li><li><a href="#how-the-work-connects">How the work connects</a></li><li><a href="#shipping-now">Shipping now</a></li><li><a href="#parked-prototypes-not-in-the-windows-release">Parked prototypes, not in the Windows release</a></li></ul></div></nav><div class="page-notices"><div class="wrap">{{release}}<p class="legend-note"><a href="https://www.youtube.com/watch?v=TMEKbOPEVXg&amp;t=121s">Watch the TownLight part of our overview video</a> (starts at 2:01, under a minute).</p></div></div>
+<section class="section flow-sec" id="workflow"><div class="wrap"><div class="figwrap" tabindex="0" role="region" aria-label="Scrollable architecture diagram">
+<svg class="flow" viewBox="0 0 1100 210" role="img" aria-label="TownLight workflow: Capture, then Decide, then Codify, then Serve, then Release"><path d="M110 78 C220 116 220 116 330 78 C440 40 440 40 550 78 C660 116 660 116 770 78 C880 40 880 40 990 78" class="fl-trail"/><g transform="translate(110,78)"><circle r="52" class="fl-disc"/><circle r="52" class="fl-ring"/><g transform="translate(-24,-24)" class="fl-icon"><rect x="6" y="15" width="26" height="20" rx="3"/><path d="M32 21 L42 15 V35 L32 29 Z"/><circle cx="14" cy="11" r="4"/><circle cx="24" cy="11" r="4"/></g></g>
+<text x="110" y="166" text-anchor="middle" class="fl-t">Capture</text><text x="110" y="188" text-anchor="middle" class="fl-s">Station records the meeting</text><g transform="translate(330,78)"><circle r="52" class="fl-disc"/><circle r="52" class="fl-ring"/><g transform="translate(-24,-24)" class="fl-icon"><rect x="8" y="30" width="30" height="7" rx="2"/><rect x="14" y="9" width="18" height="10" rx="2" transform="rotate(-25 23 14)"/><path d="M25 18 L33 30"/></g></g>
+<text x="330" y="166" text-anchor="middle" class="fl-t">Decide</text><text x="330" y="188" text-anchor="middle" class="fl-s">Agendas, motions and votes</text><g transform="translate(550,78)"><circle r="52" class="fl-disc"/><circle r="52" class="fl-ring"/><g transform="translate(-24,-24)" class="fl-icon"><path d="M8 10 H22 C24 10 24 12 24 12 V38 C24 36 22 36 22 36 H8 Z"/><path d="M40 10 H26 C24 10 24 12 24 12 V38 C24 36 26 36 26 36 H40 Z"/></g></g>
+<text x="550" y="166" text-anchor="middle" class="fl-t">Codify</text><text x="550" y="188" text-anchor="middle" class="fl-s">Every code section traced</text><g transform="translate(770,78)"><circle r="52" class="fl-disc"/><circle r="52" class="fl-ring"/><g transform="translate(-24,-24)" class="fl-icon"><rect x="10" y="30" width="28" height="8" rx="2"/><path d="M18 30 V22 H30 V30"/><circle cx="24" cy="15" r="6"/></g></g>
+<text x="770" y="166" text-anchor="middle" class="fl-t">Serve</text><text x="770" y="188" text-anchor="middle" class="fl-s">Permits, requests, records</text><g transform="translate(990,78)"><circle r="52" class="fl-disc"/><circle r="52" class="fl-ring"/><g transform="translate(-24,-24)" class="fl-icon"><rect x="12" y="7" width="24" height="34" rx="2"/><circle cx="30" cy="25" r="2"/><path d="M6 41 H42"/></g></g>
+<text x="990" y="166" text-anchor="middle" class="fl-t">Release</text><text x="990" y="188" text-anchor="middle" class="fl-s">A deliberate public release</text></svg></div></div></section>
+<section class="section" id="architecture"><div class="wrap">
+<div class="head"><h2>How TownLight is built</h2><p>Every request carries the sign-in of the person who made it, the city's rules live in one place, and the original files never get overwritten. Station records meetings from its own annex.</p></div>
+<div class="figwrap" tabindex="0" role="region" aria-label="Scrollable architecture diagram">
+<svg class="hall" viewBox="0 0 1120 640" role="img" aria-labelledby="th-t th-d">
+<title id="th-t">How TownLight is built</title>
+<desc id="th-d">A cutaway of a town hall. Top floor: the staff desktop with a workspace for each of the 21 desktop modules (Records, Meetings, Code, Zoning, Planning, Permitting, Inspections, Notice, Access, Boards and Commissions, Contracts, Procurement, Budget, Grants, Data, 311, Communications, Parks, Utilities, Library and Elections) and Core. Second floor: the native Rust and Tauri app, which carries each person's sign-in with every request. First floor: the Python domain runtime, where the city's business rules live, with an optional local AI room. Vault: PostgreSQL and the original files. Records leave through a release window only after a decision and an approval. Station is a separate annex with its own database and media.</desc>
+<path d="M0 470 H1120" class="th-ground"/>
+<rect x="0" y="470" width="1120" height="170" class="th-earth"/>
+<path d="M130 120 L460 40 L790 120 Z" class="th-roof"/>
+<text x="460" y="104" text-anchor="middle" class="th-sign">TownLight</text>
+<rect x="150" y="120" width="620" height="350" class="th-wall"/>
+<rect x="153" y="120" width="14" height="350" class="th-col"/><rect x="273" y="120" width="14" height="350" class="th-col"/><rect x="393" y="120" width="14" height="350" class="th-col"/><rect x="513" y="120" width="14" height="350" class="th-col"/><rect x="633" y="120" width="14" height="350" class="th-col"/><rect x="753" y="120" width="14" height="350" class="th-col"/>
+<rect x="158" y="128" width="604" height="104" rx="4" class="th-floor"/>
+<text x="174" y="144" class="th-fl">Staff desktop</text>
+<g><rect x="176" y="150" width="60.5" height="10" rx="3" class="th-win"/><path d="M176 154 H236.5" class="th-awn"/><text x="206.25" y="172" text-anchor="middle" class="th-ws">Records</text></g><g><rect x="248.5" y="150" width="60.5" height="10" rx="3" class="th-win"/><path d="M248.5 154 H309" class="th-awn"/><text x="278.75" y="172" text-anchor="middle" class="th-ws">Meetings</text></g><g><rect x="321" y="150" width="60.5" height="10" rx="3" class="th-win"/><path d="M321 154 H381.5" class="th-awn"/><text x="351.25" y="172" text-anchor="middle" class="th-ws">Code</text></g><g><rect x="393.5" y="150" width="60.5" height="10" rx="3" class="th-win"/><path d="M393.5 154 H454" class="th-awn"/><text x="423.75" y="172" text-anchor="middle" class="th-ws">Zoning</text></g><g><rect x="466" y="150" width="60.5" height="10" rx="3" class="th-win"/><path d="M466 154 H526.5" class="th-awn"/><text x="496.25" y="172" text-anchor="middle" class="th-ws">Planning</text></g><g><rect x="538.5" y="150" width="60.5" height="10" rx="3" class="th-win"/><path d="M538.5 154 H599" class="th-awn"/><text x="568.75" y="172" text-anchor="middle" class="th-ws">Permitting</text></g><g><rect x="611" y="150" width="60.5" height="10" rx="3" class="th-win"/><path d="M611 154 H671.5" class="th-awn"/><text x="641.25" y="172" text-anchor="middle" class="th-ws">Inspections</text></g><g><rect x="683.5" y="150" width="60.5" height="10" rx="3" class="th-win"/><path d="M683.5 154 H744" class="th-awn"/><text x="713.75" y="172" text-anchor="middle" class="th-ws">Notice</text></g><g><rect x="176" y="176" width="60.5" height="10" rx="3" class="th-win"/><path d="M176 180 H236.5" class="th-awn"/><text x="206.25" y="198" text-anchor="middle" class="th-ws">Access</text></g><g><rect x="248.5" y="176" width="60.5" height="10" rx="3" class="th-win"/><path d="M248.5 180 H309" class="th-awn"/><text x="278.75" y="198" text-anchor="middle" class="th-ws">Boards</text></g><g><rect x="321" y="176" width="60.5" height="10" rx="3" class="th-win"/><path d="M321 180 H381.5" class="th-awn"/><text x="351.25" y="198" text-anchor="middle" class="th-ws">Contracts</text></g><g><rect x="393.5" y="176" width="60.5" height="10" rx="3" class="th-win"/><path d="M393.5 180 H454" class="th-awn"/><text x="423.75" y="198" text-anchor="middle" class="th-ws">Procurement</text></g><g><rect x="466" y="176" width="60.5" height="10" rx="3" class="th-win"/><path d="M466 180 H526.5" class="th-awn"/><text x="496.25" y="198" text-anchor="middle" class="th-ws">Budget</text></g><g><rect x="538.5" y="176" width="60.5" height="10" rx="3" class="th-win"/><path d="M538.5 180 H599" class="th-awn"/><text x="568.75" y="198" text-anchor="middle" class="th-ws">Grants</text></g><g><rect x="611" y="176" width="60.5" height="10" rx="3" class="th-win"/><path d="M611 180 H671.5" class="th-awn"/><text x="641.25" y="198" text-anchor="middle" class="th-ws">Data</text></g><g><rect x="683.5" y="176" width="60.5" height="10" rx="3" class="th-win"/><path d="M683.5 180 H744" class="th-awn"/><text x="713.75" y="198" text-anchor="middle" class="th-ws">311</text></g><g><rect x="176" y="202" width="60.5" height="10" rx="3" class="th-win"/><path d="M176 206 H236.5" class="th-awn"/><text x="206.25" y="224" text-anchor="middle" class="th-ws">Comms</text></g><g><rect x="248.5" y="202" width="60.5" height="10" rx="3" class="th-win"/><path d="M248.5 206 H309" class="th-awn"/><text x="278.75" y="224" text-anchor="middle" class="th-ws">Parks</text></g><g><rect x="321" y="202" width="60.5" height="10" rx="3" class="th-win"/><path d="M321 206 H381.5" class="th-awn"/><text x="351.25" y="224" text-anchor="middle" class="th-ws">Utilities</text></g><g><rect x="393.5" y="202" width="60.5" height="10" rx="3" class="th-win"/><path d="M393.5 206 H454" class="th-awn"/><text x="423.75" y="224" text-anchor="middle" class="th-ws">Library</text></g><g><rect x="466" y="202" width="60.5" height="10" rx="3" class="th-win"/><path d="M466 206 H526.5" class="th-awn"/><text x="496.25" y="224" text-anchor="middle" class="th-ws">Elections</text></g><g><rect x="538.5" y="202" width="60.5" height="10" rx="3" class="th-win"/><path d="M538.5 206 H599" class="th-awn"/><text x="568.75" y="224" text-anchor="middle" class="th-ws">Core</text></g>
+<rect x="158" y="240" width="604" height="96" rx="4" class="th-floor"/>
+<text x="174" y="268" class="th-fl">Native app, built in Rust and Tauri</text>
+<text x="174" y="292" class="th-sub">Your sign-in travels with every request.</text>
+<text x="174" y="312" class="th-sub">Nothing reaches the rules without it.</text>
+<g transform="translate(640,290)"><rect x="-56" y="-30" width="112" height="56" rx="6" class="th-desk"/><circle cx="0" cy="-42" r="12" class="th-guard"/><path d="M-30 -2 H30 M-30 10 H18" class="th-deskline"/></g>
+<rect x="158" y="344" width="604" height="118" rx="4" class="th-floor"/>
+<text x="174" y="372" class="th-fl">Python domain runtime</text>
+<text x="174" y="396" class="th-sub">The city's business</text>
+<text x="174" y="416" class="th-sub">rules, in one place.</text>
+<g transform="translate(392,398)"><circle r="24" class="th-gear"/><circle r="9.600000000000001" class="th-gearhole"/><rect x="-4.32" y="-30.72" width="8.64" height="61.44" rx="2" transform="rotate(0)" class="th-gear"/><rect x="-4.32" y="-30.72" width="8.64" height="61.44" rx="2" transform="rotate(45)" class="th-gear"/><rect x="-4.32" y="-30.72" width="8.64" height="61.44" rx="2" transform="rotate(90)" class="th-gear"/><rect x="-4.32" y="-30.72" width="8.64" height="61.44" rx="2" transform="rotate(135)" class="th-gear"/></g><g transform="translate(436,420)"><circle r="16" class="th-gear"/><circle r="6.4" class="th-gearhole"/><rect x="-2.88" y="-20.48" width="5.76" height="40.96" rx="2" transform="rotate(0)" class="th-gear"/><rect x="-2.88" y="-20.48" width="5.76" height="40.96" rx="2" transform="rotate(45)" class="th-gear"/><rect x="-2.88" y="-20.48" width="5.76" height="40.96" rx="2" transform="rotate(90)" class="th-gear"/><rect x="-2.88" y="-20.48" width="5.76" height="40.96" rx="2" transform="rotate(135)" class="th-gear"/></g><g transform="translate(358,428)"><circle r="14" class="th-gear"/><circle r="5.6000000000000005" class="th-gearhole"/><rect x="-2.52" y="-17.92" width="5.04" height="35.84" rx="2" transform="rotate(0)" class="th-gear"/><rect x="-2.52" y="-17.92" width="5.04" height="35.84" rx="2" transform="rotate(45)" class="th-gear"/><rect x="-2.52" y="-17.92" width="5.04" height="35.84" rx="2" transform="rotate(90)" class="th-gear"/><rect x="-2.52" y="-17.92" width="5.04" height="35.84" rx="2" transform="rotate(135)" class="th-gear"/></g>
+<rect x="490" y="356" width="150" height="96" rx="6" class="th-ai"/>
+<text x="565" y="384" text-anchor="middle" class="th-aih">Local AI</text>
+<text x="565" y="406" text-anchor="middle" class="th-ais">Optional, on this</text>
+<text x="565" y="424" text-anchor="middle" class="th-ais">same computer</text>
+<g transform="translate(764,400)"><rect x="-74" y="-36" width="74" height="72" rx="4" class="th-releasewin"/><path d="M-62 -6 L-46 8 L-18 -20" class="th-tick"/></g>
+<path d="M774 400 C830 400 840 520 910 540" class="th-out" marker-end="url(#th-ah)"/>
+<text x="862" y="580" class="th-fl2">Records release</text>
+<text x="862" y="602" class="th-sub">A decision, then an approval.</text>
+<text x="862" y="622" class="th-sub">Nothing goes out by accident.</text>
+<rect x="210" y="492" width="500" height="118" rx="10" class="th-vault"/>
+<circle cx="270" cy="551" r="34" class="th-vdoor"/><rect x="267" y="523" width="6" height="56" rx="2" transform="rotate(0 270 551)" class="th-vhandle"/><rect x="267" y="523" width="6" height="56" rx="2" transform="rotate(60 270 551)" class="th-vhandle"/><rect x="267" y="523" width="6" height="56" rx="2" transform="rotate(120 270 551)" class="th-vhandle"/>
+<text x="328" y="540" class="th-vt">PostgreSQL and the original files</text>
+<text x="328" y="566" class="th-vs">Saved work, every version, and the untouched originals.</text>
+<text x="328" y="588" class="th-vs">On the town's own computer.</text>
+<rect x="890" y="260" width="200" height="210" class="th-annex"/>
+<path d="M880 260 L990 200 L1100 260 Z" class="th-roof"/>
+<text x="990" y="250" text-anchor="middle" class="th-sign small">Station</text>
+<g transform="translate(990,320)" class="th-cam"><rect x="-30" y="-18" width="44" height="36" rx="4"/><path d="M14 -8 L32 -18 V18 L14 8 Z"/></g>
+<text x="990" y="384" text-anchor="middle" class="th-sub">Records the meeting</text>
+<text x="990" y="406" text-anchor="middle" class="th-sub">Own database</text>
+<text x="990" y="428" text-anchor="middle" class="th-sub">and media</text>
+<path d="M770 300 H890" class="th-walk"/>
+<text x="830" y="292" text-anchor="middle" class="th-walkt">configured link</text>
+<defs><marker id="th-ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#4b3424"/></marker></defs>
+</svg></div>
+</div></section>
+<section class="section" id="how-the-work-connects"><div class="wrap">
+<div class="head"><h2>How the work connects</h2><p>Five of the routes TownLight supports today. Each stop keeps its own decisions; a handoff never quietly transfers authority.</p></div>
+<div class="figwrap" tabindex="0" role="region" aria-label="Scrollable architecture diagram">
+<svg class="routes" viewBox="0 0 1120 1000" role="img" aria-labelledby="rm-t rm-d">
+<title id="rm-t">How TownLight's products connect</title>
+<desc id="rm-d">A meeting becomes a records response: Meetings, then Station, then Records, then Release. A new law becomes cited staff guidance: Meetings, then Code, then Zoning, then Permitting, then Inspections. Policy and land use reach the public record: Planning, then Zoning, then Permitting, then Records. Contracts and budgets become reviewed open data: Procurement, then Contracts, then Data; and Grants, then Budget, then Data. A resident request becomes a fix and a public update: Parks, then 311, then Communications; and 311, then Data. Core sits under all of them, with Notice, Access and Boards and Commissions alongside. 311, Parks and Communications each archive to Records.</desc>
+<path d="M150 200 L330 90 L590 90 L870 90" class="rm-r1"/><path d="M150 200 L370 230 L590 230 L790 230 L980 230" class="rm-r2"/><path d="M150 360 L590 230 L790 230 L590 90" class="rm-r3"/><path d="M150 480 L370 480 L790 480" class="rm-r4"/><path d="M150 580 L590 580 L790 480" class="rm-r4"/><path d="M370 690 L590 690 L790 690" class="rm-r5"/><path d="M590 690 L790 480" class="rm-r5"/>
+<g><circle cx="590" cy="690" r="15" class="rm-st"/><text x="590" y="734" text-anchor="middle" class="rm-n">311</text></g><g><circle cx="150" cy="200" r="15" class="rm-st"/><text x="150" y="244" text-anchor="middle" class="rm-n">Meetings</text></g><g><circle cx="330" cy="90" r="15" class="rm-st"/><text x="330" y="64" text-anchor="middle" class="rm-n">Station</text></g><g><circle cx="590" cy="90" r="15" class="rm-st"/><text x="590" y="64" text-anchor="middle" class="rm-n">Records</text></g><g><circle cx="870" cy="90" r="15" class="rm-st"/><text x="870" y="64" text-anchor="middle" class="rm-n">Public release</text></g><g><circle cx="370" cy="230" r="15" class="rm-st"/><text x="370" y="274" text-anchor="middle" class="rm-n">Code</text></g><g><circle cx="590" cy="230" r="15" class="rm-st"/><text x="590" y="274" text-anchor="middle" class="rm-n">Zoning</text></g><g><circle cx="790" cy="230" r="15" class="rm-st"/><text x="790" y="274" text-anchor="middle" class="rm-n">Permitting</text></g><g><circle cx="980" cy="230" r="15" class="rm-st"/><text x="980" y="274" text-anchor="middle" class="rm-n">Inspections</text></g><g><circle cx="150" cy="360" r="15" class="rm-st"/><text x="150" y="404" text-anchor="middle" class="rm-n">Planning</text></g><g><circle cx="150" cy="480" r="15" class="rm-st"/><text x="150" y="524" text-anchor="middle" class="rm-n">Procurement</text></g><g><circle cx="370" cy="480" r="15" class="rm-st"/><text x="370" y="524" text-anchor="middle" class="rm-n">Contracts</text></g><g><circle cx="790" cy="480" r="15" class="rm-st"/><text x="790" y="454" text-anchor="middle" class="rm-n">Data</text></g><g><circle cx="150" cy="580" r="15" class="rm-st"/><text x="150" y="624" text-anchor="middle" class="rm-n">Grants</text></g><g><circle cx="590" cy="580" r="15" class="rm-st"/><text x="590" y="624" text-anchor="middle" class="rm-n">Budget</text></g><g><circle cx="370" cy="690" r="15" class="rm-st"/><text x="370" y="734" text-anchor="middle" class="rm-n">Parks</text></g><g><circle cx="790" cy="690" r="15" class="rm-st"/><text x="790" y="734" text-anchor="middle" class="rm-n">Communications</text></g>
+<rect x="30" y="772" width="1060" height="108" rx="8" class="rm-core"/>
+<text x="560" y="802" text-anchor="middle" class="rm-ct">Core, under every route</text>
+<text x="560" y="826" text-anchor="middle" class="rm-cs">Shared accounts and sign-in, task helpers, and coherent backup and recovery.</text>
+<text x="560" y="846" text-anchor="middle" class="rm-cs">Notice, Access and Boards &amp; Commissions work alongside any route.</text>
+<text x="560" y="866" text-anchor="middle" class="rm-cs">311, Parks and Communications each keep their archive in Records.</text>
+<g transform="translate(30,910)"><path d="M0 0 H44" class="rm-r1 rm-key"/><text x="56" y="6" class="rm-lg">A meeting becomes a records response</text></g><g transform="translate(590,910)"><path d="M0 0 H44" class="rm-r2 rm-key"/><text x="56" y="6" class="rm-lg">A new law becomes cited staff guidance</text></g><g transform="translate(30,946)"><path d="M0 0 H44" class="rm-r3 rm-key"/><text x="56" y="6" class="rm-lg">Policy and land use reach the public record</text></g><g transform="translate(590,946)"><path d="M0 0 H44" class="rm-r4 rm-key"/><text x="56" y="6" class="rm-lg">Contracts and budgets become reviewed open data</text></g><g transform="translate(30,982)"><path d="M0 0 H44" class="rm-r5 rm-key"/><text x="56" y="6" class="rm-lg">A resident request becomes a fix and a public update</text></g>
+</svg></div>
+<p class="legend-note">Drawn from the TownLight suite manual's connected workflows and architecture, and from the <a href="https://townlight.github.io/manuals/311.html">311</a>, <a href="https://townlight.github.io/manuals/parks.html">Parks</a> and <a href="https://townlight.github.io/manuals/communications.html">Communications</a> manuals. <a href="https://townlight.github.io/manuals/suite.html#connected-workflows">Read the suite manual</a></p>
+</div></section>
+
+<section class="section"><div class="wrap">
+<div class="ledger-wrap" id="shipping-now"><div class="interior-table-head"><h2>Shipping now</h2></div>{{table:shipping-now}}</div>
+
+<div class="ledger-wrap" id="parked-prototypes-not-in-the-windows-release"><div class="interior-table-head"><h2>Parked prototypes, not in the Windows release</h2></div>{{table:parked-prototypes-not-in-the-windows-release}}</div>
+</div></section>
+</main>
+<footer class="site-footer"><div class="site-width"><div class="footer-top"><a class="wordmark" href="index.html"><img src="assets/fork.svg" alt="" width="42" height="42">Fork Commons</a><nav aria-label="Footer navigation"><a href="index.html#projects">Projects</a><a href="core.html">Shared core</a><a href="workshop.html">Workshop</a><a href="about.html">About</a><a href="get-involved.html">Get involved</a></nav></div><div class="footer-bottom"><span>Public-interest software · Longmont, Colorado</span><div><a href="credits.html">Image credits</a><a href="https://github.com/forkcommons">GitHub ↗</a></div></div></div></footer>
+</body>
+</html>

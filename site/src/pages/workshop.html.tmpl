@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The open-source tools Fork Commons uses to build and verify its software.">
+  <title>The workshop | Fork Commons</title>
+  <link rel="icon" href="assets/fork.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="interior.css">
+  <script src="site.js" defer></script>
+  <script src="interior.js" defer></script>
+</head>
+<body class="interior-page interior-workshop">
+  <a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="wordmark" href="index.html" aria-label="Fork Commons home"><img src="assets/fork.svg" alt="" width="42" height="42">Fork Commons</a>
+    <button class="menu-toggle" aria-controls="site-nav" aria-expanded="false" hidden>Menu <span aria-hidden="true">☰</span></button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a href="index.html#projects">Projects</a><a href="index.html#mission">Mission</a><a href="community-ai.html">Community AI</a><a href="about.html">About</a>
+      <a class="nav-action" href="get-involved.html">Get involved <span aria-hidden="true">→</span></a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-head"><div class="wrap"><div class="text">
+<p class="interior-overline">Open development</p>
+<h1>The workshop</h1>
+<p class="lede">How one developer directing AI coding agents ships software a town can trust. The agent writes claims, never verdicts, and open tools check every claim against evidence.</p>
+<div class="meta"><span><strong>{{workshopCount}} current tools</strong></span><span><strong>{{archiveCount}} earlier tools</strong> kept for the record</span></div>
+</div>
+<figure class="interior-blueprint" aria-hidden="true">
+  <svg viewBox="0 0 380 320" fill="none">
+    <path class="blueprint-frame" d="M15 31V15h16m318 0h16v16m0 258v16h-16m-318 0H15v-16M185 15h10m-5-5v10m-5 285h10m-5-5v10M15 155v10m-5-5h10m345-5v10m-5-5h10"/>
+    <path class="blueprint-drawing" d="M45 65h116v82H45zM220 65h116v82H220zM61 80h83m-83 15h60m-60 15h74m-74 15h55M234 80h83m-83 15h60m-60 15h74m-74 15h55M128 178h125v75H128zM143 195h96m-96 15h72m-72 15h86M190 147v31M98 147v68h30m150-68v68h-25"/>
+    <path class="blueprint-measure" d="M161 105h59m-6-6 6 6-6 6M273 248l13 12 28-27"/>
+  </svg>
+  <figcaption>Evidence flow diagram</figcaption>
+</figure>
+</div></section>
+<nav class="page-index" aria-label="On this page"><div class="wrap"><span>On this page</span><ul><li><a href="#current-tools">Current tools</a></li><li><a href="#earlier-tools-kept-for-the-record">Earlier tools, kept for the record</a></li></ul></div></nav>
+<section class="section"><div class="wrap">
+<div class="ledger-wrap" id="current-tools"><div class="directory-search" hidden>
+  <label for="tool-search">Search the workshop</label>
+  <input type="search" id="tool-search" placeholder="Search by name, description, or status">
+  <p class="directory-results" aria-live="polite"></p>
+</div>
+<div class="interior-table-head"><h2>Current tools</h2></div>{{table:current-tools}}</div>
+<div class="ledger-wrap" id="earlier-tools-kept-for-the-record"><div class="interior-table-head"><h2>Earlier tools, kept for the record</h2></div>{{table:earlier-tools-kept-for-the-record}}</div>
+</div></section>
+</main>
+<footer class="site-footer"><div class="site-width"><div class="footer-top"><a class="wordmark" href="index.html"><img src="assets/fork.svg" alt="" width="42" height="42">Fork Commons</a><nav aria-label="Footer navigation"><a href="index.html#projects">Projects</a><a href="core.html">Shared core</a><a href="workshop.html">Workshop</a><a href="about.html">About</a><a href="get-involved.html">Get involved</a></nav></div><div class="footer-bottom"><span>Public-interest software · Longmont, Colorado</span><div><a href="credits.html">Image credits</a><a href="https://github.com/forkcommons">GitHub ↗</a></div></div></div></footer>
+</body>
+</html>

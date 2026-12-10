@@ -1,0 +1,540 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Fork Commons — Public tools. Common ground.</title>
+    <meta
+      name="description"
+      content="Explore public-interest software for town halls, newsrooms, broadcasters, makers and neighbors. Built to run locally and share freely."
+    />
+    <link rel="icon" href="assets/fork.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="site.css" />
+    <link rel="stylesheet" href="home.css" />
+    <script defer src="site.js"></script>
+    <script defer src="home.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="nav-wrap">
+        <a class="wordmark" href="index.html" aria-label="Fork Commons home"
+          ><img src="assets/fork.svg" alt="" width="42" height="42" />Fork
+          Commons</a
+        >
+        <button
+          class="menu-toggle"
+          aria-controls="site-nav"
+          aria-expanded="false"
+          hidden
+        >
+          Menu <span aria-hidden="true">☰</span>
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+          <a href="index.html#projects">Projects</a
+          ><a href="index.html#mission">Mission</a
+          ><a href="community-ai.html">Community AI</a
+          ><a href="about.html">About</a>
+          <a class="nav-action" href="get-involved.html"
+            >Get involved <span aria-hidden="true">→</span></a
+          >
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero site-width" aria-labelledby="hero-title">
+        <div class="hero-text">
+          <p class="eyebrow"><i></i> Public-interest software</p>
+          <h1 id="hero-title">Public tools.<br />Common <em>ground.</em></h1>
+          <p class="hero-intro">
+            The software that runs a town should belong to the people who live
+            there. Fork Commons builds open-source tools for the places we
+            share.
+          </p>
+          <div class="actions">
+            <a class="button primary" href="#projects"
+              >Explore projects <span aria-hidden="true">↘</span></a
+            ><a class="under-link" href="#mission"
+              >Our mission <span aria-hidden="true">→</span></a
+            >
+          </div>
+        </div>
+        <figure
+          class="field-plate"
+          aria-label="Longmont photographic and architectural studies"
+        >
+          <div class="plate-art" id="plate-art">
+            <div class="plate-photo">
+              <img
+                id="plate-photo"
+                src="assets/photos/longmont-main-street.webp"
+                width="1800"
+                height="1350"
+                alt="Historic brick storefronts at Main Street and Third Avenue in Longmont, Colorado"
+                fetchpriority="high"
+              />
+            </div>
+            <div class="plate-tag">
+              <span class="scope-icon" aria-hidden="true">⌖</span>
+              <span id="plate-tag">Longmont, CO</span>
+            </div>
+            <div class="blueprint">
+              <span class="cross c1" aria-hidden="true">+</span
+              ><span class="cross c2" aria-hidden="true">+</span
+              ><img
+                id="plate-drawing"
+                src="assets/drawings/main-street.svg"
+                alt="Conceptual architectural study of a Main Street block"
+                width="1000"
+                height="380"
+              /><span class="plan-label" id="plate-plan"
+                >A—A &nbsp; / &nbsp; Street study</span
+              ><span class="scale" aria-hidden="true"></span>
+            </div>
+          </div>
+          <figcaption>
+            <span class="plate-counter" id="plate-counter">01 / 03</span
+            ><span class="plate-title" id="plate-title" aria-live="polite"
+              >Main Street, Longmont</span
+            >
+            <div class="plate-controls" hidden>
+              <button id="prev-plate" aria-label="Previous field plate">
+                ←</button
+              ><button id="next-plate" aria-label="Next field plate">→</button>
+            </div>
+          </figcaption>
+        </figure>
+      </section>
+      <div class="stats">
+        <dl class="stats-inner site-width">
+          <div>
+            <dt>{{total}}</dt>
+            <dd>Open-source<br />products</dd>
+          </div>
+          <div>
+            <dt>{{totalShip}}</dt>
+            <dd>Products<br />shipping</dd>
+          </div>
+          <div>
+            <dt>5</dt>
+            <dd>Community<br />programs</dd>
+          </div>
+          <div>
+            <dt>$0</dt>
+            <dd>Software<br />license fees</dd>
+          </div>
+        </dl>
+      </div>
+      <section
+        class="projects site-width"
+        id="projects"
+        aria-labelledby="projects-title"
+      >
+        <div class="section-head" id="trails">
+          <div>
+            <p class="eyebrow"><i></i> Project directory</p>
+            <h2 id="projects-title">Explore the commons<span>.</span></h2>
+          </div>
+          <p>
+            Five programs connect open-source tools to the people who put them
+            to work. Some tools serve more than one program.
+          </p>
+        </div>
+        <div class="programs">
+          <a class="program" href="townlight.html"
+            ><div class="card-art card-civic">
+              <img
+                src="assets/drawings/community-building.svg"
+                alt=""
+                loading="lazy"
+              /><small>{{ship:townlight}}</small>
+            </div>
+            <div class="card-copy">
+              <p class="small-label">Local government</p>
+              <h3>TownLight <b>→</b></h3>
+              <p>
+                Manage public records, meetings and permits on the town’s own
+                hardware.
+              </p>
+            </div></a
+          >
+          <a class="program" href="local-news.html"
+            ><div class="card-art card-news">
+              <div class="paper-graphic" aria-hidden="true">
+                <strong>Local News</strong><i></i><i></i><i></i>
+              </div>
+              <small>{{ship:local-news}}</small>
+            </div>
+            <div class="card-copy">
+              <p class="small-label">Local journalism</p>
+              <h3>Local News Network <b>→</b></h3>
+              <p>
+                Trace a vote back to the meeting. Turn a council packet into a
+                story residents can check.
+              </p>
+            </div></a
+          >
+          <a class="program" href="public-media.html"
+            ><div class="card-art card-media">
+              <div class="waveform" aria-hidden="true"></div>
+              <small>{{ship:public-media}}</small>
+            </div>
+            <div class="card-copy">
+              <p class="small-label">Public media</p>
+              <h3>PublicCast <b>→</b></h3>
+              <p>
+                Schedule a channel, caption a meeting and keep the station’s
+                archive in local hands.
+              </p>
+            </div></a
+          >
+          <a class="program short" href="makers.html"
+            ><div class="card-copy">
+              <p class="small-label">Makers &amp; workshops · {{ship:makers}}</p>
+              <h3>TinkerCommons <b>→</b></h3>
+              <p>Design printable parts and run a shared workshop.</p>
+            </div></a
+          >
+          <a class="program short" href="everyday.html"
+            ><div class="card-copy">
+              <p class="small-label">People &amp; small organizations · {{ship:everyday}}</p>
+              <h3>Everyday <b>→</b></h3>
+              <p>Tools for research, patent analysis and running AI locally.</p>
+            </div></a
+          >
+          <a class="program short core-card" href="core.html"
+            ><div class="card-copy">
+              <p class="small-label">Across the programs</p>
+              <h3>The shared core <b>→</b></h3>
+              <p>Explore the software these programs build on together.</p>
+            </div></a
+          >
+        </div>
+      </section>
+      <section id="mission" class="mission">
+        <div class="site-width mission-grid">
+          <div class="mission-story">
+            <p class="eyebrow"><i></i> The mission</p>
+            <h2>A town can own<br />its tools<span>.</span></h2>
+            <p>
+              Longmont, Colorado, built its own fiber network. Now imagine a
+              clerk, a librarian and a reporter with the same say over the
+              software they use every day.
+            </p>
+            <p>
+              When a vendor controls the only usable copy of the public record,
+              switching systems can cost more than staying. A clerk should be
+              able to take years of records to a new system with the originals
+              and their history intact. A librarian who pays for an
+              accessibility fix with public funds should be able to give it to
+              the next town. A reporter could give readers a link to the exact
+              moment a council cast its vote.
+            </p>
+            <p>
+              Fork Commons is forming a nonprofit to keep that work available
+              beyond any one developer. Maintenance, documentation and a way for
+              communities to make decisions together are part of the job.
+            </p>
+            <a
+              class="button light"
+              href="https://scottconverse.substack.com/p/open-source-the-world-all-of-it"
+              >Read the founding essay <span aria-hidden="true">↗</span></a
+            >
+            <p class="essay-byline">
+              “Open-Source the World. All of It.” · Scott Converse
+            </p>
+            <details class="trust">
+              <summary>The commitments behind the commons</summary>
+              <ul>
+                <li>
+                  Open licenses let anyone use, inspect and adapt a released
+                  version.
+                </li>
+                <li>
+                  People can keep an exportable copy of their records, whether
+                  they self-host or hire help.
+                </li>
+                <li>
+                  Publicly funded improvements should be available to other
+                  communities.
+                </li>
+                <li>
+                  Project listings identify what is released, in beta or still
+                  an idea.
+                </li>
+                <li>
+                  The proposed nonprofit would hold the projects in trust for
+                  the people who use them.
+                </li>
+              </ul>
+            </details>
+          </div>
+          <figure class="mission-photo">
+            <img
+              src="assets/photos/longmont-st-stephens-plaza.webp"
+              width="1200"
+              height="887"
+              alt="Trees and a pedestrian walkway beside the historic brick church at St. Stephen’s Plaza"
+              loading="lazy"
+            />
+            <figcaption>
+              St. Stephen’s Plaza &nbsp;/&nbsp; Longmont, Colorado
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="tech site-width" aria-labelledby="tech-title">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow"><i></i> Technical architecture</p>
+            <h2 id="tech-title">Under the street<span>.</span></h2>
+          </div>
+          <p>
+            One town’s improvement can serve the next when applications share
+            the same foundations.
+          </p>
+        </div>
+        <div class="tech-grid">
+          <figure class="network-study">
+            <div class="tech-drawing">
+              <img
+                src="assets/drawings/inference-network.svg"
+                width="620"
+                height="400"
+                loading="lazy"
+                alt="Civic apps can use local compute or a separate protected host. Local compute could connect to federated peers."
+              /><svg
+                class="route-overlay"
+                aria-hidden="true"
+                viewBox="0 0 620 400"
+              >
+                <path
+                  id="route-line"
+                  d="M151 200H214V132H269"
+                  pathLength="1"
+                /></svg
+              ><span>System study &nbsp;/&nbsp; Community compute</span>
+            </div>
+            <figcaption>
+              <div
+                class="route-buttons"
+                aria-label="Illustrated computing route"
+                role="group"
+                hidden
+              >
+                <button type="button" data-route="local" aria-pressed="true">
+                  Local task</button
+                ><button
+                  type="button"
+                  data-route="protected"
+                  aria-pressed="false"
+                >
+                  Sensitive task</button
+                ><button
+                  type="button"
+                  data-route="federation"
+                  aria-pressed="false"
+                >
+                  Federation
+                </button>
+              </div>
+              <p id="route-description" aria-live="polite">
+                In the proposed utility, a public app sends its request to an
+                available model on community-owned hardware.
+              </p>
+            </figcaption>
+          </figure>
+          <div class="tech-rows">
+            <details open>
+              <summary>Records you can trace</summary>
+              <p>
+                QuorumRelay retrieves source records. TextFlowKit produces
+                timestamped transcripts. Siftwing takes a reader back to the
+                passage behind a citation.
+              </p>
+              <a href="core.html">Explore the shared core →</a>
+            </details>
+            <details>
+              <summary>Software you can operate</summary>
+              <p>
+                TownLight keeps originals, staff permissions and an audit trail
+                on a shared local core. Its essential municipal workflows run
+                without AI. Staff decide what to publish.
+              </p>
+              <a href="townlight.html">See TownLight’s architecture →</a>
+            </details>
+            <details>
+              <summary>AI the community can own</summary>
+              <p>
+                TownCompute is in development. Its gateway gives members
+                allowances and records which machine served a request. The
+                proposed utility would keep sensitive work on approved
+                infrastructure and let independent communities share spare
+                capacity through agreed rules.
+              </p>
+              <a href="community-ai.html">Explore community AI →</a>
+            </details>
+            <details>
+              <summary>How the work gets checked</summary>
+              <p>
+                The workshop publishes the tools used to build and verify
+                releases, from checking an agent’s evidence to testing what an
+                installer actually delivers.
+              </p>
+              <a href="workshop.html">Visit the workshop →</a>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section class="film site-width">
+        <div class="film-frame">
+          <a
+            href="https://www.youtube.com/watch?v=TMEKbOPEVXg"
+            id="play-film"
+            aria-label="Play Why cities rent their software"
+            ><img
+              src="assets/video-overview.jpg"
+              alt=""
+              loading="lazy"
+              width="1280"
+              height="720"
+            /><span aria-hidden="true">▶</span></a
+          >
+        </div>
+        <div>
+          <p class="eyebrow"><i></i> Film &nbsp;/&nbsp; 03:56</p>
+          <h2>Why cities rent their software<span>.</span></h2>
+          <p>
+            A short tour of the problem, the tools already in use, and what a
+            community-owned alternative could look like.
+          </p>
+          <a
+            class="under-link"
+            href="https://www.youtube.com/watch?v=TMEKbOPEVXg"
+            >Watch on YouTube ↗</a
+          >
+          <details class="transcript">
+            <summary>Read the transcript</summary>
+            <p>
+              Here's a strange business model. Buy the software your city can't
+              live without, then charge it rent forever. City Hall runs on
+              software. Meeting agendas, building permits, public records, the
+              codes that say what you can build. Most of us never think about
+              who owns it. Wall Street does. Vista Equity Partners took a
+              majority stake in Granicus back in 2016. Insight Partners back
+              CivicPlus, which bought Municode, SeeClickFix, and NextRequest,
+              and Bain Capital paid $5.6 billion for PowerSchool, the software
+              behind tens of millions of students. Why government software?
+              Because a city can't just stop issuing permits. Switching means
+              moving years of records, retraining staff, and rebuilding
+              everything that connects to it. The vendor knows that. So does the
+              investor.
+            </p>
+            <p>
+              Taxpayers paid to create those records, but more and more they
+              live on a vendor's servers. A federal watchdog found a case where
+              an agency's data was moved into a vendor's cloud and the agency
+              had to pay to get it back. That's a strange arrangement for a
+              democracy.
+            </p>
+            <p>
+              Longmont's heard "you can't do that" before. So, we built our own
+              fiber network, NextLight. More than 28,000 homes and businesses
+              signed up, about two-thirds of the town. And this year, PCMag's
+              readers named it the best internet provider in America. So why
+              keep renting our software? AI coding tools let a handful of people
+              build what used to take a whole company. And this isn't just a
+              theory anymore. We're already building the replacement right out
+              in the open.
+            </p>
+            <p>
+              It lives at Fork Commons, at forkcommons.org. Fork Commons is
+              forming as a nonprofit to hold free open-source public software in
+              trust with zero investors and open books. Today, there are 52
+              products across five programs, and 47 of them are already shipping
+              for town halls, local newsrooms, public media, maker spaces, and
+              everyday use.
+            </p>
+            <p>
+              At the center, for cities, is TownLight. TownLight is an Apache
+              2.0 municipal operations suite with 22 shipping modules on one
+              shared core: public records, meetings, municipal code, zoning,
+              permits, 311 service requests, budgets, grants, parks, utilities,
+              library programs, and elections. Its Windows public beta, version
+              1.11, ships today as a signed installer you can run on your own
+              hardware.
+            </p>
+            <p>
+              And it's built for how city staff actually work. It's a native
+              desktop app where each employee sign-in travels with every
+              request. The database and untouched original files stay on the
+              town's own computer. Local AI is optional and works right on that
+              same machine. Nothing goes out to the public until staff
+              explicitly approve the release.
+            </p>
+            <p>
+              Then there's the AI underneath. TownCompute, an AGPL open-source
+              community AI hub in active development. It's early and public
+              installers aren't published yet, but the core already works today.
+              A familiar English and Spanish chat page, fair monthly allowances,
+              a staff dashboard with two-factor sign-in and nightly backups, and
+              signed receipts showing which machine answered. Your own computers
+              answer first, and backup providers step in only if you allow them.
+            </p>
+            <p>
+              Everything is public right now. Start at forkcommons.org to browse
+              all 52 tools. Grab the signed TownLight Windows beta and source
+              code at github.com/townlight. Follow or test TownCompute at
+              github.com/forkcommons/towncompute. Use the software, report what
+              breaks or help build it.
+            </p>
+            <p>
+              Public money should build public assets. Own the software. Keep
+              public data under public control. And when it works, give it away.
+            </p>
+          </details>
+        </div>
+      </section>
+      <section class="join">
+        <div class="site-width join-inner">
+          <div>
+            <p class="eyebrow"><i></i> Get involved</p>
+            <h2>Build it with us.</h2>
+          </div>
+          <div>
+            <p>
+              Try a tool in your town, tell us what breaks, or contribute a fix
+              another community can use.
+            </p>
+            <a class="button dark" href="get-involved.html"
+              >Find a way to contribute <span aria-hidden="true">→</span></a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="site-width">
+        <div class="footer-top">
+          <a class="wordmark" href="index.html"
+            ><img src="assets/fork.svg" alt="" width="42" height="42" />Fork
+            Commons</a
+          >
+          <nav aria-label="Footer navigation">
+            <a href="index.html#projects">Projects</a
+            ><a href="core.html">Shared core</a
+            ><a href="workshop.html">Workshop</a><a href="about.html">About</a
+            ><a href="get-involved.html">Get involved</a>
+          </nav>
+        </div>
+        <div class="footer-bottom">
+          <span>Public-interest software · Longmont, Colorado</span>
+          <div>
+            <a href="credits.html">Image credits</a
+            ><a href="https://github.com/forkcommons">GitHub ↗</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

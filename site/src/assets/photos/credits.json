@@ -1,0 +1,93 @@
+[
+  {
+    "path": "longmont-main-street.webp",
+    "title": "Longmont Colorado.JPG",
+    "caption": "Main Street at Third Avenue, Longmont, Colorado",
+    "author": "David Shankbone",
+    "year": 2009,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Longmont_Colorado.JPG",
+    "changes": "Resized and converted to WebP.",
+    "width": 1800,
+    "height": 1350
+  },
+  {
+    "path": "longmont-fifth-avenue.webp",
+    "title": "Another glimpse of downtown Longmont, CO IMG 5228.JPG",
+    "caption": "Main Street at Fifth Avenue, Longmont, Colorado",
+    "author": "Billy Hathorn",
+    "year": 2010,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Another_glimpse_of_downtown_Longmont%2C_CO_IMG_5228.JPG",
+    "changes": "Resized and converted to WebP.",
+    "width": 1600,
+    "height": 1200
+  },
+  {
+    "path": "longmont-public-library.webp",
+    "title": "Longmont, CO, Public Library IMG 5220.JPG",
+    "caption": "Longmont Public Library",
+    "author": "Billy Hathorn",
+    "year": 2010,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Longmont%2C_CO%2C_Public_Library_IMG_5220.JPG",
+    "changes": "Resized and converted to WebP.",
+    "width": 1200,
+    "height": 900
+  },
+  {
+    "path": "longmont-st-stephens-plaza.webp",
+    "title": "St. Stephen's Plaza.jpg",
+    "caption": "St. Stephen's Plaza, Longmont, Colorado",
+    "author": "Thcipriani",
+    "year": 2017,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:St._Stephen%27s_Plaza.jpg",
+    "changes": "Resized and converted to WebP.",
+    "width": 1200,
+    "height": 887
+  },
+  {
+    "path": "longmont-dickens-opera-house.webp",
+    "title": "Dickens Opera House in Longmont.jpg",
+    "caption": "Dickens Opera House, Longmont, Colorado",
+    "author": "Nyttend",
+    "year": 2009,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dickens_Opera_House_in_Longmont.jpg",
+    "changes": "Resized and converted to WebP.",
+    "width": 1200,
+    "height": 900
+  },
+  {
+    "path": "longmont-museum.webp",
+    "title": "LongmontMuseum.jpg",
+    "caption": "Longmont Museum & Cultural Center, Longmont, Colorado",
+    "author": "Erik Mason",
+    "year": 2008,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:LongmontMuseum.jpg",
+    "changes": "Resized and converted to WebP.",
+    "width": 1200,
+    "height": 819
+  },
+  {
+    "path": "longmont-power-plant.webp",
+    "title": "Longmont Power Plant By AJSchane.JPG",
+    "caption": "Longmont Power Plant, Longmont, Colorado",
+    "author": "Onionhead19",
+    "year": 2012,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Longmont_Power_Plant_By_AJSchane.JPG",
+    "changes": "Resized and converted to WebP.",
+    "width": 1200,
+    "height": 900
+  }
+]
