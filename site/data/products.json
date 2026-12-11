@@ -9,9 +9,9 @@
       "org": "https://github.com/townlight",
       "site": "https://townlight.github.io/",
       "release": {
-        "label": "TownLight Windows public beta 1.11.0.1",
-        "url": "https://github.com/townlight/townlight/releases/tag/townlight-windows-v1.11.0.1",
-        "summary": "Published November 28, 2026. Adds Utilities payment assistance and resident replies, Library program publication, and Elections official approval and corrections. The signed installer passed hosted Windows acceptance, and all three modules later passed the two-PC test."
+        "label": "TownLight Windows public beta 1.12.0.1",
+        "url": "https://github.com/townlight/townlight/releases/tag/townlight-windows-v1.12.0.1",
+        "summary": "Published December 10, 2026. Utilities, Library and Elections records, and staff sign-in sessions, now live in the city's PostgreSQL database. A fresh installation of the signed installer passed hosted Windows acceptance. The upgrade from 1.11.0.1 was not checked."
       },
       "blaze": "circle"
     },
@@ -311,7 +311,7 @@
       "program": "local-news",
       "line": "Cited recaps, news stories and a podcast episode for every public meeting.",
       "status": "live",
-      "version": "1.0.0",
+      "version": "1.1.1",
       "repo": "https://github.com/scottconverse/civiccast-brief",
       "site": "https://scottconverse.github.io/civiccast-brief/",
       "live": "https://civiccastbrief.org",
@@ -566,7 +566,7 @@
       "role": "Transcription",
       "line": "Turns meeting video and audio into timestamped transcripts and subtitles.",
       "status": "released",
-      "version": "0.1.19",
+      "version": "0.1.20",
       "repo": "https://github.com/scottconverse/textflowkit",
       "site": "https://www.textflowkit.org/",
       "usedBy": [
@@ -667,7 +667,7 @@
       "name": "Rigwell",
       "line": "A local workbench for coding agents: workstreams, model choice, Git worktrees and review, with signed installers for Windows, macOS and Linux.",
       "status": "released",
-      "version": "0.6.2",
+      "version": "0.8.4",
       "repo": "https://github.com/scottconverse/rigwell",
       "site": "https://scottconverse.github.io/rigwell/"
     },
