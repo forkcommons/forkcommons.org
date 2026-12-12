@@ -1,0 +1,5 @@
+Contact: mailto:sconverse@gmail.com
+Contact: https://forkcommons.org/get-involved.html#contact
+Expires: 2027-12-12T00:00:00Z
+Preferred-Languages: en
+Canonical: https://forkcommons.org/.well-known/security.txt

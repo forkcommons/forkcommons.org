@@ -40,7 +40,7 @@ const byProgram = (id: string): Item[] => [
 const program = (id: string): Program => data.programs.find((p) => p.id === id)!;
 const pageFor = (id: string): string => `${id}.html`;
 const tally = (items: Item[]) => ({ ship: items.filter((i) => shipping(i.status)).length, dev: items.filter((i) => i.status === "development").length });
-const tallyText = (items: Item[]): string => { const t = tally(items); return t.dev ? `${t.ship} shipping, ${t.dev} in development` : `${t.ship} shipping`; };
+const tallyText = (items: Item[]): string => { const t = tally(items); return t.dev ? `${t.ship} available, ${t.dev} in development` : `${t.ship} available`; };
 
 const total = data.products.length;
 // Counts by the status field, so every published number comes from products.json.
@@ -82,10 +82,10 @@ ${house(-96, 18)}${house(-62, 8)}${house(-28, 0)}${house(28, 0)}${house(62, 8)}$
   const label = (x: number, t: string, sub: string, st: string, cls: string) => `<text x="${x}" y="296" text-anchor="middle" class="sc-t">${t}</text><text x="${x}" y="320" text-anchor="middle" class="sc-s">${sub}</text><g transform="translate(${x},350)"><rect x="-64" y="-15" width="128" height="26" rx="3" class="${cls}"/><text y="3" text-anchor="middle" class="sc-p ${cls}-t">${st}</text></g>`;
   return `<svg class="scales" viewBox="0 0 960 380" role="img" aria-labelledby="sc-t sc-d">
 <title id="sc-t">Local AI at three scales</title>
-<desc id="sc-d">Your computer: shipping now, ${localCount} products run on local models. Your town: TownCompute, a community AI utility, in development. Your region: planned linked cooperatives.</desc>
+<desc id="sc-d">Your computer: available now, ${localCount} products run on local models. Your town: TownCompute, a community AI utility, in development. Your region: planned linked cooperatives.</desc>
 <circle cx="110" cy="128" r="96" class="ring now"/><circle cx="470" cy="128" r="128" class="ring plan"/><circle cx="850" cy="128" r="108" class="ring plan"/>
 ${pc}${town}${region}${arrow(222)}${arrow(612)}
-${label(110, "Your computer", `${localCount} products run on local models`, "Shipping now", "sc-now")}
+${label(110, "Your computer", `${localCount} products run on local models`, "Available now", "sc-now")}
 ${label(470, "Your town", "TownCompute, a community AI utility", "In development", "sc-plan")}
 ${label(850, "Your region", "Town utilities linked together", "Planned", "sc-plan")}
 </svg>`;
@@ -180,7 +180,7 @@ for (const p of data.programs) global[`ship:${p.id}`] = tallyText(byProgram(p.id
 
 // Product tables each page holds, by the table's id in the page.
 const PROGRAM_TABLES: [string, string, (i: Item) => boolean][] = [
-  ["shipping-now", "Shipping now", (i) => shipping(i.status)],
+  ["shipping-now", "Available now", (i) => shipping(i.status)],
   ["in-development", "In development", (i) => i.status === "development"],
   ["parked-prototypes-not-in-the-windows-release", "Parked prototypes, not in the Windows release", (i) => i.status === "parked"],
 ];
