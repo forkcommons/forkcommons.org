@@ -43,7 +43,15 @@ const tally = (items: Item[]) => ({ ship: items.filter((i) => shipping(i.status)
 const tallyText = (items: Item[]): string => { const t = tally(items); return t.dev ? `${t.ship} shipping, ${t.dev} in development` : `${t.ship} shipping`; };
 
 const total = data.products.length;
-const totalShip = data.products.filter((p) => shipping(p.status)).length;
+// Counts by the status field, so every published number comes from products.json.
+const countStatus = (s: Status): number => data.products.filter((p) => p.status === s).length;
+const countLive = countStatus("live");
+const countReleased = countStatus("released");
+const countBeta = countStatus("beta");
+const countPreview = countStatus("preview");
+const countParked = countStatus("parked");
+const countDevelopment = countStatus("development");
+const countStable = countLive + countReleased;
 const localCount = [...data.products, ...data.core, ...data.workshop].filter((i) => i.localAI).length;
 
 // ---------- small graphics ----------
@@ -156,7 +164,13 @@ function numberWord(n: number): string {
 // ---------- tokens ----------
 const global: Record<string, string> = {
   total: String(total),
-  totalShip: String(totalShip),
+  live: String(countLive),
+  released: String(countReleased),
+  beta: String(countBeta),
+  preview: String(countPreview),
+  parked: String(countParked),
+  notYet: String(countDevelopment),
+  stable: String(countStable),
   workshopCount: String(data.workshop.length),
   archiveCount: String(data.archive.length),
   scales: scales(),

@@ -351,7 +351,7 @@
       "name": "Civic Newsroom",
       "program": "local-news",
       "line": "Nine editorial prompts built to newspaper standards. No software required.",
-      "status": "released",
+      "status": "development",
       "repo": "https://github.com/scottconverse/civic-newsroom",
       "site": "https://scottconverse.github.io/civic-newsroom/"
     },
@@ -513,7 +513,7 @@
       "name": "OneDrive Exorcism",
       "program": "everyday",
       "line": "Removes OneDrive from Windows and repairs the folders it redirected.",
-      "status": "released",
+      "status": "development",
       "repo": "https://github.com/scottconverse/onedrive-exorcism",
       "site": "https://scottconverse.github.io/onedrive-exorcism/"
     },
