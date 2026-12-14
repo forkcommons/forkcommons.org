@@ -316,7 +316,7 @@
       "site": "https://scottconverse.github.io/civiccast-brief/",
       "live": "https://civiccastbrief.org",
       "liveLabel": "8 Colorado towns",
-      "localAI": "Writes with Ollama, or a subscription if you choose"
+      "localAI": "Writes with Ollama by default. The weekly story writer needs Claude Code and a Claude subscription"
     },
     {
       "name": "The Civic Desk",
@@ -446,7 +446,7 @@
       "program": "makers",
       "line": "Clean-room, printable screw threads and hardware for OpenSCAD.",
       "status": "released",
-      "version": "0.4.0",
+      "version": "0.6.0",
       "repo": "https://github.com/scottconverse/tq-threads",
       "site": "https://scottconverse.github.io/tq-threads/"
     },
@@ -548,7 +548,7 @@
     {
       "name": "Local AI layer",
       "role": "Your own models",
-      "line": "Every product can run on models on your own computer through Ollama, LM Studio or llama.cpp, with speech-to-text from Whisper. Cloud models are a choice, never a requirement.",
+      "line": "Every product can run on models on your own computer through Ollama, LM Studio or llama.cpp, with speech-to-text from Whisper. Cloud models are a choice, with one exception: the CivicCast Brief weekly story writer needs a Claude subscription.",
       "status": "released",
       "repo": "https://github.com/scottconverse/local-ai-control-center",
       "site": "https://scottconverse.github.io/local-ai-control-center/landing/",
