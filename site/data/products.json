@@ -415,7 +415,7 @@
       "name": "TinkerQuarry",
       "program": "makers",
       "line": "Local AI CAD: a plain-English idea becomes editable, checked, sliced CAD.",
-      "status": "released",
+      "status": "beta",
       "version": "1.5.1",
       "repo": "https://github.com/scottconverse/TinkerQuarry",
       "site": "https://scottconverse.github.io/TinkerQuarry/",
@@ -484,7 +484,7 @@
       "name": "PatentForge Prompts",
       "alsoIn": ["makers"],
       "program": "everyday",
-      "line": "Six prompts you paste into Claude or Gemini for a patent feasibility analysis. Nothing to install.",
+      "line": "Six prompts you paste into Claude or Gemini for a patent feasibility analysis. Nothing to install. Openly licensed under CC BY-SA 4.0.",
       "status": "released",
       "version": "1.2.0",
       "repo": "https://github.com/scottconverse/patentforge-prompts",
@@ -677,7 +677,7 @@
     {
       "name": "installer-ci",
       "line": "Tests real installs end to end across 13 installer types, built never to false-pass.",
-      "status": "released",
+      "status": "preview",
       "repo": "https://github.com/scottconverse/installer-ci",
       "site": "https://scottconverse.github.io/installer-ci/"
     },
@@ -692,7 +692,7 @@
     {
       "name": "deterministic-detector",
       "line": "Lint, randomized test order and mutation reporting for coding agents.",
-      "status": "released",
+      "status": "preview",
       "repo": "https://github.com/scottconverse/deterministic-detector",
       "site": "https://scottconverse.github.io/deterministic-detector/"
     },
@@ -707,7 +707,7 @@
     {
       "name": "Codex Audit Skills",
       "line": "Evidence-first audits for Codex: a quick audit, a full audit and the five-role team audit.",
-      "status": "released",
+      "status": "preview",
       "repo": "https://github.com/scottconverse/codex-audit-skills",
       "site": "https://scottconverse.github.io/codex-audit-skills/"
     },
@@ -730,7 +730,7 @@
     {
       "name": "claude-code-efficiency",
       "line": "A Claude Code skill for long, costly sessions, with no hidden hooks or analytics.",
-      "status": "released",
+      "status": "preview",
       "repo": "https://github.com/scottconverse/claude-code-efficiency",
       "site": "https://scottconverse.github.io/claude-code-efficiency/"
     },
@@ -778,7 +778,7 @@
     {
       "name": "AgentSuiteLocal",
       "line": "AgentSuite as an installable app on local models.",
-      "status": "released",
+      "status": "beta",
       "version": "1.0.0",
       "repo": "https://github.com/scottconverse/AgentSuiteLocal",
       "site": "https://scottconverse.github.io/AgentSuiteLocal/",
@@ -787,7 +787,7 @@
     {
       "name": "ProductTeam",
       "line": "A supervised AI delivery pipeline where the builder never grades its own work.",
-      "status": "released",
+      "status": "preview",
       "version": "2.6.3",
       "repo": "https://github.com/scottconverse/productteam",
       "site": "https://scottconverse.github.io/productteam/",
@@ -820,7 +820,7 @@
     {
       "name": "landing-page",
       "line": "A skill that builds a project's website from what the code actually does.",
-      "status": "released",
+      "status": "preview",
       "repo": "https://github.com/scottconverse/landing-page",
       "site": "https://scottconverse.github.io/landing-page/"
     },
@@ -843,7 +843,7 @@
     {
       "name": "Antigravity Agent Studio",
       "line": "A multi-session agent studio bridging local GPU models and cloud models.",
-      "status": "released",
+      "status": "preview",
       "repo": "https://github.com/scottconverse/antigravity-agent-studio",
       "site": "https://scottconverse.github.io/antigravity-agent-studio/",
       "localAI": "Bridges local GPU models in LM Studio"
@@ -851,7 +851,7 @@
     {
       "name": "Antigravity Agent Pipeline Suite",
       "line": "Multi-stage pipeline and audit plugins for the Antigravity agent.",
-      "status": "released",
+      "status": "preview",
       "repo": "https://github.com/scottconverse/agent-pipeline-antigravity-suite",
       "site": "https://scottconverse.github.io/agent-pipeline-antigravity-suite/"
     }
