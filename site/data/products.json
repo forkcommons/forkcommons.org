@@ -548,7 +548,7 @@
     {
       "name": "Local AI layer",
       "role": "Your own models",
-      "line": "Every product can run on models on your own computer through Ollama, LM Studio or llama.cpp, with speech-to-text from Whisper. Cloud models are a choice, with one exception: the CivicCast Brief weekly story writer needs a Claude subscription.",
+      "line": "Every product that uses AI can run on models on your own computer through Ollama, LM Studio or llama.cpp, with speech-to-text from Whisper. Cloud models are a choice, with one exception: the CivicCast Brief weekly story writer needs a Claude subscription.",
       "status": "released",
       "repo": "https://github.com/scottconverse/local-ai-control-center",
       "site": "https://scottconverse.github.io/local-ai-control-center/landing/",
@@ -617,24 +617,11 @@
       "localAI": "Optional local model on the town's own computer. Works without AI too"
     },
     {
-      "name": "Halo Research Gateway",
-      "role": "Local research service",
-      "line": "One source-backed search and research service for local AI clients.",
-      "status": "released",
-      "version": "0.3.0",
-      "repo": "https://github.com/scottconverse/halo-research-gateway",
-      "usedBy": [
-        "everyday",
-        "local-news"
-      ],
-      "localAI": "Research service for local AI clients",
-      "site": "https://scottconverse.github.io/halo-research-gateway/"
-    },
-    {
       "name": "TownCompute (community AI)",
       "role": "Shared intelligence",
       "line": "A community AI hub that a school, nonprofit, library or town runs on its own computers. Members get a private chat page; staff get a dashboard, allowances and usage receipts. Local machines answer first.",
-      "status": "development",
+      "status": "preview",
+      "usesPlanned": true,
       "repo": "https://github.com/forkcommons/towncompute",
       "site": "https://forkcommons.github.io/towncompute/",
       "usedBy": [
@@ -667,7 +654,7 @@
       "name": "Rigwell",
       "line": "A local workbench for coding agents: workstreams, model choice, Git worktrees and review, with signed installers for Windows, macOS and Linux.",
       "status": "released",
-      "version": "0.8.4",
+      "version": "0.8.5",
       "repo": "https://github.com/scottconverse/rigwell",
       "site": "https://scottconverse.github.io/rigwell/"
     },
@@ -836,14 +823,6 @@
       "status": "released",
       "repo": "https://github.com/scottconverse/landing-page",
       "site": "https://scottconverse.github.io/landing-page/"
-    },
-    {
-      "name": "Claude Code Windows Autonomy Kit",
-      "line": "Full-permission Claude Code setup for Windows development machines.",
-      "status": "released",
-      "version": "2.1.1",
-      "repo": "https://github.com/scottconverse/cowork-autonomy-kit",
-      "site": "https://scottconverse.github.io/cowork-autonomy-kit/"
     },
     {
       "name": "Codex Desktop Autonomy Kit",

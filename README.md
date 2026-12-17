@@ -1,6 +1,6 @@
 # forkcommons.org
 
-The website for Fork Commons: free, open-source software for town halls, local newsrooms, public media and shared workshops, held in trust for the public.
+The website for Fork Commons: free, open-source software for town halls, local newsrooms, public media and shared workshops, to be held in trust for the public once Fork Commons is incorporated.
 
 [Website](https://forkcommons.org) · [Fork Commons on GitHub](https://github.com/forkcommons) · [TownLight on GitHub](https://github.com/townlight)
 

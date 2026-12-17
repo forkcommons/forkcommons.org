@@ -231,13 +231,6 @@
     "checked": "2026-11-19"
   },
   {
-    "repo": "scottconverse/cowork-autonomy-kit",
-    "url": "https://scottconverse.github.io/cowork-autonomy-kit/",
-    "host": "github-pages",
-    "status": "verified",
-    "checked": "2026-11-19"
-  },
-  {
     "repo": "scottconverse/Describer-Workbench",
     "url": "https://scottconverse.github.io/Describer-Workbench/",
     "host": "github-pages",
@@ -298,13 +291,6 @@
     "url": "https://scottconverse.github.io/hallucination-firewall/",
     "host": "github-pages",
     "status": "verified",
-    "checked": "2026-11-19"
-  },
-  {
-    "repo": "scottconverse/halo-research-gateway",
-    "url": "https://scottconverse.github.io/halo-research-gateway/",
-    "host": "github-pages",
-    "status": "built-new",
     "checked": "2026-11-19"
   },
   {
