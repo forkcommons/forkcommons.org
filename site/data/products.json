@@ -369,7 +369,7 @@
       "program": "public-media",
       "line": "Helps organizations and independent creators preserve, publish and control access to their video. Imports from Vimeo.",
       "status": "released",
-      "version": "0.9.0",
+      "version": "1.0.0",
       "repo": "https://github.com/forkcommons/CuePorch",
       "site": "https://forkcommons.github.io/CuePorch/"
     },
