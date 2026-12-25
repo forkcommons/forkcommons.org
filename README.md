@@ -1,6 +1,6 @@
 # forkcommons.org
 
-The website for Fork Commons: free, open-source software for town halls, local newsrooms, public media and shared workshops, to be held in trust for the public once Fork Commons is incorporated.
+The website for Fork Commons: free, open-source software for town halls, local newsrooms, public media and shared workshops, run by Forkcommons, a Colorado nonprofit corporation that exists to hold it in trust for the public.
 
 [Website](https://forkcommons.org) · [Fork Commons on GitHub](https://github.com/forkcommons) · [TownLight on GitHub](https://github.com/townlight)
 
@@ -20,4 +20,4 @@ GitHub Pages serves the repository root at forkcommons.org (see `CNAME`).
 
 ## Project status
 
-Fork Commons is forming as a nonprofit. The site lists each product's status as Live, Released, Beta, Preview, In development, Planned or Archived, taken from that product's own repository.
+Forkcommons is a Colorado nonprofit corporation. Its application for 501(c)(3) tax-exempt status is in process and not yet approved. The site lists each product's status as Live, Released, Beta, Preview, In development, Planned or Archived, taken from that product's own repository.
