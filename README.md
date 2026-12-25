@@ -1,6 +1,6 @@
 # forkcommons.org
 
-The website for Fork Commons: free, open-source software for town halls, local newsrooms, public media and shared workshops, held in trust for the public by Forkcommons, a Colorado nonprofit corporation.
+The website for Fork Commons: free, open-source software for town halls, local newsrooms, public media and shared workshops, run by Forkcommons, a Colorado nonprofit corporation that exists to hold it in trust for the public.
 
 [Website](https://forkcommons.org) · [Fork Commons on GitHub](https://github.com/forkcommons) · [TownLight on GitHub](https://github.com/townlight)
 
