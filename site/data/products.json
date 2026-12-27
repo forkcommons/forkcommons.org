@@ -47,7 +47,7 @@
       "id": "everyday",
       "name": "Everyday",
       "for": "People and small organizations",
-      "summary": "Useful software that doesn't fit a single sector: research, local AI, patent analysis and small-business tools.",
+      "summary": "Useful software that doesn't fit a single sector: research, local AI, patent analysis, small-business tools and banking software.",
       "org": "https://github.com/scottconverse",
       "blaze": "bar"
     }
@@ -500,6 +500,16 @@
       "version": "1.2.0",
       "repo": "https://github.com/scottconverse/patentforge-prompts",
       "site": "https://scottconverse.github.io/patentforge-prompts/"
+    },
+    {
+      "name": "Community Banking",
+      "program": "everyday",
+      "line": "Core banking for community banks, credit unions and nonprofit-owned banks: books, teller window, loans, payments and online banking. A prototype with made-up data, not for real money.",
+      "status": "preview",
+      "version": "0.0.1",
+      "repo": "https://github.com/forkcommons/community-banking",
+      "site": "https://forkcommons.github.io/community-banking/",
+      "docs": "https://github.com/forkcommons/community-banking/blob/main/docs/manual/README.md"
     },
     {
       "name": "Local AI Control Center",
