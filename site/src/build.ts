@@ -8,7 +8,7 @@ import { fileURLToPath } from "node:url";
 
 type Status = "live" | "released" | "beta" | "preview" | "development" | "parked" | "archived" | "planned";
 type Blaze = "circle" | "square" | "diamond" | "triangle" | "bar";
-interface Program { id: string; name: string; domain?: string; for: string; summary: string; org: string; site?: string; release?: { label: string; url: string; summary: string }; blaze: Blaze }
+interface Program { id: string; name: string; version?: string; domain?: string; for: string; summary: string; org: string; site?: string; release?: { label: string; url: string; summary: string }; blaze: Blaze }
 interface Item {
   name: string; line: string; status?: Status; version?: string; repo: string;
   site?: string; docs?: string; live?: string; liveLabel?: string; program?: string;
@@ -23,6 +23,28 @@ const data: Data = JSON.parse(readFileSync(join(root, "data", "products.json"), 
 const out = join(root, "dist");
 rmSync(out, { recursive: true, force: true });
 mkdirSync(out, { recursive: true });
+
+// The words for each project page, and each repository's license as GitHub reports it.
+interface PageWords { title: string; description: string; summary: string[]; needs: string; docs?: string }
+const words: Record<string, PageWords> = JSON.parse(readFileSync(join(root, "data", "project-pages.json"), "utf8"));
+const licenses: Record<string, string> = JSON.parse(readFileSync(join(root, "data", "licenses.json"), "utf8"));
+const SITE = "https://forkcommons.org/";
+const entries: Item[] = [...data.products, ...data.core, ...data.workshop, ...data.archive.map((a) => ({ ...a, status: "archived" as Status }))];
+const slug = (name: string): string => name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+// Every live or released entry gets its own page.
+const paged: Item[] = entries.filter((i) => i.status === "live" || i.status === "released");
+const pagePath = (i: Item): string | undefined => (words[i.name] && paged.some((p) => p.name === i.name) ? `projects/${slug(i.name)}.html` : undefined);
+const licenseOf = (i: Item): string => {
+  const l = licenses[i.repo.replace("https://github.com/", "")];
+  if (!l) throw new Error(`${i.name}: no license in data/licenses.json`);
+  return l;
+};
+for (const p of paged) if (!words[p.name]) throw new Error(`${p.name}: no page words in data/project-pages.json`);
+for (const name of Object.keys(words)) if (!paged.some((p) => p.name === name)) throw new Error(`data/project-pages.json has "${name}", which is not a live or released entry`);
+if (new Set(paged.map((p) => slug(p.name))).size !== paged.length) throw new Error("two project pages share a file name");
+for (const key of ["title", "description"] as const) {
+  if (new Set(paged.map((p) => words[p.name][key])).size !== paged.length) throw new Error(`two project pages share a ${key}`);
+}
 
 const esc = (s: string): string =>
   s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -108,7 +130,7 @@ function ledger(caption: string, items: Item[], opts: { role?: boolean; uses?: b
   const th = (t: string) => `<th role="columnheader" scope="col">${t}</th>`;
   const head = `<tr role="row">${th(opts.role ? "Component" : "Product")}${opts.role ? th("Job") : ""}${th("What it does")}${opts.uses ? th("Serves") : ""}${th("Status")}${th("Links")}</tr>`;
   const rows = items.map((i) => {
-    const href = i.site ?? i.live;
+    const href = pagePath(i) ?? i.site ?? i.live;
     return `<tr role="row">
 <td role="cell" class="name">${href ? `<a class="pname" href="${esc(href)}">${esc(i.name)}</a>` : esc(i.name)}${i.version ? `<span class="ver">${esc(i.version)}</span>` : ""}</td>
 ${opts.role ? `<td role="cell">${esc(i.role ?? "")}</td>` : ""}
@@ -144,7 +166,7 @@ const picksFor = (id: string, n = 4): Item[] => {
 };
 const trails = `<ul class="trails">${data.programs.map((p) => {
   const items = byProgram(p.id);
-  const picks = picksFor(p.id).map((i) => `<li><a href="${esc(i.site ?? i.live ?? i.repo)}">${esc(i.name)} ${pill(i.status)}</a></li>`).join("");
+  const picks = picksFor(p.id).map((i) => `<li><a href="${esc(pagePath(i) ?? i.site ?? i.live ?? i.repo)}">${esc(i.name)} ${pill(i.status)}</a></li>`).join("");
   return `<li class="trail">
 ${blaze(p.blaze)}
 <div><h3><a href="${pageFor(p.id)}">${esc(p.name)}</a></h3><p class="for">${esc(p.for)}</p><p class="tally">${esc(tallyText(items))}</p></div>
@@ -177,6 +199,17 @@ const global: Record<string, string> = {
   trails,
 };
 for (const p of data.programs) global[`ship:${p.id}`] = tallyText(byProgram(p.id));
+// Versions and product links in page words come from the data.
+const townlight = program("townlight");
+if (!townlight.version || !townlight.release?.label.includes(townlight.version)) throw new Error("TownLight's version does not match its release label");
+global.townlightSeries = townlight.version.split(".").slice(0, 2).join(".");
+const towncompute = data.core.find((c) => c.name.startsWith("TownCompute"))!;
+if (!towncompute.version) throw new Error("TownCompute has no version in products.json");
+global["ver:towncompute"] = esc(towncompute.version);
+for (const i of entries) {
+  const href = pagePath(i) ?? i.site ?? i.live ?? i.repo;
+  if (href) global[`page:${i.name}`] = esc(href);
+}
 
 // Product tables each page holds, by the table's id in the page.
 const PROGRAM_TABLES: [string, string, (i: Item) => boolean][] = [
@@ -229,6 +262,186 @@ function dropEmptyTables(page: string, html: string, tokens: Record<string, stri
   return html;
 }
 
+// ---------- search engine tags ----------
+const jsonld = (o: object): string => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, "\\u003c")}</script>`;
+const urlFor = (path: string): string => SITE + path.replace(/(^|\/)index\.html$/, "$1");
+const sitemap: string[] = [];
+// Adds the canonical tag (and any JSON-LD) to a page's head, writes it and lists it in the sitemap.
+function writePage(path: string, html: string, ld?: object): void {
+  const eol = html.includes("\r\n") ? "\r\n" : "\n";
+  const tags = [`<link rel="canonical" href="${urlFor(path)}">`, ...(ld ? [jsonld(ld)] : [])].join(eol);
+  if (!html.includes("</head>")) throw new Error(`${path}: no </head>`);
+  mkdirSync(dirname(join(out, path)), { recursive: true });
+  writeFileSync(join(out, path), html.replace("</head>", () => `${tags}${eol}</head>`));
+  sitemap.push(urlFor(path));
+}
+const organization = {
+  "@context": "https://schema.org", "@type": "Organization", name: "Fork Commons", legalName: "Forkcommons", url: SITE,
+  logo: `${SITE}assets/fork.svg`, sameAs: ["https://github.com/forkcommons", "https://github.com/townlight", "https://github.com/scottconverse"],
+};
+
+// ---------- project pages ----------
+const FOOTER = '<footer class="site-footer"><div class="site-width"><div class="footer-top"><a class="wordmark" href="/"><img src="/assets/fork.svg" alt="" width="42" height="42">Fork Commons</a><nav aria-label="Footer navigation"><a href="/projects/">Projects</a><a href="/core.html">Shared core</a><a href="/workshop.html">Workshop</a><a href="/about.html">About</a><a href="/get-involved.html">Get involved</a></nav></div><div class="footer-bottom"><span>Forkcommons, a Colorado nonprofit corporation · 501(c)(3) application pending · Longmont, Colorado</span><div><a href="/get-involved.html#contact">Contact, security and privacy</a><a href="/credits.html">Image credits</a><a href="https://github.com/forkcommons">GitHub ↗</a></div></div></div></footer>';
+// The shared frame for generated pages. Paths start at "/", so it works at any depth.
+function frame(o: { title: string; description: string; kind: string; body: string; script?: string; noindex?: boolean }): string {
+  return `<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>${esc(o.title)}</title>
+  <meta name="description" content="${esc(o.description)}">
+${o.noindex ? '  <meta name="robots" content="noindex">\n' : ""}  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Fork Commons">
+  <meta property="og:title" content="${esc(o.title)}">
+  <meta property="og:description" content="${esc(o.description)}">
+  <meta property="og:image" content="${SITE}assets/video-overview.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/fork.svg" type="image/svg+xml">
+  <script>try{if(localStorage.getItem("fc-theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
+  <link rel="stylesheet" href="/site.css">
+  <link rel="stylesheet" href="/interior.css">
+  <link rel="stylesheet" href="/dark.css">
+  <script src="/site.js" defer></script>
+${o.script ? `  <script src="/${o.script}" defer></script>\n` : ""}</head>
+<body class="interior-page interior-${o.kind}">
+  <a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="wordmark" href="/" aria-label="Fork Commons home"><img src="/assets/fork.svg" alt="" width="42" height="42">Fork Commons</a>
+    <button class="theme-toggle" type="button" hidden><span aria-hidden="true">☾</span> Dark</button>
+    <button class="menu-toggle" aria-controls="site-nav" aria-expanded="false" hidden>Menu <span aria-hidden="true">☰</span></button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a href="/projects/">Projects</a><a href="/#mission">Mission</a><a href="/community-ai.html">Community AI</a><a href="/about.html">About</a>
+      <a class="nav-action" href="/get-involved.html">Get involved <span aria-hidden="true">→</span></a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+${o.body}
+</main>
+${FOOTER}
+</body>
+</html>
+`;
+}
+const head = (overline: string, h1: string, lede: string): string => `<section class="page-head"><div class="wrap project-head"><div class="text">
+<p class="interior-overline">${overline}</p>
+<h1>${h1}</h1>
+<p class="lede">${lede}</p>
+</div></div></section>`;
+
+interface Group { id: string; name: string; href: string }
+function groupsOf(i: Item): Group[] {
+  if (data.core.includes(i)) return [{ id: "core", name: "Shared core", href: "/core.html" }];
+  if (data.workshop.includes(i)) return [{ id: "workshop", name: "Workshop", href: "/workshop.html" }];
+  if (!i.program) return [{ id: "archive", name: "Workshop archive", href: "/workshop.html#earlier-tools-kept-for-the-record" }];
+  return [i.program, ...(i.alsoIn ?? [])].map((id) => ({ id, name: program(id).name, href: `/${pageFor(id)}` }));
+}
+// Every link an entry has, as [label, address].
+function linkList(i: Item): [string, string][] {
+  const docs = i.docs ?? (pagePath(i) ? words[i.name].docs : undefined);
+  const all: [string, string | undefined][] = [[i.liveLabel ?? "Live site", i.live], ["Website", i.site], ["Manual", docs], ["Code", i.repo]];
+  return all.filter((l): l is [string, string] => !!l[1]);
+}
+
+function projectPage(i: Item): void {
+  const w = words[i.name];
+  const path = pagePath(i)!;
+  const license = licenseOf(i);
+  const groups = groupsOf(i);
+  const status = i.status!;
+  const links = linkList(i).map(([label, url]) => `<li><a href="${esc(url)}">${esc(label === "Code" ? "Code on GitHub" : label)}</a></li>`).join("");
+  const body = `${head(groups.map((g) => `<a href="${g.href}">${esc(g.name)}</a>`).join(" · "), esc(i.name), esc(w.description))}
+<section class="section"><div class="wrap rent">
+<div class="prose">
+<h2>What it is</h2>
+${w.summary.map((p) => `<p>${esc(p)}</p>`).join("\n")}
+<h3>What you need</h3>
+<p>${esc(w.needs)}</p>
+<p><a href="/projects/">See every Fork Commons project</a></p>
+</div>
+<div class="books">
+<h3>At a glance</h3>
+<dl>
+<dt>Status</dt><dd>${pill(status)}</dd>
+${i.version ? `<dt>Version</dt><dd>${esc(i.version)}</dd>\n` : ""}<dt>License</dt><dd>${esc(license)}</dd>
+<dt>Price</dt><dd>No software license fee</dd>
+</dl>
+<h3>Links</h3>
+<ul class="project-links">${links}</ul>
+</div>
+</div></section>`;
+  writePage(path, frame({ title: w.title, description: w.description, kind: "project", body }), {
+    "@context": "https://schema.org", "@type": "SoftwareApplication", name: i.name, description: w.description,
+    license: `https://spdx.org/licenses/${license}.html`, offers: { "@type": "Offer", price: 0, priceCurrency: "USD" },
+    ...(i.version ? { softwareVersion: i.version } : {}), url: urlFor(path), codeRepository: i.repo,
+  });
+}
+
+function directoryPage(): void {
+  const groups = [...data.programs.map((p) => ({ id: p.id, name: p.name })), { id: "core", name: "Shared core" }, { id: "workshop", name: "Workshop" }, { id: "archive", name: "Workshop archive" }];
+  const statuses = (Object.keys(STATUS_LABEL) as Status[]).filter((s) => entries.some((i) => i.status === s));
+  const options = (list: [string, string][]) => list.map(([v, l]) => `<option value="${v}">${esc(l)}</option>`).join("");
+  const th = (t: string) => `<th role="columnheader" scope="col">${t}</th>`;
+  const rows = entries.map((i) => {
+    const own = groupsOf(i);
+    const page = pagePath(i);
+    return `<tr role="row" data-program="${own.map((g) => g.id).join(" ")}" data-status="${i.status}">
+<td role="cell" class="name">${page ? `<a class="pname" href="/${page}">${esc(i.name)}</a>` : esc(i.name)}${i.version ? `<span class="ver">${esc(i.version)}</span>` : ""}</td>
+<td role="cell">${own.map((g) => esc(g.name)).join(", ")}</td>
+<td role="cell" class="what">${esc(i.line)}</td>
+<td role="cell" class="st">${pill(i.status)}</td>
+<td role="cell">${esc(licenseOf(i))}</td>
+<td role="cell" class="links">${linkList(i).map(([label, url]) => `<a href="${esc(url)}">${esc(label)}</a>`).join("")}</td>
+</tr>`;
+  }).join("\n");
+  const body = `${head("Project directory", "All projects", `Every project in the commons: ${entries.length} entries, with what each is for, its status, license and links.`)}
+<section class="section"><div class="wrap">
+<div class="directory-search" hidden>
+<label for="project-search">Search projects</label>
+<input type="search" id="project-search" placeholder="Search by name, purpose or license">
+<div class="directory-filters">
+<label for="filter-program">Program<select id="filter-program"><option value="">All programs</option>${options(groups.map((g) => [g.id, g.name]))}</select></label>
+<label for="filter-status">Status<select id="filter-status"><option value="">Any status</option>${options(statuses.map((s) => [s, STATUS_LABEL[s]]))}</select></label>
+</div>
+<p class="directory-results" aria-live="polite"></p>
+</div>
+<table class="ledger all-projects" role="table"><caption class="interior-sr-only">All projects</caption><thead role="rowgroup"><tr role="row">${["Project", "Program", "What it is for", "Status", "License", "Links"].map(th).join("")}</tr></thead><tbody role="rowgroup">
+${rows}
+</tbody></table>
+</div></section>`;
+  writePage("projects/index.html", frame({
+    title: "Open source software directory for towns, newsrooms and public media: Fork Commons",
+    description: "Search every Fork Commons project by program and status: what it is for, its license and where to get the website and code.",
+    kind: "projects", body, script: "projects.js",
+  }));
+}
+
+function notFoundPage(): void {
+  const body = `${head("Error 404", "Page not found", "There is no page at this address.")}
+<section class="section"><div class="wrap"><div class="actions"><a class="btn btn-primary" href="/projects/">Browse all projects</a><a class="btn btn-quiet" href="/">Go to the home page</a></div></div></section>`;
+  writeFileSync(join(out, "404.html"), frame({ title: "Page not found | Fork Commons", description: "There is no page at this address.", kind: "missing", body, noindex: true }));
+}
+
+function llmsTxt(): string {
+  const lines = entries.map((i) => {
+    const page = pagePath(i);
+    const links = [...(page ? [["Page", urlFor(page)]] : []), ...linkList(i)].map(([label, url]) => `${label}: ${url}`).join(" | ");
+    return `- ${i.name} (${groupsOf(i).map((g) => g.name).join(", ")}; ${STATUS_LABEL[i.status!]}; ${licenseOf(i)}): ${i.line} ${links}`;
+  });
+  return `# Fork Commons
+
+> Open source and openly licensed software for town halls, local newsrooms, public media, makers and neighbors. Run by Forkcommons, a Colorado nonprofit corporation. Its application for 501(c)(3) tax-exempt status is in process and not yet approved.
+
+All projects: ${urlFor("projects/index.html")}
+
+## Projects
+
+${lines.join("\n")}
+`;
+}
+
 // ---------- build ----------
 const pagesDir = join(src, "pages");
 // Templates end in .html.tmpl so GitHub Pages, which also serves this folder, never shows them as pages.
@@ -241,9 +454,15 @@ for (const t of templates) {
     if (tokens[key] === undefined) throw new Error(`${page}: no value for ${m}`);
     return tokens[key];
   });
-  writeFileSync(join(out, page), html);
+  writePage(page, html, page === "index.html" ? organization : undefined);
 }
-for (const f of ["site.css", "interior.css", "home.css", "dark.css", "site.js", "interior.js", "home.js"]) copyFileSync(join(src, f), join(out, f));
+directoryPage();
+for (const p of paged) projectPage(p);
+notFoundPage();
+writeFileSync(join(out, "llms.txt"), llmsTxt());
+writeFileSync(join(out, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`);
+writeFileSync(join(out, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemap.map((u) => `  <url><loc>${u}</loc></url>`).join("\n")}\n</urlset>\n`);
+for (const f of ["projects.js", "site.css", "interior.css", "home.css", "dark.css", "site.js", "interior.js", "home.js"]) copyFileSync(join(src, f), join(out, f));
 cpSync(join(src, "assets"), join(out, "assets"), { recursive: true });
 const repoCount = data.products.length + data.core.filter((c) => c.repo).length + data.workshop.length + data.archive.length;
-console.log(`Built ${templates.length} pages, ${repoCount} listed repositories.`);
+console.log(`Built ${templates.length} pages, ${paged.length} project pages, ${sitemap.length} sitemap entries, ${repoCount} listed repositories.`);

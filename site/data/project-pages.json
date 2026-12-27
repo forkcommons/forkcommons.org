@@ -1,0 +1,350 @@
+{
+  "TownReporter": {
+    "title": "Open source local news software you run yourself: TownReporter",
+    "description": "A civic newsroom you host yourself: a public paper in front and a signed-in editor desk behind it, built to cover council meetings, packets and minutes.",
+    "summary": [
+      "TownReporter is a public paper on the front and a signed-in editor desk behind it. The working edition watches Longmont, Colorado: meetings, packets, minutes, money, contracts and meeting videos on YouTube. You can point it at your own city.",
+      "Ordinary reporting is reviewed and published by a person. Approved sources can also produce automatic roundups of library, recreation, community event, registration, waste collection and public meeting notices from fixed templates.",
+      "Drafts are AI-assisted, and models can invent facts, misquote people and mangle names. Its checks do not replace editorial verification."
+    ],
+    "needs": "It comes as a Windows installer, or runs from source on Windows, macOS or Linux with Node 22 or newer. A real newsroom uses Postgres. It needs a model: a local one, a signed-in cloud account or a compatible service you connect.",
+    "docs": "https://github.com/scottconverse/TownReporter/blob/main/docs/manual.md"
+  },
+  "CivicCast Brief": {
+    "title": "City council meeting summaries with citations: CivicCast Brief",
+    "description": "Turns public meeting recordings, agendas and minutes into a recap and a cited article, so residents can follow each claim back to the video or page.",
+    "summary": [
+      "CivicCast Brief turns public meetings into reporting residents can check. It reads registered recordings, plus agendas, packets and minutes when they are available.",
+      "Readers get a source-linked recap and a cited article. Follow a citation to the video timestamp or document page. A two-host podcast episode is optional.",
+      "It finds new meetings from common municipal meeting systems, YouTube channels and plain web pages, and can transcribe audio on your own machine when a source has no captions."
+    ],
+    "needs": "The Windows Setup runs on Windows 11. You also need Google Chrome and a writing model; Ollama signed in to an Ollama account is tried first.",
+    "docs": "https://github.com/scottconverse/civiccast-brief/blob/main/docs/user-manual.md"
+  },
+  "Civic Scanner": {
+    "title": "AI agent skill for local news reporting: Civic Scanner",
+    "description": "An agent skill for a one-person city newsroom: it scans a town's civic beats, checks consequential claims, ranks leads and drafts stories for an editor.",
+    "summary": [
+      "Civic Scanner is a portable agent skill for a one-person city newsroom. The AI works as the reporter across government, schools, housing, business, health, transportation, utilities, environment, culture and community discussion.",
+      "It verifies consequential claims, ranks leads and writes nearly finished drafts. The human editor chooses what to edit, send back, hold or kill, and makes the final publication and legal decisions.",
+      "Longmont, Colorado is the default town. A discover mode builds a source list for another town."
+    ],
+    "needs": "It runs inside an AI agent tool that supports Agent Skills."
+  },
+  "Civic Transparency Toolkit": {
+    "title": "Turn city hall records into community news: Civic Transparency Toolkit",
+    "description": "A desktop app that reads the city, school and local news pages you list, finds the stories that matter to your community and writes them in plain English.",
+    "summary": [
+      "Give it a list of websites to watch, such as council agendas, school board sites and local news. It reads them, finds the stories that matter to your community and writes them up in plain English.",
+      "It is made for residents, HOA boards, neighborhood newsletters and anyone who wants to know what is happening at city hall. No journalism background is needed.",
+      "AI-written content must be checked before you publish it. The tool does not do journalistic fact-checking."
+    ],
+    "needs": "You need an Anthropic Claude API key, which is billed by use, and an internet connection. The released build is for Windows; macOS and Linux can run it from source."
+  },
+  "CuePorch": {
+    "title": "Self-hosted Vimeo alternative for organizations and creators: CuePorch",
+    "description": "Keep your video library on your own computer or server, move work from Vimeo, review cuts, run live events and give a venue a timed screening.",
+    "summary": [
+      "CuePorch helps organizations and independent creators preserve, publish and control access to video.",
+      "Keep a private library, move accessible work from Vimeo, review cuts, record and edit in the browser, run live events and grant a venue a timed screening. Venue grants control access in the application. They are not commercial DRM.",
+      "Publish viewing copies through a PeerTube host you control."
+    ],
+    "needs": "There are downloads for Windows x64, macOS on Apple Silicon and Linux amd64, and a server container image. Publishing online needs a PeerTube host. The local library works without one.",
+    "docs": "https://github.com/forkcommons/CuePorch/blob/main/USER-MANUAL.md"
+  },
+  "CivicCast": {
+    "title": "Open source playout software for public access TV stations: CivicCast",
+    "description": "Schedule channels, take meetings live, caption recordings and publish to a resident portal from one station you run on your own Windows computer.",
+    "summary": [
+      "CivicCast is a station in a box for public and government channels. It schedules and plays out each channel, takes meetings live, records them and serves a resident portal.",
+      "Live captions run on the station computer. Recorded captions get a human review before they attach. AI draft summaries cite the transcript and need human approval.",
+      "The resident portal is the default destination. Archive copies, YouTube, podcast feeds and subscriber notices are opt-in."
+    ],
+    "needs": "Windows 11 x64 with administrator rights and at least 32 GB of RAM. A separate graphics card is not required. Optional cloud services may charge usage fees.",
+    "docs": "https://github.com/scottconverse/civiccast/blob/main/docs/USER-MANUAL.md"
+  },
+  "CivicAvatar Studio": {
+    "title": "AI presenter video generator that runs on your own PC: CivicAvatar Studio",
+    "description": "Make a presenter video from a script, a portrait and a voice sample, with cloned narration, lip-sync and optional captions, on your own Windows PC.",
+    "summary": [
+      "Turn a civic briefing, meeting recap or community announcement into a presenter video. Add a portrait, a voice reference and a script.",
+      "CivicAvatar Studio produces an MP4 with cloned narration and lip-sync, with captions if you want them. Use only photos and voice samples you have permission to use.",
+      "Rendering runs on your PC after the model downloads. If you choose a cloud writer for drafting or translation, that text goes to its provider."
+    ],
+    "needs": "Windows 11 x64 on AMD Ryzen AI Max with Radeon 8060S-class graphics. Setup downloads about 45 GB and asks for about 48 GB of free disk space."
+  },
+  "tq-threads": {
+    "title": "Printable screw thread library for OpenSCAD: tq-threads",
+    "description": "ISO metric and Unified screw threads, bolts, nuts, washers and tapped holes for OpenSCAD, written from engineering standards and made to 3D print.",
+    "summary": [
+      "tq-threads makes threaded rods, bolts, nuts, tapped holes, countersinks, washers, standoffs, couplers and caps in OpenSCAD.",
+      "Every thread is a single watertight polyhedron, so models stay manifold and export to STL. Clearance, size compensation, lead-in chamfers and rounded roots are all settings.",
+      "It was written from public engineering standards only. No third-party thread library was copied or consulted."
+    ],
+    "needs": "You need OpenSCAD.",
+    "docs": "https://scottconverse.github.io/tq-threads/manual.html"
+  },
+  "PatentForge": {
+    "title": "Patent research and drafting software with local AI: PatentForge",
+    "description": "Run a six-stage patent feasibility analysis and draft claims and applications, with a local model on your hardware or Claude through your own API key.",
+    "summary": [
+      "PatentForge is a patent research and drafting tool with two modes. Local mode uses Ollama and Gemma 4 on your own hardware. Cloud mode uses Anthropic Claude with your own API key.",
+      "It runs a six-stage feasibility analysis, drafts claims, generates a patent application with Word export and checks drafts for common compliance problems.",
+      "It is a research aid, not legal advice. Talk to a registered patent attorney before you make filing decisions."
+    ],
+    "needs": "Local mode needs a computer that can run the model. Cloud mode needs an Anthropic API key, which is billed by use.",
+    "docs": "https://github.com/scottconverse/patentforge/blob/master/USER-MANUAL.md"
+  },
+  "PatentForge Lite": {
+    "title": "Desktop patent drafting workspace for inventors: PatentForge Lite",
+    "description": "A native desktop app that walks an invention through feasibility, claims, compliance and a full application draft, and saves the work on your computer.",
+    "summary": [
+      "Point it at an invention and it walks four analyses in order: feasibility, claims, compliance and a full application draft. Runs, prompts and reports are saved in your local workspace.",
+      "Off-machine models and online prior-art research are meant for separately authorized synthetic test data. Do not send a real unfiled invention to them.",
+      "It is a research aid, not legal advice."
+    ],
+    "needs": "There are releases for Windows x64, Apple Silicon and Linux x64. The Mac build is not notarized and the Linux archive is not signed. Cloud providers need your own credentials.",
+    "docs": "https://github.com/scottconverse/patent-forge-lite/blob/main/docs/USER-MANUAL.md"
+  },
+  "PatentForge Prompts": {
+    "title": "Free patent feasibility prompts for Claude or Gemini: PatentForge Prompts",
+    "description": "Six copy and paste prompts that take an invention description through a patent feasibility analysis. Nothing to install and no API key.",
+    "summary": [
+      "Copy a prompt, paste it into an AI chatbot and describe your invention. Each of the six stages produces the input for the next one.",
+      "This is not legal advice and creates no attorney-client relationship. Always consult a registered patent attorney before you make filing decisions."
+    ],
+    "needs": "You need access to an AI chatbot such as Claude or Gemini, and the project recommends a paid plan (Claude paid or Gemini Advanced) over free tiers."
+  },
+  "Local AI Control Center": {
+    "title": "Run Ollama and Open WebUI on Windows without a terminal: Local AI Control Center",
+    "description": "A Windows desktop app that sets up, starts and stops Ollama, OpenHands and Open WebUI, checks your hardware and keeps service ports on your own PC.",
+    "summary": [
+      "Local AI Control Center runs Ollama, OpenHands and Open WebUI from one window. A setup wizard reads your CPU, memory, disk and graphics card, then installs Docker Desktop and Ollama where it can.",
+      "It pulls the models and images, starts and stops the services, checks their health and shows both web interfaces inside the app.",
+      "Service ports are bound to your own computer, so they are not meant to be visible on your network."
+    ],
+    "needs": "Windows 10 or 11. For the recommended models plan on an NVIDIA card with about 16 GB of video memory, 32 GB of RAM and 80 GB of free disk."
+  },
+  "Reddit Search + Redlib": {
+    "title": "Reddit research with citations for AI assistants: Reddit Search + Redlib",
+    "description": "An agent skill, a small parser and a Windows installer for Redlib that let your assistant research Reddit discussions and cite the original posts.",
+    "summary": [
+      "Your existing AI assistant does the searching and reasoning. This project adds research instructions, a small Python parser and a Windows installer for Redlib. It adds no model, hosted service or subscription.",
+      "It keeps source links, dates and scores, and marks results complete, partial or unknown, so missing content stays visible.",
+      "Access is not guaranteed. Reddit and public instances can limit or block requests."
+    ],
+    "needs": "An AI assistant that can fetch pages and run code. The installer is for Windows.",
+    "docs": "https://github.com/scottconverse/reddit-search-redlib/blob/main/USER-MANUAL.md"
+  },
+  "KloDock": {
+    "title": "Desktop app for OpenClaw, no terminal needed: KloDock",
+    "description": "Install, set up and manage an OpenClaw AI agent through a visual interface on Windows, macOS or Linux, with no command line or config files.",
+    "summary": [
+      "KloDock lets people who do not use a terminal install, configure, personalize and manage an OpenClaw AI agent.",
+      "A setup wizard takes you from download to a working agent, and a dashboard covers chat, skills, personality, channels, settings and updates. It can use local Ollama models that support tool calling.",
+      "AI agents can run code, open files and use outside services. Read the project's security documentation before you use it."
+    ],
+    "needs": "Windows, macOS or Linux, and a model provider or a local Ollama model. The installers are not code signed, so Windows and macOS show a warning."
+  },
+  "Amazon Seller Skill Suite": {
+    "title": "Claude skills for Amazon sellers: Amazon Seller Skill Suite",
+    "description": "Six Claude skills for Amazon marketplace selling, from listing optimization to trend research, that refuse to invent numbers they do not have.",
+    "summary": [
+      "Drop the skills into Claude Desktop and each one activates based on what you ask. They work with any brand, product category or seller account type.",
+      "Each skill asks for real data before it advises, flags contradictions in your inputs and refuses to fabricate figures.",
+      "This is not business or financial advice and is not affiliated with Amazon. These skills can take actions on your behalf in Claude's Cowork mode, so review all output first."
+    ],
+    "needs": "You need Claude Desktop."
+  },
+  "Amazon Seller Prompt Suite": {
+    "title": "AI system prompts for Amazon sellers: Amazon Seller Prompt Suite",
+    "description": "Six system prompts that turn a general AI chatbot into an Amazon selling advisor, including listing optimization and trend research.",
+    "summary": [
+      "Paste one prompt into your AI's system prompt or custom instructions and start a conversation. They work with any instruction-following model.",
+      "Every prompt asks for real data before it advises, flags contradictions and refuses to make up numbers.",
+      "This is not business or financial advice and is not affiliated with Amazon. Check everything in Seller Central before you act."
+    ],
+    "needs": "You need an AI chatbot or model of your choice."
+  },
+  "Local AI layer": {
+    "title": "Use local AI models on your own computer: the Fork Commons local AI layer",
+    "description": "How many Fork Commons products use models on your own computer through Ollama, LM Studio or llama.cpp, with Whisper for speech-to-text.",
+    "summary": [
+      "This is a shared approach, not a separate download. Many products can run on models on your own computer through Ollama, LM Studio or llama.cpp, with speech-to-text from Whisper.",
+      "Some products need a cloud account or key, so check the page for each one.",
+      "Its links go to Local AI Control Center, a Windows app that sets up and runs Ollama, OpenHands and Open WebUI."
+    ],
+    "needs": "What your computer needs depends on the product and the model you choose."
+  },
+  "TextFlowKit": {
+    "title": "Video and audio to timestamped transcripts and subtitles: TextFlowKit",
+    "description": "Paste a URL or point at a media file and get timestamped transcripts and subtitle files, from a command line, Python, MCP, HTTP or a local browser page.",
+    "summary": [
+      "TextFlowKit turns a video or audio link, or a local file, into timestamped transcripts and subtitle files.",
+      "One core serves a command line, a Python API, MCP, an HTTP API and a local browser interface. It offers translation, speaker labels and resume.",
+      "Whistle is the default speech-to-text engine and Whisper is available on request."
+    ],
+    "needs": "Running from the Python package needs Python 3.10 or newer and ffmpeg.",
+    "docs": "https://github.com/scottconverse/textflowkit/blob/main/docs/user-manual.md"
+  },
+  "Verdict": {
+    "title": "Verify the work of AI coding agents with evidence: Verdict",
+    "description": "The agent writes claims, never verdicts. An append-only ledger and checkers outside the builder decide whether an AI coding agent's work holds up.",
+    "summary": [
+      "Verdict checks work done by AI coding agents. Claims go into an append-only evidence ledger.",
+      "Verdicts come from something other than the builder: deterministic checkers, a model from a different vendor or a person.",
+      "It has hook adapters for coding agents and an MCP server. The project README says which hosts have been checked against a live session."
+    ],
+    "needs": "It is used alongside a coding agent such as Claude Code or Codex."
+  },
+  "VerdictLite": {
+    "title": "Make Claude Code and Codex run tests before they stop: VerdictLite",
+    "description": "A small command line tool for git repositories that runs your checks when a coding agent tries to stop and flags skipped or deleted tests.",
+    "summary": [
+      "When a Claude Code or Codex agent tries to stop, VerdictLite runs your checks. If one fails, the stop is blocked and the agent gets the error.",
+      "It looks at changed test files and flags added skips, fixed sleeps, retries and removed tests. At commit time it records how the change was verified.",
+      "It is an early-stage, independent project, not made or endorsed by Anthropic."
+    ],
+    "needs": "A git repository and Claude Code or Codex.",
+    "docs": "https://github.com/scottconverse/verdictlite/blob/main/docs/manual.md"
+  },
+  "Rigwell": {
+    "title": "Desktop workbench for AI coding agents with Git worktrees: Rigwell",
+    "description": "A local workbench for coding agents with a desktop app, terminal and headless mode, persistent workstreams, isolated Git worktrees and code review.",
+    "summary": [
+      "Use a desktop app, terminal or headless interface to work with your models, coordinate persistent Workstreams, run staged Missions, inspect changes and create pull requests with your confirmation.",
+      "Repositories stay ordinary files and Git branches. You can use provider APIs, signed-in coding clients or compatible local endpoints.",
+      "Cloud connections send context to the providers you configure."
+    ],
+    "needs": "There are installers for Windows, macOS and Linux. You bring the model access.",
+    "docs": "https://github.com/scottconverse/rigwell/blob/main/docs/user-manual.md"
+  },
+  "Prover": {
+    "title": "Check what a GitHub release actually contains: Prover",
+    "description": "An agent skill and local command line tool that downloads a release, hashes every file independently and writes an acceptance packet with one verdict.",
+    "summary": [
+      "Prover answers one question: what bytes and claims are actually present?",
+      "It reads a GitHub Release, downloads the exact asset set, hashes every file, runs static checks and writes an acceptance packet that says proven, failed or unproven.",
+      "It does not install products, run their interfaces or publish anything."
+    ],
+    "needs": "Node.js 24 or newer and Python 3, run from a command line or a supported agent tool.",
+    "docs": "https://github.com/scottconverse/prover/blob/main/docs/MANUAL.md"
+  },
+  "tampercheck": {
+    "title": "Detect weakened or deleted tests in a code diff: tampercheck",
+    "description": "Reads a unified diff and reports deleted, skipped or focused tests, forced success, hollow assertions, swallowed errors and placeholders.",
+    "summary": [
+      "tampercheck reads a code change and reports whether it made the project's own checking weaker than before.",
+      "It looks for deleted tests, focused or skipped tests, forced-success expressions, weakened assertions, swallowed errors and placeholders. It reports only on lines the change added or files it removed.",
+      "It works on a diff, so it does not matter whether a person or an AI agent wrote the change."
+    ],
+    "needs": "You run it from a command line against a diff."
+  },
+  "dev-rigor-stack-lite": {
+    "title": "Evidence-first workflow skills for AI coding agents: dev-rigor-stack-lite",
+    "description": "Fourteen portable skills plus a small goal tool that keep an AI coding agent's development and release work tied to evidence, without lifecycle hooks.",
+    "summary": [
+      "A portable development and release workflow for AI coding agents, made of 14 skills.",
+      "It runs without lifecycle hooks or a background service. A short block in the agent's instructions file and a small goal command keep a finished step from being mistaken for a finished job."
+    ],
+    "needs": "An AI coding agent that reads skills and instruction files.",
+    "docs": "https://github.com/scottconverse/dev-rigor-stack-lite/blob/main/docs/manual.md"
+  },
+  "claude-hook-kit": {
+    "title": "Per-project Claude Code hooks to stop drift and stalls: claude-hook-kit",
+    "description": "Thirteen Claude Code hooks that stay off until a project turns them on with a config file, so each rule applies only where you ask for it.",
+    "summary": [
+      "Thirteen Claude Code hooks, set up per project.",
+      "With no config file a hook does nothing. A project opts in with a settings file, and can turn single hooks or the whole kit off."
+    ],
+    "needs": "You need Claude Code.",
+    "docs": "https://github.com/scottconverse/claude-hook-kit/blob/main/docs/MANUAL.md"
+  },
+  "multi-model-routing": {
+    "title": "Route routine AI coding work to cheaper models: multi-model-routing",
+    "description": "A skill that sends batch and mechanical work to local, free cloud, Codex or Claude models in order of cost, and reviews local output before use.",
+    "summary": [
+      "A Claude Code skill that routes batch and mechanical work across the model backends available on your machine, cheapest first.",
+      "Local models come first, then free cloud models, then Codex, then Claude. Local output is reviewed before it is used.",
+      "Only local engines keep data on your machine. Keep sensitive material local."
+    ],
+    "needs": "Claude Code or a compatible agent. Each backend you use has its own setup and terms.",
+    "docs": "https://github.com/scottconverse/multi-model-routing-skill/blob/main/docs/MANUAL.md"
+  },
+  "claude-code-handoff-cowork": {
+    "title": "Keep context between Claude Code sessions: claude-code-handoff-cowork",
+    "description": "A plugin for the Claude desktop app and Windows that saves a snapshot when a session ends and loads it into the next one.",
+    "summary": [
+      "When a session ends, a hook saves the branch, recent commits, working tree state and in-progress notes. The next session reads it, so it does not start blind.",
+      "This is a port of Christopher Chadwick's claude-code-handoff, used under the MIT license. The original snapshot logic is his work."
+    ],
+    "needs": "The Claude desktop app with Cowork plugins."
+  },
+  "Codex Hook Kit": {
+    "title": "Project workflow checks for OpenAI Codex sessions: Codex Hook Kit",
+    "description": "Project-scoped hooks for local Codex sessions with editable policy and evidence files, adapted from claude-hook-kit.",
+    "summary": [
+      "Project-scoped workflow checks for local Codex sessions. A project with no config keeps every policy off.",
+      "The policy and evidence files are editable workflow records. The kit is not an access-control sandbox."
+    ],
+    "needs": "Codex and Node 22.13 or newer. Current testing is on Windows.",
+    "docs": "https://github.com/scottconverse/codex-hook-kit/blob/main/docs/MANUAL.md"
+  },
+  "AntiStallCodex": {
+    "title": "Stop Codex from quitting before the work is done: AntiStallCodex",
+    "description": "A Codex Stop hook that keeps a sprint going until the work is done, blocked on a person or waiting for an answer.",
+    "summary": [
+      "AntiStallCodex stops the pattern where an agent says what it will do next and then stops with authorized work left.",
+      "It does nothing until you start a sprint in a project. Then Codex can stop only by recording that the work is done, blocked or waiting on your answer."
+    ],
+    "needs": "Codex Desktop with hooks, and Python."
+  },
+  "AgentSuite": {
+    "title": "AI agents that write specs, brand and engineering docs: AgentSuite",
+    "description": "Seven role agents, from founder and design to engineering and trust, that turn vague intent into operating documents you can reuse.",
+    "summary": [
+      "Seven role agents (Founder, Design, Product, Engineering, Marketing, Trust and Risk, and CIO) turn vague intent into precise operating documents.",
+      "The results, such as brand systems, brief libraries, voice guides and engineering specs, are kept and reused in later AI sessions. It is a Python package with an MCP server."
+    ],
+    "needs": "Python and a model. It can run on local models through Ollama."
+  },
+  "WorkflowWright": {
+    "title": "Design agent workflows from one spec file: WorkflowWright",
+    "description": "A Claude skill and two Python scripts that assign each workflow step to code, an agent or a person and define what happens when it fails.",
+    "summary": [
+      "Designing an agent workflow is mostly deciding which steps belong to code, an agent or a person, and what happens when a step fails.",
+      "WorkflowWright is a Claude skill plus two Python scripts that make those decisions explicit and generate the workflow's files from one spec, so they cannot drift apart."
+    ],
+    "needs": "Claude or Codex, and Python for the scripts.",
+    "docs": "https://github.com/scottconverse/WorkflowWright/blob/main/docs/manual.md"
+  },
+  "prompttools": {
+    "title": "Lint, test and cost LLM prompt files in Git: prompttools",
+    "description": "Seven open source command line tools that lint, format, test, diff, version and price the prompt files you keep in your repository.",
+    "summary": [
+      "prompttools treats prompts as code. Seven tools lint, format, test, diff, version and estimate the cost of prompt files.",
+      "They run locally, fit into CI and install one at a time."
+    ],
+    "needs": "Python 3.9 or newer."
+  },
+  "promptlint": {
+    "title": "Linter for LLM prompts: promptlint",
+    "description": "Static analysis that catches ambiguity, security risks, bloat and structure problems in prompts before they ship, with fixes and CI output.",
+    "summary": [
+      "promptlint checks prompt files for token budget, security, hallucination risk, variable, formatting and structure problems. It can fix formatting problems for you.",
+      "It now ships as part of prompttools. The standalone package stays for people who only want the linter."
+    ],
+    "needs": "Python."
+  },
+  "Codex Desktop Autonomy Kit": {
+    "title": "Set up Codex Desktop for autonomous work on Windows: Codex Desktop Autonomy Kit",
+    "description": "A click-first Windows setup that configures Codex Desktop for full local development access, with common tools and an optional elevated helper.",
+    "summary": [
+      "Double-click setup stages Codex instructions, installs common development tools and configures the Codex sandbox for full local development access.",
+      "It can also install an audited helper that runs administrator tasks with the owner's approval.",
+      "This lowers the limits on what an agent can do on your computer. Use it only on a development machine where you want that."
+    ],
+    "needs": "Windows and Codex Desktop.",
+    "docs": "https://github.com/scottconverse/codex-desktop-autonomy-kit/blob/master/docs/USER-MANUAL.md"
+  }
+}

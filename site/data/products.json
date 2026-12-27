@@ -7,6 +7,7 @@
       "for": "Town halls, clerks, planners and public media stations",
       "summary": "A municipal operations suite of 22 modules on a shared Core: records, meetings, code, zoning, planning, permits, inspections, notices, boards, contracts, procurement, budgets, grants, open data, accessibility, meeting recording, 311 service requests, city communications, parks, utility payment assistance, library programs and election information. Installed on the town's own computer and run by its own staff.",
       "org": "https://github.com/townlight",
+      "version": "1.13.0.2",
       "site": "https://townlight.github.io/",
       "release": {
         "label": "TownLight Windows public beta 1.13.0.2",
@@ -311,7 +312,7 @@
       "program": "local-news",
       "line": "Cited recaps, news stories and a podcast episode for every public meeting.",
       "status": "live",
-      "version": "1.1.1",
+      "version": "1.2.0",
       "repo": "https://github.com/scottconverse/civiccast-brief",
       "site": "https://scottconverse.github.io/civiccast-brief/",
       "live": "https://civiccastbrief.org",
@@ -569,7 +570,7 @@
     {
       "name": "Local AI layer",
       "role": "Your own models",
-      "line": "Every product that uses AI can run on models on your own computer through Ollama, LM Studio or llama.cpp, with speech-to-text from Whisper. Cloud models are a choice, with one exception: the CivicCast Brief weekly story writer needs a Claude subscription.",
+      "line": "Shared local AI: many products can run on models on your own computer through Ollama, LM Studio or llama.cpp, with speech-to-text from Whisper. Some need a cloud account or key, so check each product.",
       "status": "released",
       "repo": "https://github.com/scottconverse/local-ai-control-center",
       "site": "https://scottconverse.github.io/local-ai-control-center/landing/",
@@ -642,6 +643,7 @@
       "role": "Shared intelligence",
       "line": "A community AI hub that a school, nonprofit, library or town runs on its own computers. Members get a private chat page; staff get a dashboard, allowances and usage receipts. Local machines answer first.",
       "status": "preview",
+      "version": "0.1.15",
       "usesPlanned": true,
       "repo": "https://github.com/forkcommons/towncompute",
       "site": "https://forkcommons.github.io/towncompute/",
@@ -675,7 +677,7 @@
       "name": "Rigwell",
       "line": "A local workbench for coding agents: workstreams, model choice, Git worktrees and review, with signed installers for Windows, macOS and Linux.",
       "status": "released",
-      "version": "0.8.9",
+      "version": "0.9.0",
       "repo": "https://github.com/scottconverse/rigwell",
       "site": "https://scottconverse.github.io/rigwell/"
     },

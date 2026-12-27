@@ -242,6 +242,14 @@
   .directory-search label { font: 600 1rem/1.4 var(--mono); text-transform: uppercase; letter-spacing: .06em; }
   .directory-search input { color: var(--ink); background: var(--paper); padding: 10px 13px; min-height: 44px; border: 1px solid #87988a; width: 100%; font: inherit; }
   .directory-results { color: var(--muted); font-size: 1rem; min-height: 1.5em; }
+  .directory-search select { color: var(--ink); background: var(--paper); padding: 8px 10px; min-height: 44px; border: 1px solid #87988a; width: 100%; font: inherit; }
+  .directory-filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 8px; }
+  .directory-filters label { display: grid; gap: 6px; }
+  .all-projects .name { width: 19%; }
+  .all-projects .what { width: 34%; }
+  .project-head { grid-template-columns: minmax(0, 1fr) !important; }
+  .project-links { padding-inline-start: 1.2em; margin: 0; }
+  .project-links li { margin-block: 6px; }
 
   .rent, .founder, .two-up, .survey { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: clamp(26px, 6vw, 80px); align-items: start; }
   .prose { display: grid; gap: 16px; }
@@ -485,6 +493,18 @@
   .delivery .sd-ls.inv { fill: #cfd2c4; }
 }
 
+.interior-project #main h1 { font-size: clamp(2.6rem, 6vw, 5.5rem); }
+@media (max-width: 1000px) {
+  .interior-projects #main .all-projects, .interior-projects #main .all-projects tbody { display: block; }
+  .interior-projects #main .all-projects thead { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+  .interior-projects #main .all-projects tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 12px; border-top: 1px solid var(--rule); padding: 14px 0; }
+  .interior-projects #main .all-projects td { min-width: 0; width: auto; border: 0; padding: 0; }
+  .interior-projects #main .all-projects td:not(.st):not(.name) { grid-column: 1 / -1; margin-top: 6px; }
+  .interior-projects #main .all-projects .st { grid-column: 2; grid-row: 1; }
+}
+@media (max-width: 500px) {
+  .interior-projects #main .directory-filters { grid-template-columns: minmax(0, 1fr); }
+}
 .interior-makers #main h1 { font-size: clamp(2.9rem, 6.8vw, 6.7rem); }
 @media (max-width: 400px) {
   .interior-makers #main h1 { font-size: clamp(2.45rem, 11vw, 2.85rem); }
