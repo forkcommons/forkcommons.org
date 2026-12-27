@@ -238,6 +238,11 @@ html[data-theme="dark"] .interior-page #main .directory-search input {
   background: #1f1d18;
   border: 1px solid #7f8781;
 }
+html[data-theme="dark"] .interior-page #main .directory-search select {
+  color: #d5d9d5;
+  background: #1f1d18;
+  border: 1px solid #7f8781;
+}
 html[data-theme="dark"] .interior-page #main .directory-results {
   color: #bcbfba;
 }
