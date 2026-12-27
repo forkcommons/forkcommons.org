@@ -503,7 +503,7 @@
       "site": "https://scottconverse.github.io/patentforge-prompts/"
     },
     {
-      "name": "Community Banking",
+      "name": "Coffersmith",
       "program": "everyday",
       "line": "Core banking for community banks, credit unions and nonprofit-owned banks: books, teller window, loans, payments and online banking. An early prototype on synthetic data, not yet for real money.",
       "status": "preview",
