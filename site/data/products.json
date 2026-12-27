@@ -504,7 +504,7 @@
     {
       "name": "Community Banking",
       "program": "everyday",
-      "line": "Core banking for community banks, credit unions and nonprofit-owned banks: books, teller window, loans, payments and online banking. A prototype with made-up data, not for real money.",
+      "line": "Core banking for community banks, credit unions and nonprofit-owned banks: books, teller window, loans, payments and online banking. An early prototype on synthetic data, not yet for real money.",
       "status": "preview",
       "version": "0.0.1",
       "repo": "https://github.com/forkcommons/community-banking",
