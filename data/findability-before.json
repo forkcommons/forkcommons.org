@@ -1,0 +1,755 @@
+{
+ "forkcommons/.github": {
+  "homepage": null,
+  "topics": [],
+  "archived": false
+ },
+ "forkcommons/CuePorch": {
+  "homepage": null,
+  "topics": [],
+  "archived": false
+ },
+ "forkcommons/community-banking": {
+  "homepage": "https://forkcommons.github.io/community-banking/",
+  "topics": [
+   "banking",
+   "community-banking",
+   "core-banking",
+   "credit-union",
+   "open-source",
+   "postgresql",
+   "typescript"
+  ],
+  "archived": false
+ },
+ "forkcommons/forkcommons.org": {
+  "homepage": "https://forkcommons.org",
+  "topics": [],
+  "archived": false
+ },
+ "forkcommons/time-will-bill": {
+  "homepage": null,
+  "topics": [],
+  "archived": false
+ },
+ "forkcommons/towncompute": {
+  "homepage": "https://forkcommons.github.io/towncompute/",
+  "topics": [],
+  "archived": false
+ },
+ "forkcommons/towncompute-third-party": {
+  "homepage": null,
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/AgentSuite": {
+  "homepage": "https://scottconverse.github.io/AgentSuite/",
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/AgentSuiteLocal": {
+  "homepage": null,
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/AntiStallClaude": {
+  "homepage": "https://scottconverse.github.io/AntiStallClaude/",
+  "topics": [
+   "ai-agents",
+   "anti-stall",
+   "autonomous-agents",
+   "claude",
+   "claude-code",
+   "cowork",
+   "hooks",
+   "llm"
+  ],
+  "archived": true
+ },
+ "scottconverse/CivicNewspaper": {
+  "homepage": "https://scottconverse.github.io/CivicNewspaper/",
+  "topics": [
+   "civic-tech",
+   "journalism",
+   "local-ai",
+   "local-news",
+   "newsroom",
+   "ollama",
+   "react",
+   "rust",
+   "tauri"
+  ],
+  "archived": false
+ },
+ "scottconverse/Describer-Workbench": {
+  "homepage": "https://scottconverse.github.io/Describer-Workbench/",
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/DevHarmonics": {
+  "homepage": "https://scottconverse.github.io/DevHarmonics/",
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/GauntletGate": {
+  "homepage": "https://scottconverse.github.io/GauntletGate/",
+  "topics": [],
+  "archived": true
+ },
+ "scottconverse/KimCadClaude": {
+  "homepage": "https://scottconverse.github.io/KimCadClaude/",
+  "topics": [
+   "3d-printing",
+   "ai",
+   "cad",
+   "local-first",
+   "openscad",
+   "parametric-design",
+   "python",
+   "slicer"
+  ],
+  "archived": false
+ },
+ "scottconverse/PrintProof3D": {
+  "homepage": null,
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/TinkerQuarry": {
+  "homepage": null,
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/TownReporter": {
+  "homepage": "https://scottconverse.github.io/TownReporter/",
+  "topics": [
+   "civic-tech",
+   "journalism",
+   "local-news",
+   "mit-license",
+   "open-source",
+   "self-hosted",
+   "transparency"
+  ],
+  "archived": false
+ },
+ "scottconverse/WorkflowWright": {
+  "homepage": "",
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/agent-pipeline-antigravity-suite": {
+  "homepage": null,
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/agent-pipeline-claude": {
+  "homepage": "https://scottconverse.github.io/agent-pipeline-claude/",
+  "topics": [],
+  "archived": true
+ },
+ "scottconverse/agent-pipeline-codex": {
+  "homepage": "https://scottconverse.github.io/agent-pipeline-codex/",
+  "topics": [],
+  "archived": true
+ },
+ "scottconverse/amazon-seller-prompt-suite": {
+  "homepage": null,
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/amazon-seller-skill-suite": {
+  "homepage": null,
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/antigravity-agent-studio": {
+  "homepage": "https://scottconverse.github.io/antigravity-agent-studio/",
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/antistallcodex": {
+  "homepage": null,
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/civic-newsroom": {
+  "homepage": null,
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/civic-scanner": {
+  "homepage": "https://scottconverse.github.io/civic-scanner/",
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/civic-transparency-toolkit": {
+  "homepage": "https://scottconverse.github.io/civic-transparency-toolkit",
+  "topics": [
+   "civic-tech",
+   "civic-transparency",
+   "claude-api",
+   "community-tools",
+   "desktop-app",
+   "journalism",
+   "local-government",
+   "open-source",
+   "public-records",
+   "python"
+  ],
+  "archived": false
+ },
+ "scottconverse/civicavatar-studio": {
+  "homepage": "https://scottconverse.github.io/civicavatar-studio/",
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/civiccast": {
+  "homepage": "https://scottconverse.github.io/civiccast/",
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/civiccast-brief": {
+  "homepage": "https://scottconverse.github.io/civiccast-brief/",
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/civiccast-lite": {
+  "homepage": "https://scottconverse.github.io/civiccast-lite/",
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/claude-code-efficiency": {
+  "homepage": "https://scottconverse.github.io/claude-code-efficiency/",
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/claude-code-handoff-cowork": {
+  "homepage": "https://scottconverse.github.io/claude-code-handoff-cowork/",
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/claude-dev-loop": {
+  "homepage": null,
+  "topics": [],
+  "archived": true
+ },
+ "scottconverse/claude-hook-kit": {
+  "homepage": null,
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/coder-tdd-qa": {
+  "homepage": null,
+  "topics": [],
+  "archived": true
+ },
+ "scottconverse/codex-audit-skills": {
+  "homepage": "https://scottconverse.github.io/codex-audit-skills/",
+  "topics": [
+   "ai-agents",
+   "audit",
+   "codex",
+   "codex-skills",
+   "release-gates"
+  ],
+  "archived": false
+ },
+ "scottconverse/codex-desktop-autonomy-kit": {
+  "homepage": "https://scottconverse.github.io/codex-desktop-autonomy-kit/",
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/codex-dev-loop": {
+  "homepage": "https://scottconverse.github.io/codex-dev-loop/",
+  "topics": [],
+  "archived": true
+ },
+ "scottconverse/codex-factory": {
+  "homepage": "https://scottconverse.github.io/codex-factory/",
+  "topics": [
+   "ai-agents",
+   "codex",
+   "developer-tools",
+   "ollama",
+   "orchestration"
+  ],
+  "archived": true
+ },
+ "scottconverse/codex-hook-kit": {
+  "homepage": "https://scottconverse.github.io/codex-hook-kit/",
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/deterministic-detector": {
+  "homepage": null,
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/dev-rigor-stack-lite": {
+  "homepage": null,
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/devharmonics-v1": {
+  "homepage": "https://scottconverse.github.io/devharmonics-v1/",
+  "topics": [
+   "ai-agents",
+   "claude-code",
+   "codex",
+   "developer-tools",
+   "gemini",
+   "multi-agent"
+  ],
+  "archived": true
+ },
+ "scottconverse/dsh-halo-research": {
+  "homepage": "https://scottconverse.github.io/dsh-halo-research/",
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/fleet-smoke": {
+  "homepage": null,
+  "topics": [],
+  "archived": true
+ },
+ "scottconverse/hallucination-firewall": {
+  "homepage": null,
+  "topics": [],
+  "archived": true
+ },
+ "scottconverse/hardgate": {
+  "homepage": null,
+  "topics": [],
+  "archived": true
+ },
+ "scottconverse/installer-ci": {
+  "homepage": "https://scottconverse.github.io/installer-ci/",
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/klodock": {
+  "homepage": null,
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/landing-page": {
+  "homepage": "https://scottconverse.github.io/landing-page/",
+  "topics": [
+   "agent-skill",
+   "claude",
+   "claude-code",
+   "landing-page",
+   "static-site",
+   "website-generator"
+  ],
+  "archived": false
+ },
+ "scottconverse/local-ai-control-center": {
+  "homepage": "https://scottconverse.github.io/local-ai-control-center/landing/",
+  "topics": [
+   "electron",
+   "local-ai",
+   "ollama",
+   "open-webui",
+   "openhands",
+   "windows"
+  ],
+  "archived": false
+ },
+ "scottconverse/multi-model-routing-skill": {
+  "homepage": "",
+  "topics": [
+   "ai-agents",
+   "antigravity",
+   "claude",
+   "claude-code",
+   "claude-skill",
+   "codex",
+   "cost-optimization",
+   "cowork",
+   "gemini",
+   "llm",
+   "lm-studio",
+   "local-llm",
+   "model-routing",
+   "ollama",
+   "openai",
+   "opencode"
+  ],
+  "archived": false
+ },
+ "scottconverse/onedrive-exorcism": {
+  "homepage": "https://scottconverse.github.io/onedrive-exorcism/",
+  "topics": [
+   "claude-skill",
+   "known-folder-move",
+   "onedrive",
+   "powershell",
+   "sysadmin",
+   "windows",
+   "windows-11",
+   "windows-explorer"
+  ],
+  "archived": false
+ },
+ "scottconverse/patent-analyzer-app": {
+  "homepage": null,
+  "topics": [],
+  "archived": true
+ },
+ "scottconverse/patent-forge-lite": {
+  "homepage": null,
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/patentforge": {
+  "homepage": "https://scottconverse.github.io/patentforge/",
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/patentforge-cloud-legacy": {
+  "homepage": "https://scottconverse.github.io/patentforge-cloud-legacy/",
+  "topics": [],
+  "archived": true
+ },
+ "scottconverse/patentforge-prompts": {
+  "homepage": "https://scottconverse.github.io/patentforge-prompts/",
+  "topics": [
+   "claude",
+   "gemini",
+   "patent-analysis",
+   "patent-research",
+   "patentforge",
+   "patents",
+   "prompt-engineering"
+  ],
+  "archived": false
+ },
+ "scottconverse/productteam": {
+  "homepage": "https://scottconverse.github.io/productteam/",
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/promptlint": {
+  "homepage": null,
+  "topics": [
+   "ai",
+   "ci-cd",
+   "linter",
+   "llm",
+   "prompt-engineering",
+   "promptlint",
+   "prompts",
+   "static-analysis"
+  ],
+  "archived": false
+ },
+ "scottconverse/prompttools": {
+  "homepage": null,
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/proof-gate": {
+  "homepage": null,
+  "topics": [],
+  "archived": true
+ },
+ "scottconverse/prover": {
+  "homepage": null,
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/reddit-search-redlib": {
+  "homepage": "https://scottconverse.github.io/reddit-search-redlib/",
+  "topics": [
+   "agent-skills",
+   "reddit",
+   "redlib"
+  ],
+  "archived": false
+ },
+ "scottconverse/rigor-suite": {
+  "homepage": null,
+  "topics": [],
+  "archived": true
+ },
+ "scottconverse/rigwell": {
+  "homepage": "https://scottconverse.github.io/rigwell/",
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/scadmill": {
+  "homepage": "https://scadmill-beta.sconverse.chatgpt.site",
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/scottdevskills-suite": {
+  "homepage": null,
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/siftwing": {
+  "homepage": "https://scottconverse.github.io/siftwing/",
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/stack": {
+  "homepage": "https://scottconverse.github.io/stack/",
+  "topics": [],
+  "archived": true
+ },
+ "scottconverse/tampercheck": {
+  "homepage": null,
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/textflowkit": {
+  "homepage": "https://www.textflowkit.org/",
+  "topics": [
+   "python",
+   "rocm",
+   "speech-to-text",
+   "srt",
+   "subtitles",
+   "transcription",
+   "vtt",
+   "whisper",
+   "yt-dlp"
+  ],
+  "archived": false
+ },
+ "scottconverse/tinkercommons": {
+  "homepage": "https://scottconverse.github.io/tinkercommons/",
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/townrecord": {
+  "homepage": "https://scottconverse.github.io/townrecord/",
+  "topics": [
+   "civic-tech",
+   "llm",
+   "local-first",
+   "local-government",
+   "open-government",
+   "public-records",
+   "transcripts"
+  ],
+  "archived": false
+ },
+ "scottconverse/tq-threads": {
+  "homepage": null,
+  "topics": [
+   "3d-printing",
+   "auger",
+   "bolts-and-nuts",
+   "cad",
+   "clean-room",
+   "fasteners",
+   "fdm",
+   "iso-metric",
+   "library",
+   "openscad",
+   "phillips",
+   "screw-thread",
+   "threads"
+  ],
+  "archived": false
+ },
+ "scottconverse/verdict": {
+  "homepage": "https://scottconverse.github.io/verdict/",
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/verdictlite": {
+  "homepage": null,
+  "topics": [],
+  "archived": false
+ },
+ "scottconverse/visitor-audit": {
+  "homepage": "https://scottconverse.github.io/visitor-audit/",
+  "topics": [
+   "agent-skills",
+   "claude",
+   "claude-code",
+   "documentation-tool",
+   "link-checker",
+   "qa"
+  ],
+  "archived": true
+ },
+ "townlight/.github": {
+  "homepage": "https://townlight.github.io/",
+  "topics": [],
+  "archived": false
+ },
+ "townlight/311": {
+  "homepage": "https://townlight.github.io/products/311/",
+  "topics": [],
+  "archived": false
+ },
+ "townlight/access": {
+  "homepage": "https://townlight.github.io/products/access/",
+  "topics": [],
+  "archived": false
+ },
+ "townlight/boards": {
+  "homepage": "https://townlight.github.io/products/boards/",
+  "topics": [],
+  "archived": false
+ },
+ "townlight/budget": {
+  "homepage": "https://townlight.github.io/products/budget/",
+  "topics": [],
+  "archived": false
+ },
+ "townlight/comms": {
+  "homepage": "https://townlight.github.io/products/comms/",
+  "topics": [],
+  "archived": false
+ },
+ "townlight/contracts": {
+  "homepage": "https://townlight.github.io/products/contracts/",
+  "topics": [],
+  "archived": false
+ },
+ "townlight/core": {
+  "homepage": "https://townlight.github.io/products/core/",
+  "topics": [
+   "civic-tech",
+   "fastapi",
+   "local-llm",
+   "municipal-software",
+   "ollama",
+   "python"
+  ],
+  "archived": false
+ },
+ "townlight/court": {
+  "homepage": "https://townlight.github.io/products/court/",
+  "topics": [],
+  "archived": false
+ },
+ "townlight/data": {
+  "homepage": "https://townlight.github.io/products/data/",
+  "topics": [],
+  "archived": false
+ },
+ "townlight/elections": {
+  "homepage": "https://townlight.github.io/products/elections/",
+  "topics": [],
+  "archived": false
+ },
+ "townlight/grants": {
+  "homepage": "https://townlight.github.io/products/grants/",
+  "topics": [],
+  "archived": false
+ },
+ "townlight/hr": {
+  "homepage": "https://townlight.github.io/products/hr/",
+  "topics": [],
+  "archived": false
+ },
+ "townlight/inspect": {
+  "homepage": "https://townlight.github.io/products/inspections/",
+  "topics": [],
+  "archived": false
+ },
+ "townlight/legal": {
+  "homepage": "https://townlight.github.io/products/legal/",
+  "topics": [],
+  "archived": false
+ },
+ "townlight/library": {
+  "homepage": "https://townlight.github.io/products/library/",
+  "topics": [],
+  "archived": false
+ },
+ "townlight/meetings": {
+  "homepage": "https://townlight.github.io/products/meetings/",
+  "topics": [],
+  "archived": false
+ },
+ "townlight/notice": {
+  "homepage": "https://townlight.github.io/products/notice/",
+  "topics": [],
+  "archived": false
+ },
+ "townlight/ordinances": {
+  "homepage": "https://townlight.github.io/products/code/",
+  "topics": [],
+  "archived": false
+ },
+ "townlight/parks": {
+  "homepage": "https://townlight.github.io/products/parks/",
+  "topics": [],
+  "archived": false
+ },
+ "townlight/permit": {
+  "homepage": "https://townlight.github.io/products/permitting/",
+  "topics": [],
+  "archived": false
+ },
+ "townlight/plan": {
+  "homepage": "https://townlight.github.io/products/planning/",
+  "topics": [],
+  "archived": false
+ },
+ "townlight/procure": {
+  "homepage": "https://townlight.github.io/products/procurement/",
+  "topics": [],
+  "archived": false
+ },
+ "townlight/quorumrelay": {
+  "homepage": "https://townlight.github.io/quorumrelay/",
+  "topics": [],
+  "archived": false
+ },
+ "townlight/safety": {
+  "homepage": "https://townlight.github.io/products/safety/",
+  "topics": [],
+  "archived": false
+ },
+ "townlight/station": {
+  "homepage": "https://townlight.github.io/products/station/",
+  "topics": [],
+  "archived": false
+ },
+ "townlight/sunshine": {
+  "homepage": "https://townlight.github.io/products/records/",
+  "topics": [],
+  "archived": false
+ },
+ "townlight/third-party": {
+  "homepage": null,
+  "topics": [],
+  "archived": false
+ },
+ "townlight/townlight": {
+  "homepage": "https://townlight.github.io/",
+  "topics": [
+   "civic-tech",
+   "foia",
+   "local-llm",
+   "municipal-software",
+   "ollama",
+   "open-source"
+  ],
+  "archived": false
+ },
+ "townlight/townlight.github.io": {
+  "homepage": "https://townlight.org",
+  "topics": [],
+  "archived": false
+ },
+ "townlight/utility": {
+  "homepage": "https://townlight.github.io/products/utility/",
+  "topics": [],
+  "archived": false
+ },
+ "townlight/zone": {
+  "homepage": "https://townlight.github.io/products/zoning/",
+  "topics": [],
+  "archived": false
+ }
+}
