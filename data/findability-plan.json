@@ -1,0 +1,1854 @@
+{
+ "forkcommons/community-banking": {
+  "fc_url": "https://forkcommons.org/everyday.html#shipping-now",
+  "homepage": "https://forkcommons.github.io/community-banking/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "banking",
+   "core-banking",
+   "credit-union",
+   "community-banking",
+   "postgresql",
+   "typescript"
+  ],
+  "first_sentence": "Coffersmith is an early open source core banking prototype for community banks, credit unions and nonprofit-owned banks, running on synthetic data and not yet for real money.",
+  "note": ""
+ },
+ "forkcommons/CuePorch": {
+  "fc_url": "https://forkcommons.org/projects/cueporch.html",
+  "homepage": "https://forkcommons.org/projects/cueporch.html",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "self-hosted",
+   "video",
+   "video-archive",
+   "vimeo",
+   "live-streaming",
+   "media-library"
+  ],
+  "first_sentence": "CuePorch helps organizations and independent creators preserve, publish and control access to their video, including moving it from Vimeo.",
+  "note": ""
+ },
+ "forkcommons/towncompute": {
+  "fc_url": "https://forkcommons.org/core.html#components",
+  "homepage": "https://forkcommons.github.io/towncompute/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "self-hosted",
+   "local-ai",
+   "community-ai",
+   "ollama",
+   "llm",
+   "ai-gateway"
+  ],
+  "first_sentence": "TownCompute is an early-release community AI hub that a school, nonprofit, library or town can run on its own computers to give members a private chat page.",
+  "note": ""
+ },
+ "scottconverse/agent-pipeline-antigravity-suite": {
+  "fc_url": "https://forkcommons.org/workshop.html#current-tools",
+  "homepage": "https://scottconverse.github.io/agent-pipeline-antigravity-suite/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "antigravity",
+   "ai-agents",
+   "agent-pipeline",
+   "code-audit",
+   "plugins",
+   "developer-tools"
+  ],
+  "first_sentence": "This preview suite adds multi-stage pipeline and audit plugins to the Antigravity agent for software developers.",
+  "note": ""
+ },
+ "scottconverse/agent-pipeline-claude": {
+  "fc_url": "https://forkcommons.org/workshop.html#earlier-tools-kept-for-the-record",
+  "homepage": "https://scottconverse.github.io/agent-pipeline-claude/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "claude-code",
+   "ai-agents",
+   "agent-pipeline",
+   "scope-contract",
+   "plugin",
+   "developer-tools"
+  ],
+  "first_sentence": "This archived Claude Code plugin drafted a scope contract for developers to approve before multi-step work, and is superseded by claude-hook-kit and dev-rigor-stack-lite.",
+  "note": "Archived: GitHub needs unarchive before topics/description/homepage can be edited."
+ },
+ "scottconverse/agent-pipeline-codex": {
+  "fc_url": "https://forkcommons.org/workshop.html#earlier-tools-kept-for-the-record",
+  "homepage": "https://scottconverse.github.io/agent-pipeline-codex/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "codex",
+   "ai-agents",
+   "agent-pipeline",
+   "orchestration",
+   "plugin",
+   "developer-tools"
+  ],
+  "first_sentence": "This archived Codex Desktop plugin orchestrated multi-stage agent work for developers, and is superseded by codex-hook-kit and dev-rigor-stack-lite.",
+  "note": "Archived: GitHub needs unarchive before topics/description/homepage can be edited."
+ },
+ "scottconverse/AgentSuite": {
+  "fc_url": "https://forkcommons.org/projects/agentsuite.html",
+  "homepage": "https://forkcommons.org/projects/agentsuite.html",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "ai-agents",
+   "multi-agent",
+   "ollama",
+   "gemma",
+   "local-llm",
+   "product-management"
+  ],
+  "first_sentence": "AgentSuite gives builders seven role-specific reasoning agents that turn vague intent into precise operating documents.",
+  "note": ""
+ },
+ "scottconverse/AgentSuiteLocal": {
+  "fc_url": "https://forkcommons.org/workshop.html#current-tools",
+  "homepage": "https://scottconverse.github.io/AgentSuiteLocal/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "ai-agents",
+   "desktop-app",
+   "local-llm",
+   "ollama",
+   "local-ai",
+   "multi-agent"
+  ],
+  "first_sentence": "AgentSuiteLocal is a beta desktop app that runs AgentSuite on local models for people who want it installed on their own computer.",
+  "note": "README says v1.0.0; products.json status is beta."
+ },
+ "scottconverse/amazon-seller-prompt-suite": {
+  "fc_url": "https://forkcommons.org/projects/amazon-seller-prompt-suite.html",
+  "homepage": "https://forkcommons.org/projects/amazon-seller-prompt-suite.html",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "amazon-seller",
+   "system-prompts",
+   "prompt-engineering",
+   "ecommerce",
+   "amazon-fba",
+   "llm"
+  ],
+  "first_sentence": "Six system prompts help Amazon marketplace sellers with their selling work using any instruction-following AI.",
+  "note": ""
+ },
+ "scottconverse/amazon-seller-skill-suite": {
+  "fc_url": "https://forkcommons.org/projects/amazon-seller-skill-suite.html",
+  "homepage": "https://forkcommons.org/projects/amazon-seller-skill-suite.html",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "amazon-seller",
+   "agent-skills",
+   "claude",
+   "ecommerce",
+   "amazon-fba",
+   "claude-skill"
+  ],
+  "first_sentence": "Six agent skills for Claude Cowork help Amazon marketplace sellers of any brand or category.",
+  "note": ""
+ },
+ "scottconverse/antigravity-agent-studio": {
+  "fc_url": "https://forkcommons.org/workshop.html#current-tools",
+  "homepage": "https://scottconverse.github.io/antigravity-agent-studio/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "antigravity",
+   "ai-agents",
+   "lm-studio",
+   "local-llm",
+   "multi-agent",
+   "python"
+  ],
+  "first_sentence": "This preview agent studio lets developers run multiple sessions that bridge local GPU models in LM Studio with cloud models.",
+  "note": ""
+ },
+ "scottconverse/AntiStallClaude": {
+  "fc_url": "https://forkcommons.org/workshop.html#earlier-tools-kept-for-the-record",
+  "homepage": "https://scottconverse.github.io/AntiStallClaude/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "claude-code",
+   "hooks",
+   "anti-stall",
+   "ai-agents",
+   "cowork",
+   "claude",
+   "autonomous-agents",
+   "llm"
+  ],
+  "first_sentence": "This archived Claude Code hook stopped coding agents from quitting early, and now lives in claude-hook-kit as sprint-gate.",
+  "note": "Archived: GitHub needs unarchive before topics/description/homepage can be edited."
+ },
+ "scottconverse/antistallcodex": {
+  "fc_url": "https://forkcommons.org/projects/antistallcodex.html",
+  "homepage": "https://forkcommons.org/projects/antistallcodex.html",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "codex",
+   "hooks",
+   "anti-stall",
+   "ai-agents",
+   "autonomous-agents",
+   "developer-tools"
+  ],
+  "first_sentence": "AntiStallCodex is a Codex Desktop stop hook that keeps developers' autonomous work from ending early.",
+  "note": ""
+ },
+ "scottconverse/civic-newsroom": {
+  "fc_url": "https://forkcommons.org/local-news.html#in-development",
+  "homepage": "https://scottconverse.github.io/civic-newsroom/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "journalism",
+   "prompts",
+   "local-news",
+   "public-records"
+  ],
+  "first_sentence": "Civic Newsroom is an in-development set of nine editorial prompts for anyone covering city government with any AI, with no software to install.",
+  "note": "README presents it as usable now; products.json status is development."
+ },
+ "scottconverse/civic-scanner": {
+  "fc_url": "https://forkcommons.org/projects/civic-scanner.html",
+  "homepage": "https://forkcommons.org/projects/civic-scanner.html",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "agent-skills",
+   "journalism",
+   "local-news",
+   "public-records"
+  ],
+  "first_sentence": "Civic Scanner is an agent skill that helps a one-person city newsroom report across a town's whole civic landscape.",
+  "note": ""
+ },
+ "scottconverse/civic-transparency-toolkit": {
+  "fc_url": "https://forkcommons.org/projects/civic-transparency-toolkit.html",
+  "homepage": "https://forkcommons.org/projects/civic-transparency-toolkit.html",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "journalism",
+   "public-records",
+   "desktop-app",
+   "python",
+   "community-tools",
+   "civic-transparency"
+  ],
+  "first_sentence": "Civic Transparency Toolkit is a desktop app that helps residents turn city hall's public records into community news.",
+  "note": ""
+ },
+ "scottconverse/civicavatar-studio": {
+  "fc_url": "https://forkcommons.org/projects/civicavatar-studio.html",
+  "homepage": "https://forkcommons.org/projects/civicavatar-studio.html",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "video-generation",
+   "voice-cloning",
+   "lip-sync",
+   "windows",
+   "local-ai"
+  ],
+  "first_sentence": "CivicAvatar Studio turns a script, portrait and voice sample into a presenter video on your own Windows PC, for civic briefings and community announcements.",
+  "note": ""
+ },
+ "scottconverse/civiccast": {
+  "fc_url": "https://forkcommons.org/projects/civiccast.html",
+  "homepage": "https://forkcommons.org/projects/civiccast.html",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "self-hosted",
+   "broadcasting",
+   "playout",
+   "captions",
+   "community-media"
+  ],
+  "first_sentence": "CivicCast is a Windows station system for local government and community media staff that handles scheduling, playout, recording, captions and a resident portal.",
+  "note": ""
+ },
+ "scottconverse/civiccast-brief": {
+  "fc_url": "https://forkcommons.org/projects/civiccast-brief.html",
+  "homepage": "https://forkcommons.org/projects/civiccast-brief.html",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "public-meetings",
+   "journalism",
+   "podcast",
+   "ollama",
+   "local-news"
+  ],
+  "first_sentence": "CivicCast Brief turns public meetings into cited recaps and news articles residents can check, with an optional podcast episode.",
+  "note": ""
+ },
+ "scottconverse/civiccast-lite": {
+  "fc_url": "https://forkcommons.org/public-media.html#shipping-now",
+  "homepage": "https://scottconverse.github.io/civiccast-lite/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "self-hosted",
+   "broadcasting",
+   "live-streaming",
+   "community-media",
+   "rtmp"
+  ],
+  "first_sentence": "CivicCast Lite is a prerelease broadcast station for local government, community media and independent producers running live meetings and recorded shows.",
+  "note": ""
+ },
+ "scottconverse/CivicNewspaper": {
+  "fc_url": "https://forkcommons.org/local-news.html#shipping-now",
+  "homepage": "https://scottconverse.github.io/CivicNewspaper/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "journalism",
+   "local-news",
+   "newsroom",
+   "local-ai",
+   "ollama",
+   "tauri",
+   "rust"
+  ],
+  "first_sentence": "CivicNewspaper, installed as The Civic Desk, is a public beta desktop newsroom for small publishers to find leads, draft, check and publish.",
+  "note": ""
+ },
+ "scottconverse/claude-code-efficiency": {
+  "fc_url": "https://forkcommons.org/workshop.html#current-tools",
+  "homepage": "https://scottconverse.github.io/claude-code-efficiency/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "claude-code",
+   "claude-skill",
+   "token-optimization",
+   "context-engineering",
+   "developer-tools",
+   "ai-agents"
+  ],
+  "first_sentence": "This preview Claude Code skill helps users handle long, expensive sessions without hidden hooks or analytics.",
+  "note": ""
+ },
+ "scottconverse/claude-code-handoff-cowork": {
+  "fc_url": "https://forkcommons.org/projects/claude-code-handoff-cowork.html",
+  "homepage": "https://forkcommons.org/projects/claude-code-handoff-cowork.html",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "claude-code",
+   "cowork",
+   "hooks",
+   "session-handoff",
+   "windows",
+   "claude"
+  ],
+  "first_sentence": "This package brings Christopher Chadwick's session handoff hooks to Claude desktop app users on Windows.",
+  "note": ""
+ },
+ "scottconverse/claude-dev-loop": {
+  "fc_url": "https://forkcommons.org/workshop.html#earlier-tools-kept-for-the-record",
+  "homepage": "https://scottconverse.github.io/claude-dev-loop/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "claude-code",
+   "ai-agents",
+   "workflow",
+   "developer-tools",
+   "agentic-coding",
+   "claude"
+  ],
+  "first_sentence": "This archived development workflow system for Claude Code users is read-only, and its purpose is now covered by claude-hook-kit and dev-rigor-stack-lite.",
+  "note": "Archived: GitHub needs unarchive before topics/description/homepage can be edited."
+ },
+ "scottconverse/claude-hook-kit": {
+  "fc_url": "https://forkcommons.org/projects/claude-hook-kit.html",
+  "homepage": "https://forkcommons.org/projects/claude-hook-kit.html",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "claude-code",
+   "hooks",
+   "ai-agents",
+   "guardrails",
+   "developer-tools",
+   "claude"
+  ],
+  "first_sentence": "Claude Hook Kit gives Claude Code users thirteen per-project hooks that guard against stalls, drift and unsupported claims.",
+  "note": ""
+ },
+ "scottconverse/coder-tdd-qa": {
+  "fc_url": "https://forkcommons.org/workshop.html#earlier-tools-kept-for-the-record",
+  "homepage": "https://scottconverse.github.io/coder-tdd-qa/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "tdd",
+   "ai-agents",
+   "claude-code",
+   "codex",
+   "code-quality",
+   "testing"
+  ],
+  "first_sentence": "This archived rulebook for test-driven, honestly verified agent coding now lives in dev-rigor-stack-lite as coder-tdd-qa-lite.",
+  "note": "Archived: GitHub needs unarchive before topics/description/homepage can be edited."
+ },
+ "scottconverse/codex-audit-skills": {
+  "fc_url": "https://forkcommons.org/workshop.html#current-tools",
+  "homepage": "https://scottconverse.github.io/codex-audit-skills/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "codex",
+   "codex-skills",
+   "ai-agents",
+   "audit",
+   "code-review",
+   "release-gates"
+  ],
+  "first_sentence": "These preview Codex skills give developers quick, full and five-role evidence-first audits.",
+  "note": ""
+ },
+ "scottconverse/codex-desktop-autonomy-kit": {
+  "fc_url": "https://forkcommons.org/projects/codex-desktop-autonomy-kit.html",
+  "homepage": "https://forkcommons.org/projects/codex-desktop-autonomy-kit.html",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "codex",
+   "windows",
+   "setup",
+   "autonomous-agents",
+   "developer-tools",
+   "powershell"
+  ],
+  "first_sentence": "Codex Desktop Autonomy Kit is a click-first setup kit for developers who want more autonomy from Codex Desktop on Windows.",
+  "note": ""
+ },
+ "scottconverse/codex-dev-loop": {
+  "fc_url": "https://forkcommons.org/workshop.html#earlier-tools-kept-for-the-record",
+  "homepage": "https://scottconverse.github.io/codex-dev-loop/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "codex",
+   "codex-skills",
+   "ai-agents",
+   "workflow",
+   "developer-tools",
+   "agentic-coding"
+  ],
+  "first_sentence": "This archived Codex skill for long-running development work is superseded by codex-hook-kit and dev-rigor-stack-lite.",
+  "note": "Archived: GitHub needs unarchive before topics/description/homepage can be edited."
+ },
+ "scottconverse/codex-factory": {
+  "fc_url": "https://forkcommons.org/workshop.html#earlier-tools-kept-for-the-record",
+  "homepage": "https://scottconverse.github.io/codex-factory/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "ai-agents",
+   "codex",
+   "developer-tools",
+   "ollama",
+   "orchestration",
+   "multi-agent"
+  ],
+  "first_sentence": "This archived tool scheduled AI workers for developers, and its work continues as the Codex lane of DevHarmonics.",
+  "note": "Archived: GitHub needs unarchive before topics/description/homepage can be edited."
+ },
+ "scottconverse/codex-hook-kit": {
+  "fc_url": "https://forkcommons.org/projects/codex-hook-kit.html",
+  "homepage": "https://forkcommons.org/projects/codex-hook-kit.html",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "codex",
+   "hooks",
+   "ai-agents",
+   "guardrails",
+   "developer-tools",
+   "workflow"
+  ],
+  "first_sentence": "Codex Hook Kit adds project-scoped workflow checks to local Codex sessions for developers.",
+  "note": ""
+ },
+ "scottconverse/Describer-Workbench": {
+  "fc_url": "https://forkcommons.org/public-media.html#shipping-now",
+  "homepage": "https://scottconverse.github.io/Describer-Workbench/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "accessibility",
+   "audio-description",
+   "video",
+   "subtitles",
+   "ollama",
+   "text-to-speech"
+  ],
+  "first_sentence": "Describer Workbench is a beta tool that drafts timed audio description for video, then lets you edit, hear and export it.",
+  "note": ""
+ },
+ "scottconverse/deterministic-detector": {
+  "fc_url": "https://forkcommons.org/workshop.html#current-tools",
+  "homepage": "https://scottconverse.github.io/deterministic-detector/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "claude-code",
+   "codex",
+   "linting",
+   "mutation-testing",
+   "testing",
+   "plugin"
+  ],
+  "first_sentence": "This preview plugin helps coding agents lint in the same turn, run tests in random order and report surviving mutants.",
+  "note": ""
+ },
+ "scottconverse/dev-rigor-stack-lite": {
+  "fc_url": "https://forkcommons.org/projects/dev-rigor-stack-lite.html",
+  "homepage": "https://forkcommons.org/projects/dev-rigor-stack-lite.html",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "ai-agents",
+   "agent-skills",
+   "claude-code",
+   "codex",
+   "release-gates",
+   "audit"
+  ],
+  "first_sentence": "Dev Rigor Stack Lite gives users of AI coding agents 14 evidence-first workflow skills for development and release.",
+  "note": ""
+ },
+ "scottconverse/DevHarmonics": {
+  "fc_url": "https://forkcommons.org/workshop.html#current-tools",
+  "homepage": "https://scottconverse.github.io/DevHarmonics/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "ai-agents",
+   "multi-agent",
+   "orchestration",
+   "local-llm",
+   "developer-tools",
+   "software-factory"
+  ],
+  "first_sentence": "DevHarmonics is an in-development, local-first software factory for developers who want to coordinate agents and models from any vendor.",
+  "note": "No published package yet (install from source)."
+ },
+ "scottconverse/devharmonics-v1": {
+  "fc_url": "https://forkcommons.org/workshop.html#earlier-tools-kept-for-the-record",
+  "homepage": "https://scottconverse.github.io/devharmonics-v1/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "ai-agents",
+   "claude-code",
+   "codex",
+   "developer-tools",
+   "gemini",
+   "multi-agent"
+  ],
+  "first_sentence": "This archived first version of DevHarmonics is read-only and has been superseded by a rewrite.",
+  "note": "Archived: GitHub needs unarchive before topics/description/homepage can be edited."
+ },
+ "scottconverse/dsh-halo-research": {
+  "fc_url": "https://forkcommons.org/workshop.html#current-tools",
+  "homepage": "https://scottconverse.github.io/dsh-halo-research/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "deepseek",
+   "windows",
+   "research-tools",
+   "ai-agents",
+   "configuration",
+   "desktop-app"
+  ],
+  "first_sentence": "DSH Halo is a preview community configuration of DeepSeek Harness with research tools for Windows users.",
+  "note": ""
+ },
+ "scottconverse/fleet-smoke": {
+  "fc_url": "https://forkcommons.org/workshop.html#earlier-tools-kept-for-the-record",
+  "homepage": "https://forkcommons.org/workshop.html#earlier-tools-kept-for-the-record",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "claude-code",
+   "hooks",
+   "health-check",
+   "mcp",
+   "developer-tools",
+   "ai-agents"
+  ],
+  "first_sentence": "This archived health check for Claude Code hooks, plugins and MCP servers is read-only, and part of it now lives in claude-hook-kit.",
+  "note": "Archived: GitHub needs unarchive before topics/description/homepage can be edited."
+ },
+ "scottconverse/GauntletGate": {
+  "fc_url": "https://forkcommons.org/workshop.html#earlier-tools-kept-for-the-record",
+  "homepage": "https://scottconverse.github.io/GauntletGate/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "agent-skills",
+   "stage-gate",
+   "release-gates",
+   "ai-agents",
+   "audit",
+   "codex"
+  ],
+  "first_sentence": "This archived stage-gate skill for agent users now lives in dev-rigor-stack-lite as gauntletgate-lite.",
+  "note": "Archived: GitHub needs unarchive before topics/description/homepage can be edited."
+ },
+ "scottconverse/hallucination-firewall": {
+  "fc_url": "https://forkcommons.org/workshop.html#earlier-tools-kept-for-the-record",
+  "homepage": "https://scottconverse.github.io/hallucination-firewall/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "claude-code",
+   "hallucination",
+   "verification",
+   "citations",
+   "ai-agents",
+   "agent-skills"
+  ],
+  "first_sentence": "This archived skill required agent claims to point at text actually read, and that idea now lives in claude-hook-kit as citation-gate.",
+  "note": "Archived: GitHub needs unarchive before topics/description/homepage can be edited."
+ },
+ "scottconverse/hardgate": {
+  "fc_url": "https://forkcommons.org/workshop.html#earlier-tools-kept-for-the-record",
+  "homepage": "https://scottconverse.github.io/hardgate/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "claude-code",
+   "hooks",
+   "guardrails",
+   "enforcement",
+   "ai-agents",
+   "developer-tools"
+  ],
+  "first_sentence": "This archived Claude Code enforcement tool is read-only, and its command checks now live in claude-hook-kit.",
+  "note": "Archived: GitHub needs unarchive before topics/description/homepage can be edited."
+ },
+ "scottconverse/installer-ci": {
+  "fc_url": "https://forkcommons.org/workshop.html#current-tools",
+  "homepage": "https://scottconverse.github.io/installer-ci/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "github-actions",
+   "ci",
+   "installer",
+   "testing",
+   "release-engineering",
+   "cross-platform"
+  ],
+  "first_sentence": "Installer CI is a preview reusable GitHub Actions workflow that tests real installs end to end for maintainers across 13 installer types.",
+  "note": ""
+ },
+ "scottconverse/KimCadClaude": {
+  "fc_url": "https://forkcommons.org/makers.html#shipping-now",
+  "homepage": "https://scottconverse.github.io/KimCadClaude/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "3d-printing",
+   "cad",
+   "openscad",
+   "local-ai",
+   "ollama",
+   "parametric-design",
+   "local-first",
+   "python"
+  ],
+  "first_sentence": "KimCad is a beta Windows app that helps makers turn a plain-English description, photo or sketch into a checked, print-ready 3D part.",
+  "note": ""
+ },
+ "scottconverse/klodock": {
+  "fc_url": "https://forkcommons.org/projects/klodock.html",
+  "homepage": "https://forkcommons.org/projects/klodock.html",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "openclaw",
+   "desktop-app",
+   "ollama",
+   "local-ai",
+   "ai-agents",
+   "no-code"
+  ],
+  "first_sentence": "KloDock is a desktop app that lets non-technical users install and manage an OpenClaw agent without a terminal.",
+  "note": ""
+ },
+ "scottconverse/landing-page": {
+  "fc_url": "https://forkcommons.org/workshop.html#current-tools",
+  "homepage": "https://scottconverse.github.io/landing-page/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "agent-skills",
+   "claude-code",
+   "landing-page",
+   "static-site",
+   "website-generator",
+   "claude",
+   "agent-skill"
+  ],
+  "first_sentence": "This preview Claude skill builds a project website for developers from what the code actually does.",
+  "note": ""
+ },
+ "scottconverse/local-ai-control-center": {
+  "fc_url": "https://forkcommons.org/projects/local-ai-control-center.html",
+  "homepage": "https://forkcommons.org/projects/local-ai-control-center.html",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "local-ai",
+   "ollama",
+   "open-webui",
+   "openhands",
+   "electron",
+   "windows"
+  ],
+  "first_sentence": "Local AI Control Center is a Windows desktop app for running Ollama, OpenHands and Open WebUI locally without living in the terminal.",
+  "note": "products.json line describes the whole local AI layer (LM Studio, llama.cpp, Whisper), broader than the README; sentence follows the README."
+ },
+ "scottconverse/multi-model-routing-skill": {
+  "fc_url": "https://forkcommons.org/projects/multi-model-routing.html",
+  "homepage": "https://forkcommons.org/projects/multi-model-routing.html",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "claude-skill",
+   "claude-code",
+   "codex",
+   "model-routing",
+   "local-llm",
+   "cost-optimization",
+   "ollama",
+   "ai-agents"
+  ],
+  "first_sentence": "This skill sends batch and routine work to the cheapest capable model for people using Claude Code, Cowork or Antigravity.",
+  "note": ""
+ },
+ "scottconverse/onedrive-exorcism": {
+  "fc_url": "https://forkcommons.org/everyday.html#in-development",
+  "homepage": "https://scottconverse.github.io/onedrive-exorcism/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "onedrive",
+   "windows",
+   "powershell",
+   "sysadmin",
+   "claude-skill",
+   "known-folder-move",
+   "windows-11",
+   "windows-explorer"
+  ],
+  "first_sentence": "OneDrive Exorcism is an in-development playbook, skill and scripts for Windows users who need to remove OneDrive and repair redirected folders.",
+  "note": "README reads as usable; products.json status is development."
+ },
+ "scottconverse/patent-analyzer-app": {
+  "fc_url": "https://forkcommons.org/workshop.html#earlier-tools-kept-for-the-record",
+  "homepage": "https://scottconverse.github.io/patent-analyzer-app/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "patents",
+   "patent-research",
+   "wpf",
+   "windows",
+   "ollama",
+   "desktop-app"
+  ],
+  "first_sentence": "This archived Windows patent analysis app is read-only and has been superseded by PatentForge.",
+  "note": "Archived: GitHub needs unarchive before topics/description/homepage can be edited."
+ },
+ "scottconverse/patent-forge-lite": {
+  "fc_url": "https://forkcommons.org/projects/patentforge-lite.html",
+  "homepage": "https://forkcommons.org/projects/patentforge-lite.html",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "patents",
+   "patent-research",
+   "patent-drafting",
+   "rust",
+   "desktop-app",
+   "local-first"
+  ],
+  "first_sentence": "PatentForge Lite is a native desktop workspace for inventors to research feasibility, draft claims and prepare an application draft, which is not legal advice.",
+  "note": "README says off-machine inference and prior-art research are meant for synthetic data only."
+ },
+ "scottconverse/patentforge": {
+  "fc_url": "https://forkcommons.org/projects/patentforge.html",
+  "homepage": "https://forkcommons.org/projects/patentforge.html",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "patents",
+   "patent-research",
+   "patent-drafting",
+   "ollama",
+   "local-llm",
+   "desktop-app"
+  ],
+  "first_sentence": "PatentForge helps inventors research and draft patents with a local model or a cloud model, and it is not legal advice.",
+  "note": ""
+ },
+ "scottconverse/patentforge-cloud-legacy": {
+  "fc_url": "https://forkcommons.org/workshop.html#earlier-tools-kept-for-the-record",
+  "homepage": "https://scottconverse.github.io/patentforge-cloud-legacy/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "patents",
+   "patent-research",
+   "self-hosted",
+   "web-app",
+   "claude",
+   "inventors"
+  ],
+  "first_sentence": "This archived first web version of PatentForge is kept read-only for reference and has been replaced by PatentForge.",
+  "note": "Archived: GitHub needs unarchive before topics/description/homepage can be edited."
+ },
+ "scottconverse/patentforge-prompts": {
+  "fc_url": "https://forkcommons.org/projects/patentforge-prompts.html",
+  "homepage": "https://forkcommons.org/projects/patentforge-prompts.html",
+  "topics": [
+   "fork-commons",
+   "patents",
+   "patent-research",
+   "patent-analysis",
+   "prompt-engineering",
+   "claude",
+   "gemini",
+   "inventors",
+   "patentforge"
+  ],
+  "first_sentence": "Six prompts that inventors paste into Claude or Gemini for a patent feasibility analysis, which is research help and not legal advice.",
+  "note": "CC BY-SA 4.0 is not an OSI licence, so no open-source topic."
+ },
+ "scottconverse/PrintProof3D": {
+  "fc_url": "https://forkcommons.org/makers.html#shipping-now",
+  "homepage": "https://scottconverse.github.io/PrintProof3D/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "3d-printing",
+   "rust",
+   "printability",
+   "gcode",
+   "stl",
+   "developer-tools"
+  ],
+  "first_sentence": "PrintProof3D is a pre-release Rust engine for developers to check 3D printability, not yet validated on physical printers.",
+  "note": ""
+ },
+ "scottconverse/productteam": {
+  "fc_url": "https://forkcommons.org/workshop.html#current-tools",
+  "homepage": "https://scottconverse.github.io/productteam/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "ai-agents",
+   "multi-agent",
+   "software-pipeline",
+   "local-llm",
+   "developer-tools",
+   "orchestration"
+  ],
+  "first_sentence": "ProductTeam is a preview supervised AI delivery pipeline for small software projects, where the builder never grades its own work.",
+  "note": ""
+ },
+ "scottconverse/promptlint": {
+  "fc_url": "https://forkcommons.org/projects/promptlint.html",
+  "homepage": "https://forkcommons.org/projects/promptlint.html",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "linter",
+   "prompt-engineering",
+   "llm",
+   "static-analysis",
+   "prompts",
+   "ci-cd",
+   "ai",
+   "promptlint"
+  ],
+  "first_sentence": "PromptLint is a static linter that helps developers catch ambiguity, risk and bloat in LLM prompts.",
+  "note": "README says 41 rules, products.json says 35; sentence omits the count. README says it is now distributed as part of prompttools."
+ },
+ "scottconverse/prompttools": {
+  "fc_url": "https://forkcommons.org/projects/prompttools.html",
+  "homepage": "https://forkcommons.org/projects/prompttools.html",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "prompt-engineering",
+   "llm",
+   "linter",
+   "prompt-testing",
+   "developer-tools",
+   "ci-cd"
+  ],
+  "first_sentence": "prompttools helps teams that keep prompts in version control to lint, format, test and cost out LLM prompt files.",
+  "note": ""
+ },
+ "scottconverse/proof-gate": {
+  "fc_url": "https://forkcommons.org/workshop.html#earlier-tools-kept-for-the-record",
+  "homepage": "https://forkcommons.org/workshop.html#earlier-tools-kept-for-the-record",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "agent-skills",
+   "verification",
+   "ai-agents",
+   "claude-code",
+   "release-gates",
+   "adversarial-review"
+  ],
+  "first_sentence": "This archived build-and-verify loop for high-stakes work now lives in dev-rigor-stack-lite as proof-gate-lite.",
+  "note": "Archived: GitHub needs unarchive before topics/description/homepage can be edited."
+ },
+ "scottconverse/prover": {
+  "fc_url": "https://forkcommons.org/projects/prover.html",
+  "homepage": "https://forkcommons.org/projects/prover.html",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "agent-skills",
+   "release-verification",
+   "cli",
+   "supply-chain",
+   "integrity",
+   "ai-agents"
+  ],
+  "first_sentence": "Prover is an agent skill and local CLI that helps release owners check which bytes and claims a release actually contains.",
+  "note": ""
+ },
+ "scottconverse/reddit-search-redlib": {
+  "fc_url": "https://forkcommons.org/projects/reddit-search-redlib.html",
+  "homepage": "https://forkcommons.org/projects/reddit-search-redlib.html",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "agent-skills",
+   "reddit",
+   "redlib",
+   "research",
+   "citations",
+   "windows"
+  ],
+  "first_sentence": "Reddit Search + Redlib is an agent skill for researching Reddit discussions with direct citations and clear coverage limits.",
+  "note": ""
+ },
+ "scottconverse/rigor-suite": {
+  "fc_url": "https://forkcommons.org/workshop.html#earlier-tools-kept-for-the-record",
+  "homepage": "https://scottconverse.github.io/rigor-suite/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "installer",
+   "ai-agents",
+   "claude-code",
+   "code-quality",
+   "developer-tools",
+   "verification"
+  ],
+  "first_sentence": "This archived one-command installer for an agent verification toolset is read-only, and its skills moved to dev-rigor-stack-lite and separate repos.",
+  "note": "Archived: GitHub needs unarchive before topics/description/homepage can be edited."
+ },
+ "scottconverse/rigwell": {
+  "fc_url": "https://forkcommons.org/projects/rigwell.html",
+  "homepage": "https://forkcommons.org/projects/rigwell.html",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "ai-agents",
+   "coding-agents",
+   "git-worktree",
+   "desktop-app",
+   "cli",
+   "developer-tools"
+  ],
+  "first_sentence": "Rigwell is a local workbench that helps developers run coding agents across workstreams, models, Git worktrees and review.",
+  "note": ""
+ },
+ "scottconverse/scadmill": {
+  "fc_url": "https://forkcommons.org/makers.html#shipping-now",
+  "homepage": "https://scadmill-beta.sconverse.chatgpt.site",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "openscad",
+   "cad",
+   "3d-printing",
+   "makers",
+   "parametric-design",
+   "desktop-app"
+  ],
+  "first_sentence": "ScadMill is a beta source-first OpenSCAD workbench for makers who want to keep the code as the real artifact.",
+  "note": "Homepage keeps the chatgpt.site page that the README names as its product site (GitHub Pages copy also exists at scottconverse.github.io/scadmill/)."
+ },
+ "scottconverse/scottdevskills-suite": {
+  "fc_url": "https://forkcommons.org/workshop.html#current-tools",
+  "homepage": "https://scottconverse.github.io/scottdevskills-suite/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "codex",
+   "codex-skills",
+   "audit",
+   "ai-agents",
+   "developer-tools",
+   "plugin"
+  ],
+  "first_sentence": "ScottDevSkills is a beta Codex plugin that gives developers audits, interface walkthroughs, pipeline runs and prompt checks.",
+  "note": ""
+ },
+ "scottconverse/siftwing": {
+  "fc_url": "https://forkcommons.org/core.html#components",
+  "homepage": "https://scottconverse.github.io/siftwing/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "public-records",
+   "research",
+   "citations",
+   "local-ai",
+   "lm-studio",
+   "pdf"
+  ],
+  "first_sentence": "Siftwing is an early-release local research workspace that answers questions from retained records and opens the passage behind each citation.",
+  "note": "README is a dev57 prerelease (0.1.0-dev.57)."
+ },
+ "scottconverse/stack": {
+  "fc_url": "https://forkcommons.org/workshop.html#earlier-tools-kept-for-the-record",
+  "homepage": "https://scottconverse.github.io/stack/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "claude-code",
+   "installer",
+   "agent-skills",
+   "hooks",
+   "developer-tools",
+   "ai-agents"
+  ],
+  "first_sentence": "This archived first-generation Claude Code tool bundle is read-only and superseded by claude-hook-kit and dev-rigor-stack-lite.",
+  "note": "Archived: GitHub needs unarchive before topics/description/homepage can be edited."
+ },
+ "scottconverse/tampercheck": {
+  "fc_url": "https://forkcommons.org/projects/tampercheck.html",
+  "homepage": "https://forkcommons.org/projects/tampercheck.html",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "testing",
+   "code-review",
+   "ai-agents",
+   "diff",
+   "static-analysis",
+   "ci"
+  ],
+  "first_sentence": "TamperCheck reads a code diff and tells reviewers whether the change weakened the project's own tests.",
+  "note": ""
+ },
+ "scottconverse/textflowkit": {
+  "fc_url": "https://forkcommons.org/projects/textflowkit.html",
+  "homepage": "https://forkcommons.org/projects/textflowkit.html",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "transcription",
+   "speech-to-text",
+   "subtitles",
+   "whisper",
+   "python",
+   "vtt",
+   "srt",
+   "yt-dlp"
+  ],
+  "first_sentence": "TextFlowKit turns meeting video and audio into timestamped transcripts and subtitles for people and developers who run it locally.",
+  "note": ""
+ },
+ "scottconverse/tinkercommons": {
+  "fc_url": "https://forkcommons.org/makers.html#in-development",
+  "homepage": "https://scottconverse.github.io/tinkercommons/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "self-hosted",
+   "makerspace",
+   "membership",
+   "booking",
+   "access-control",
+   "community"
+  ],
+  "first_sentence": "TinkerCommons is an in-development management system for makerspaces and other member-run shops, covering members, waivers, badges, bookings, door access and the ledger.",
+  "note": ""
+ },
+ "scottconverse/TinkerQuarry": {
+  "fc_url": "https://forkcommons.org/makers.html#shipping-now",
+  "homepage": "https://scottconverse.github.io/TinkerQuarry/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "3d-printing",
+   "cad",
+   "openscad",
+   "local-ai",
+   "text-to-cad",
+   "slicer"
+  ],
+  "first_sentence": "TinkerQuarry is a beta local AI CAD tool for makers that turns a plain-English idea into editable, checked and sliced 3D-printable parts.",
+  "note": ""
+ },
+ "scottconverse/townrecord": {
+  "fc_url": "https://forkcommons.org/local-news.html#shipping-now",
+  "homepage": "https://scottconverse.github.io/townrecord/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "public-records",
+   "public-meetings",
+   "transcripts",
+   "local-first",
+   "llm",
+   "open-government"
+  ],
+  "first_sentence": "TownRecord is a preview tool that lets an operator publish a searchable public meeting record with links back to every source.",
+  "note": ""
+ },
+ "scottconverse/TownReporter": {
+  "fc_url": "https://forkcommons.org/projects/townreporter.html",
+  "homepage": "https://forkcommons.org/projects/townreporter.html",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "self-hosted",
+   "journalism",
+   "local-news",
+   "newsroom",
+   "transparency",
+   "mit-license"
+  ],
+  "first_sentence": "TownReporter is a civic newsroom you run yourself, with a public paper in front and an editor desk behind it.",
+  "note": ""
+ },
+ "scottconverse/tq-threads": {
+  "fc_url": "https://forkcommons.org/projects/tq-threads.html",
+  "homepage": "https://forkcommons.org/projects/tq-threads.html",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "openscad",
+   "3d-printing",
+   "screw-thread",
+   "fasteners",
+   "cad",
+   "library",
+   "auger",
+   "bolts-and-nuts"
+  ],
+  "first_sentence": "tq-threads gives OpenSCAD users clean-room, printable screw threads and hardware.",
+  "note": ""
+ },
+ "scottconverse/verdict": {
+  "fc_url": "https://forkcommons.org/projects/verdict.html",
+  "homepage": "https://forkcommons.org/projects/verdict.html",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "ai-agents",
+   "verification",
+   "claude-code",
+   "code-review",
+   "evidence",
+   "developer-tools"
+  ],
+  "first_sentence": "Verdict verifies the work of AI coding agents for developers: the agent writes claims and independent checks give the verdicts.",
+  "note": "README notes some parts still need a live host."
+ },
+ "scottconverse/verdictlite": {
+  "fc_url": "https://forkcommons.org/projects/verdictlite.html",
+  "homepage": "https://forkcommons.org/projects/verdictlite.html",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "ai-agents",
+   "claude-code",
+   "codex",
+   "testing",
+   "cli",
+   "git"
+  ],
+  "first_sentence": "VerdictLite is an early-stage command-line tool that makes Claude Code or Codex run your checks before it stops.",
+  "note": "README says Early stage (0.1.16) while products.json says released."
+ },
+ "scottconverse/visitor-audit": {
+  "fc_url": "https://forkcommons.org/workshop.html#earlier-tools-kept-for-the-record",
+  "homepage": "https://scottconverse.github.io/visitor-audit/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "agent-skills",
+   "claude-code",
+   "link-checker",
+   "qa",
+   "documentation-tool",
+   "claude"
+  ],
+  "first_sentence": "This archived Claude skill checked public pages the way a first-time visitor sees them, and now lives in dev-rigor-stack-lite as visitor-audit-lite.",
+  "note": "Archived: GitHub needs unarchive before topics/description/homepage can be edited."
+ },
+ "scottconverse/WorkflowWright": {
+  "fc_url": "https://forkcommons.org/projects/workflowwright.html",
+  "homepage": "https://forkcommons.org/projects/workflowwright.html",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "ai-agents",
+   "workflow-design",
+   "agent-skills",
+   "claude-code",
+   "codex",
+   "yaml"
+  ],
+  "first_sentence": "WorkflowWright helps people design agent workflows that assign each step to code, an agent or a person from one spec file.",
+  "note": ""
+ },
+ "townlight/311": {
+  "fc_url": "https://forkcommons.org/townlight.html#shipping-now",
+  "homepage": "https://townlight.org/products/311/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "self-hosted",
+   "service-requests",
+   "open311",
+   "govtech",
+   "fastapi"
+  ],
+  "first_sentence": "Townlight 311, in the Townlight for Windows public beta, handles resident service requests for city staff with privacy-aware tracking and Open311-compatible exchange.",
+  "note": ""
+ },
+ "townlight/access": {
+  "fc_url": "https://forkcommons.org/townlight.html#shipping-now",
+  "homepage": "https://townlight.org/products/access/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "self-hosted",
+   "accessibility",
+   "plain-language",
+   "translation",
+   "govtech"
+  ],
+  "first_sentence": "Townlight Access, in the Townlight for Windows public beta, helps town staff review publications for accessibility and draft plain-language rewrites and translations, with a record of the check.",
+  "note": ""
+ },
+ "townlight/boards": {
+  "fc_url": "https://forkcommons.org/townlight.html#shipping-now",
+  "homepage": "https://townlight.org/products/boards/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "self-hosted",
+   "boards-commissions",
+   "attendance",
+   "govtech",
+   "fastapi"
+  ],
+  "first_sentence": "Townlight Boards, in the Townlight for Windows public beta, helps town staff track board rosters, member terms, vacancies and attendance.",
+  "note": ""
+ },
+ "townlight/budget": {
+  "fc_url": "https://forkcommons.org/townlight.html#shipping-now",
+  "homepage": "https://townlight.org/products/budget/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "self-hosted",
+   "municipal-budget",
+   "public-hearing",
+   "govtech",
+   "fastapi"
+  ],
+  "first_sentence": "Townlight Budget, packaged with the Townlight Windows beta, helps city staff review budgets, prepare hearing packets and record the adopted budget.",
+  "note": ""
+ },
+ "townlight/comms": {
+  "fc_url": "https://forkcommons.org/townlight.html#shipping-now",
+  "homepage": "https://townlight.org/products/comms/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "self-hosted",
+   "communications",
+   "publishing",
+   "govtech",
+   "fastapi"
+  ],
+  "first_sentence": "Townlight Communications, in the Townlight for Windows public beta, helps city staff draft, approve, schedule, correct and archive public communications with the source trail attached.",
+  "note": ""
+ },
+ "townlight/contracts": {
+  "fc_url": "https://forkcommons.org/townlight.html#shipping-now",
+  "homepage": "https://townlight.org/products/contracts/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "self-hosted",
+   "contract-management",
+   "municipal",
+   "govtech",
+   "fastapi"
+  ],
+  "first_sentence": "Townlight Contracts, in the Townlight for Windows public beta, gives town staff a register of agreements, vendors, responsible staff, signed PDFs and renewal dates.",
+  "note": ""
+ },
+ "townlight/core": {
+  "fc_url": "https://forkcommons.org/core.html#components",
+  "homepage": "https://townlight.org/products/core/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "self-hosted",
+   "municipal-software",
+   "fastapi",
+   "local-llm",
+   "ollama",
+   "python"
+  ],
+  "first_sentence": "Townlight Core, in the Townlight for Windows public beta, provides the shared accounts, audit trail, retained originals and local runtime used by Townlight products.",
+  "note": ""
+ },
+ "townlight/court": {
+  "fc_url": "https://forkcommons.org/townlight.html#parked-prototypes-not-in-the-windows-release",
+  "homepage": "https://townlight.org/products/court/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "self-hosted",
+   "municipal-court",
+   "legal-tech",
+   "govtech",
+   "prototype"
+  ],
+  "first_sentence": "Townlight Courts is a parked prototype, not part of the released suite, for cited procedure answers and hearing prep by municipal court clerks.",
+  "note": "Parked foundation, outside the released Windows suite; README historical text cites Windows 1.8.1.1."
+ },
+ "townlight/data": {
+  "fc_url": "https://forkcommons.org/townlight.html#shipping-now",
+  "homepage": "https://townlight.org/products/data/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "self-hosted",
+   "open-data",
+   "ckan",
+   "csv",
+   "govtech"
+  ],
+  "first_sentence": "Townlight Data, in the Townlight for Windows public beta, lets town staff review datasets, publish approved CSV and JSON files, and correct or withdraw them.",
+  "note": ""
+ },
+ "townlight/elections": {
+  "fc_url": "https://forkcommons.org/townlight.html#shipping-now",
+  "homepage": "https://townlight.org/products/elections/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "self-hosted",
+   "elections",
+   "checklists",
+   "govtech",
+   "fastapi"
+  ],
+  "first_sentence": "Townlight Elections, in the Townlight for Windows public beta, gives town staff election checklists and guidance with cited official sources and separate approval, and it is not a voting system.",
+  "note": ""
+ },
+ "townlight/grants": {
+  "fc_url": "https://forkcommons.org/townlight.html#shipping-now",
+  "homepage": "https://townlight.org/products/grants/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "self-hosted",
+   "grant-management",
+   "compliance",
+   "govtech",
+   "fastapi"
+  ],
+  "first_sentence": "Townlight Grants, packaged with the Townlight Windows beta, helps town staff manage awards, deadlines and closeout.",
+  "note": ""
+ },
+ "townlight/hr": {
+  "fc_url": "https://forkcommons.org/townlight.html#parked-prototypes-not-in-the-windows-release",
+  "homepage": "https://townlight.org/products/hr/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "self-hosted",
+   "human-resources",
+   "policy",
+   "govtech",
+   "prototype"
+  ],
+  "first_sentence": "Townlight HR is a parked prototype, not part of the released suite, for personnel-policy lookups and handbook summaries by city staff.",
+  "note": "Parked foundation, outside the released Windows suite; README historical text cites Windows 1.8.1.1."
+ },
+ "townlight/inspect": {
+  "fc_url": "https://forkcommons.org/townlight.html#shipping-now",
+  "homepage": "https://townlight.org/products/inspections/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "self-hosted",
+   "inspections",
+   "field-data",
+   "govtech",
+   "fastapi"
+  ],
+  "first_sentence": "Townlight Inspections is a preview module for town inspectors that preserves field evidence and requires review of every draft finding.",
+  "note": ""
+ },
+ "townlight/legal": {
+  "fc_url": "https://forkcommons.org/townlight.html#parked-prototypes-not-in-the-windows-release",
+  "homepage": "https://townlight.org/products/legal/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "self-hosted",
+   "legal-research",
+   "legal-tech",
+   "govtech",
+   "prototype"
+  ],
+  "first_sentence": "Townlight Legal is a parked prototype, not part of the released suite, for privilege-aware, citation-first research across city records.",
+  "note": "Parked foundation, outside the released Windows suite; README historical text cites Windows 1.8.1.1."
+ },
+ "townlight/library": {
+  "fc_url": "https://forkcommons.org/townlight.html#shipping-now",
+  "homepage": "https://townlight.org/products/library/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "self-hosted",
+   "libraries",
+   "public-programs",
+   "govtech",
+   "fastapi"
+  ],
+  "first_sentence": "Townlight Library, in the Townlight for Windows public beta, lets library staff approve public program information, publish it through Communications and archive it in Records.",
+  "note": ""
+ },
+ "townlight/meetings": {
+  "fc_url": "https://forkcommons.org/townlight.html#shipping-now",
+  "homepage": "https://townlight.org/products/meetings/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "self-hosted",
+   "public-meetings",
+   "agendas",
+   "minutes",
+   "govtech"
+  ],
+  "first_sentence": "Townlight Meetings, in the Townlight for Windows public beta, keeps agendas, packets, motions, votes and minutes together with their evidence for clerks and council staff.",
+  "note": ""
+ },
+ "townlight/notice": {
+  "fc_url": "https://forkcommons.org/townlight.html#shipping-now",
+  "homepage": "https://townlight.org/products/notice/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "self-hosted",
+   "public-notices",
+   "legal-notices",
+   "govtech",
+   "fastapi"
+  ],
+  "first_sentence": "Townlight Notice, in the Townlight for Windows public beta, helps town staff manage hearing, legal and bid notices with deadlines, channels and proof of publication.",
+  "note": ""
+ },
+ "townlight/ordinances": {
+  "fc_url": "https://forkcommons.org/townlight.html#shipping-now",
+  "homepage": "https://townlight.org/products/code/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "self-hosted",
+   "municipal-code",
+   "ordinances",
+   "govtech",
+   "fastapi"
+  ],
+  "first_sentence": "Townlight Code, in the Townlight for Windows public beta, gives towns a municipal code with every section traced to its source and history.",
+  "note": ""
+ },
+ "townlight/parks": {
+  "fc_url": "https://forkcommons.org/townlight.html#shipping-now",
+  "homepage": "https://townlight.org/products/parks/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "self-hosted",
+   "parks-and-recreation",
+   "reservations",
+   "govtech",
+   "fastapi"
+  ],
+  "first_sentence": "Townlight Parks, in the Townlight for Windows public beta, handles parks facilities, reservations, programs, enrollment and maintenance for town staff and residents.",
+  "note": ""
+ },
+ "townlight/permit": {
+  "fc_url": "https://forkcommons.org/townlight.html#shipping-now",
+  "homepage": "https://townlight.org/products/permitting/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "self-hosted",
+   "permitting",
+   "permits",
+   "govtech",
+   "fastapi"
+  ],
+  "first_sentence": "Townlight Permit, in the Townlight for Windows public beta, prepares a complete, cited permit intake for staff review.",
+  "note": ""
+ },
+ "townlight/plan": {
+  "fc_url": "https://forkcommons.org/townlight.html#shipping-now",
+  "homepage": "https://townlight.org/products/planning/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "self-hosted",
+   "urban-planning",
+   "comprehensive-plan",
+   "govtech",
+   "fastapi"
+  ],
+  "first_sentence": "Townlight Plan, in the Townlight for Windows public beta, helps town planning staff connect adopted policy, analysis and progress.",
+  "note": ""
+ },
+ "townlight/procure": {
+  "fc_url": "https://forkcommons.org/townlight.html#shipping-now",
+  "homepage": "https://townlight.org/products/procurement/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "self-hosted",
+   "procurement",
+   "rfp",
+   "govtech",
+   "fastapi"
+  ],
+  "first_sentence": "Townlight Procurement, in the Townlight for Windows public beta, helps town staff handle RFP workpapers, proposal summaries, scoring, award decisions and contract drafts.",
+  "note": ""
+ },
+ "townlight/quorumrelay": {
+  "fc_url": "https://forkcommons.org/core.html#components",
+  "homepage": "https://townlight.org/quorumrelay/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "public-records",
+   "data-connectors",
+   "python",
+   "typescript"
+  ],
+  "first_sentence": "QuorumRelay is a preview connector engine that helps developers retrieve public records from systems towns already use, with the source attached.",
+  "note": "Dev prerelease 0.1.0.dev15."
+ },
+ "townlight/safety": {
+  "fc_url": "https://forkcommons.org/townlight.html#parked-prototypes-not-in-the-windows-release",
+  "homepage": "https://townlight.org/products/safety/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "self-hosted",
+   "public-safety",
+   "training",
+   "govtech",
+   "prototype"
+  ],
+  "first_sentence": "Townlight Safety is an unpublished candidate, not ready for production, for public-safety administrative support such as SOP answers, training and public information drafts.",
+  "note": "Contradiction: products.json says parked, README says unpublished candidate included in Windows 1.13.0.3 (backup and restore proof pending)."
+ },
+ "townlight/station": {
+  "fc_url": "https://forkcommons.org/townlight.html#shipping-now",
+  "homepage": "https://townlight.org/products/station/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "self-hosted",
+   "public-meetings",
+   "recording",
+   "video",
+   "govtech"
+  ],
+  "first_sentence": "Townlight Station, in the Townlight for Windows public beta, captures public meetings for town staff and preserves the recording as evidence.",
+  "note": ""
+ },
+ "townlight/sunshine": {
+  "fc_url": "https://forkcommons.org/townlight.html#shipping-now",
+  "homepage": "https://townlight.org/products/records/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "self-hosted",
+   "public-records",
+   "records-requests",
+   "foia",
+   "govtech"
+  ],
+  "first_sentence": "Townlight Records, in the Townlight for Windows public beta, takes clerks from a public records request to a reviewed release with private attachments and verified downloads.",
+  "note": "README headline still says Windows 1.13.0.2 is current; siblings say 1.13.0.3."
+ },
+ "townlight/utility": {
+  "fc_url": "https://forkcommons.org/townlight.html#shipping-now",
+  "homepage": "https://townlight.org/products/utility/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "self-hosted",
+   "utilities",
+   "customer-service",
+   "govtech",
+   "fastapi"
+  ],
+  "first_sentence": "Townlight Utilities, in the Townlight for Windows public beta, helps town staff send cited payment-assistance replies on the original 311 case.",
+  "note": ""
+ },
+ "townlight/zone": {
+  "fc_url": "https://forkcommons.org/townlight.html#shipping-now",
+  "homepage": "https://townlight.org/products/zoning/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "self-hosted",
+   "zoning",
+   "parcels",
+   "govtech",
+   "fastapi"
+  ],
+  "first_sentence": "Townlight Zoning, in the Townlight for Windows public beta, puts parcel context and cited rules in one review for town staff.",
+  "note": ""
+ },
+ "townlight/townlight": {
+  "fc_url": "https://townlight.org/",
+  "homepage": "https://townlight.org/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "self-hosted",
+   "govtech",
+   "windows",
+   "townlight"
+  ],
+  "first_sentence": "",
+  "note": "not a listed product: topics and website only, no README or site edit"
+ },
+ "townlight/townlight.github.io": {
+  "fc_url": "https://townlight.org/",
+  "homepage": "https://townlight.org/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "govtech",
+   "townlight",
+   "documentation",
+   "website"
+  ],
+  "first_sentence": "",
+  "note": "not a listed product: topics and website only, no README or site edit"
+ },
+ "townlight/.github": {
+  "fc_url": "https://townlight.org/",
+  "homepage": "https://townlight.org/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "local-government",
+   "govtech",
+   "townlight",
+   "organization-profile"
+  ],
+  "first_sentence": "",
+  "note": "not a listed product: topics and website only, no README or site edit"
+ },
+ "townlight/third-party": {
+  "fc_url": "https://townlight.org/",
+  "homepage": "https://townlight.org/",
+  "topics": [
+   "fork-commons",
+   "civic-tech",
+   "local-government",
+   "govtech",
+   "townlight",
+   "third-party"
+  ],
+  "first_sentence": "",
+  "note": "not a listed product: topics and website only, no README or site edit"
+ },
+ "forkcommons/.github": {
+  "fc_url": "https://forkcommons.org/",
+  "homepage": "https://forkcommons.org/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "nonprofit",
+   "organization-profile",
+   "community"
+  ],
+  "first_sentence": "",
+  "note": "not a listed product: topics and website only, no README or site edit"
+ },
+ "forkcommons/forkcommons.org": {
+  "fc_url": "https://forkcommons.org/",
+  "homepage": "https://forkcommons.org/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "civic-tech",
+   "nonprofit",
+   "website",
+   "github-pages",
+   "community"
+  ],
+  "first_sentence": "",
+  "note": "not a listed product: topics and website only, no README or site edit"
+ },
+ "forkcommons/towncompute-third-party": {
+  "fc_url": "https://forkcommons.org/projects/",
+  "homepage": "https://forkcommons.org/projects/",
+  "topics": [
+   "fork-commons",
+   "self-hosted",
+   "local-ai",
+   "towncompute",
+   "third-party",
+   "community-ai"
+  ],
+  "first_sentence": "",
+  "note": "not a listed product: topics and website only, no README or site edit"
+ },
+ "forkcommons/time-will-bill": {
+  "fc_url": "https://forkcommons.org/projects/",
+  "homepage": "https://forkcommons.org/projects/",
+  "topics": [
+   "fork-commons",
+   "open-source",
+   "time-tracking",
+   "billing",
+   "invoicing",
+   "self-hosted"
+  ],
+  "first_sentence": "",
+  "note": "not a listed product: topics and website only, no README or site edit"
+ }
+}
