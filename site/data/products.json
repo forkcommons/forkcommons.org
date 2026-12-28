@@ -7,12 +7,12 @@
       "for": "Town halls, clerks, planners and public media stations",
       "summary": "A municipal operations suite of 22 modules on a shared Core: records, meetings, code, zoning, planning, permits, inspections, notices, boards, contracts, procurement, budgets, grants, open data, accessibility, meeting recording, 311 service requests, city communications, parks, utility payment assistance, library programs and election information. Installed on the town's own computer and run by its own staff.",
       "org": "https://github.com/townlight",
-      "version": "1.13.0.2",
-      "site": "https://townlight.github.io/",
+      "version": "1.13.0.3",
+      "site": "https://townlight.org/",
       "release": {
-        "label": "TownLight Windows public beta 1.13.0.2",
-        "url": "https://github.com/townlight/townlight/releases/tag/townlight-windows-v1.13.0.2",
-        "summary": "Published December 22, 2026. A repair release. If the city's PostgreSQL database cannot be opened for Utilities, Library or Elections, that department now says it is unavailable instead of quietly opening an older local file. A slow page load no longer replaces the draft or item you selected. A fresh installation and upgrades from 1.10.0.1, 1.11.0.1, 1.12.0.1 and 1.13.0.1 passed on the exact signed installer, with synthetic data."
+        "label": "TownLight Windows public beta 1.13.0.3",
+        "url": "https://github.com/townlight/townlight/releases/tag/townlight-windows-v1.13.0.3",
+        "summary": "Published December 27, 2026. A feature update. Clerks can bring in public records requests from email files, lists or a read-only mailbox, count due dates under Colorado and Massachusetts records law, and draft, approve and send answers. Local AI help to find repeat requests is optional and off until an administrator turns it on. A fresh installation and an upgrade from 1.13.0.2 passed on the exact signed installer, with synthetic data. Live Microsoft 365 or Google mailbox sign-in has not been tried."
       },
       "blaze": "circle"
     },
@@ -60,8 +60,8 @@
       "line": "From request intake to a reviewed release, with private attachments and verified staff downloads.",
       "status": "beta",
       "repo": "https://github.com/townlight/sunshine",
-      "docs": "https://townlight.github.io/manuals/records.html",
-      "site": "https://townlight.github.io/products/records/",
+      "docs": "https://townlight.org/manuals/records.html",
+      "site": "https://townlight.org/products/records/",
       "localAI": "Optional local model on the town's own computer. Works without AI too"
     },
     {
@@ -70,8 +70,8 @@
       "line": "Agendas, packets, motions, votes and minutes kept together with their evidence.",
       "status": "beta",
       "repo": "https://github.com/townlight/meetings",
-      "docs": "https://townlight.github.io/manuals/meetings.html",
-      "site": "https://townlight.github.io/products/meetings/",
+      "docs": "https://townlight.org/manuals/meetings.html",
+      "site": "https://townlight.org/products/meetings/",
       "localAI": "Optional local model on the town's own computer. Works without AI too"
     },
     {
@@ -80,8 +80,8 @@
       "line": "The municipal code with every section traced to its source and history.",
       "status": "beta",
       "repo": "https://github.com/townlight/ordinances",
-      "docs": "https://townlight.github.io/manuals/code.html",
-      "site": "https://townlight.github.io/products/code/",
+      "docs": "https://townlight.org/manuals/code.html",
+      "site": "https://townlight.org/products/code/",
       "localAI": "Optional local model on the town's own computer. Works without AI too"
     },
     {
@@ -90,8 +90,8 @@
       "line": "Parcel context and cited rules in one review.",
       "status": "beta",
       "repo": "https://github.com/townlight/zone",
-      "docs": "https://townlight.github.io/manuals/zoning.html",
-      "site": "https://townlight.github.io/products/zoning/",
+      "docs": "https://townlight.org/manuals/zoning.html",
+      "site": "https://townlight.org/products/zoning/",
       "localAI": "Optional local model on the town's own computer. Works without AI too"
     },
     {
@@ -100,8 +100,8 @@
       "line": "Connects adopted policy, analysis and progress.",
       "status": "beta",
       "repo": "https://github.com/townlight/plan",
-      "docs": "https://townlight.github.io/manuals/planning.html",
-      "site": "https://townlight.github.io/products/planning/",
+      "docs": "https://townlight.org/manuals/planning.html",
+      "site": "https://townlight.org/products/planning/",
       "localAI": "Optional local model on the town's own computer. Works without AI too"
     },
     {
@@ -110,8 +110,8 @@
       "line": "A complete, cited permit intake ready for staff review.",
       "status": "beta",
       "repo": "https://github.com/townlight/permit",
-      "docs": "https://townlight.github.io/manuals/permitting.html",
-      "site": "https://townlight.github.io/products/permitting/",
+      "docs": "https://townlight.org/manuals/permitting.html",
+      "site": "https://townlight.org/products/permitting/",
       "localAI": "Optional local model on the town's own computer. Works without AI too"
     },
     {
@@ -120,8 +120,8 @@
       "line": "Field evidence preserved and every draft finding reviewed.",
       "status": "preview",
       "repo": "https://github.com/townlight/inspect",
-      "docs": "https://townlight.github.io/manuals/inspections.html",
-      "site": "https://townlight.github.io/products/inspections/",
+      "docs": "https://townlight.org/manuals/inspections.html",
+      "site": "https://townlight.org/products/inspections/",
       "localAI": "Optional local model on the town's own computer. Works without AI too"
     },
     {
@@ -131,8 +131,8 @@
       "line": "Captures the public meeting and preserves its recording as evidence.",
       "status": "beta",
       "repo": "https://github.com/townlight/station",
-      "docs": "https://townlight.github.io/manuals/station.html",
-      "site": "https://townlight.github.io/products/station/",
+      "docs": "https://townlight.org/manuals/station.html",
+      "site": "https://townlight.org/products/station/",
       "localAI": "Optional local model on the town's own computer. Works without AI too"
     },
     {
@@ -141,8 +141,8 @@
       "line": "Accessibility and publication review, plain-language rewrites and translation drafts, with a record proving you checked.",
       "status": "beta",
       "repo": "https://github.com/townlight/access",
-      "docs": "https://townlight.github.io/manuals/access.html",
-      "site": "https://townlight.github.io/products/access/",
+      "docs": "https://townlight.org/manuals/access.html",
+      "site": "https://townlight.org/products/access/",
       "localAI": "Optional local model on the town's own computer. Works without AI too"
     },
     {
@@ -151,8 +151,8 @@
       "line": "Hearing, legal and bid notices with deadlines, channels and proof of publication.",
       "status": "beta",
       "repo": "https://github.com/townlight/notice",
-      "docs": "https://townlight.github.io/manuals/notice.html",
-      "site": "https://townlight.github.io/products/notice/",
+      "docs": "https://townlight.org/manuals/notice.html",
+      "site": "https://townlight.org/products/notice/",
       "localAI": "Optional local model on the town's own computer. Works without AI too"
     },
     {
@@ -161,7 +161,7 @@
       "line": "Board rosters, member terms, vacancies and attendance.",
       "status": "beta",
       "repo": "https://github.com/townlight/boards",
-      "site": "https://townlight.github.io/products/boards/",
+      "site": "https://townlight.org/products/boards/",
       "localAI": "Optional local model on the town's own computer. Works without AI too"
     },
     {
@@ -170,7 +170,7 @@
       "line": "A register of agreements, vendors, responsible staff, signed PDFs and renewal dates, linked to Procurement awards.",
       "status": "beta",
       "repo": "https://github.com/townlight/contracts",
-      "site": "https://townlight.github.io/products/contracts/",
+      "site": "https://townlight.org/products/contracts/",
       "localAI": "Optional local model on the town's own computer. Works without AI too"
     },
     {
@@ -179,7 +179,7 @@
       "line": "RFP workpapers, proposal summaries, staff scoring, recorded award decisions and linked contract drafts.",
       "status": "beta",
       "repo": "https://github.com/townlight/procure",
-      "site": "https://townlight.github.io/products/procurement/",
+      "site": "https://townlight.org/products/procurement/",
       "localAI": "Optional local model on the town's own computer. Works without AI too"
     },
     {
@@ -188,8 +188,8 @@
       "line": "Resident service requests with privacy-aware tracking, staff workflow, notifications and Open311-compatible exchange.",
       "status": "beta",
       "repo": "https://github.com/townlight/311",
-      "site": "https://townlight.github.io/products/311/",
-      "docs": "https://townlight.github.io/manuals/311.html"
+      "site": "https://townlight.org/products/311/",
+      "docs": "https://townlight.org/manuals/311.html"
     },
     {
       "name": "Budget",
@@ -197,7 +197,7 @@
       "line": "Staff can review budgets, prepare a public hearing packet, record the adopted budget, and publish it through Data.",
       "status": "beta",
       "repo": "https://github.com/townlight/budget",
-      "site": "https://townlight.github.io/products/budget/",
+      "site": "https://townlight.org/products/budget/",
       "docs": "https://github.com/townlight/budget/blob/main/USER-MANUAL.md"
     },
     {
@@ -206,8 +206,8 @@
       "line": "Draft, review, approve, schedule, correct and archive city communications, with the source trail attached.",
       "status": "beta",
       "repo": "https://github.com/townlight/comms",
-      "site": "https://townlight.github.io/products/comms/",
-      "docs": "https://townlight.github.io/manuals/communications.html"
+      "site": "https://townlight.org/products/comms/",
+      "docs": "https://townlight.org/manuals/communications.html"
     },
     {
       "name": "Courts",
@@ -215,7 +215,7 @@
       "line": "Cited procedure answers and hearing prep for municipal court clerks.",
       "status": "parked",
       "repo": "https://github.com/townlight/court",
-      "site": "https://townlight.github.io/products/court/"
+      "site": "https://townlight.org/products/court/"
     },
     {
       "name": "Data",
@@ -223,7 +223,7 @@
       "line": "Staff can review datasets, publish approved CSV and JSON files, and correct or withdraw published data.",
       "status": "beta",
       "repo": "https://github.com/townlight/data",
-      "site": "https://townlight.github.io/products/data/",
+      "site": "https://townlight.org/products/data/",
       "docs": "https://github.com/townlight/data/blob/main/USER-MANUAL.md"
     },
     {
@@ -232,8 +232,8 @@
       "line": "Election checklists and guidance with a cited official source, a separate official approval and published corrections.",
       "status": "beta",
       "repo": "https://github.com/townlight/elections",
-      "site": "https://townlight.github.io/products/elections/",
-      "docs": "https://townlight.github.io/manuals/elections.html"
+      "site": "https://townlight.org/products/elections/",
+      "docs": "https://townlight.org/manuals/elections.html"
     },
     {
       "name": "Grants",
@@ -241,7 +241,7 @@
       "line": "Staff can manage awards, deadlines, and closeout with links to budget, contracts, and records.",
       "status": "beta",
       "repo": "https://github.com/townlight/grants",
-      "site": "https://townlight.github.io/products/grants/",
+      "site": "https://townlight.org/products/grants/",
       "docs": "https://github.com/townlight/grants/blob/main/USER-MANUAL.md"
     },
     {
@@ -250,7 +250,7 @@
       "line": "Personnel-policy lookups and handbook summaries.",
       "status": "parked",
       "repo": "https://github.com/townlight/hr",
-      "site": "https://townlight.github.io/products/hr/"
+      "site": "https://townlight.org/products/hr/"
     },
     {
       "name": "Legal",
@@ -258,7 +258,7 @@
       "line": "Privilege-aware, citation-first research across city records.",
       "status": "parked",
       "repo": "https://github.com/townlight/legal",
-      "site": "https://townlight.github.io/products/legal/"
+      "site": "https://townlight.org/products/legal/"
     },
     {
       "name": "Library",
@@ -266,8 +266,8 @@
       "line": "Approved public program information, published through Communications and archived in Records.",
       "status": "beta",
       "repo": "https://github.com/townlight/library",
-      "site": "https://townlight.github.io/products/library/",
-      "docs": "https://townlight.github.io/manuals/library.html"
+      "site": "https://townlight.org/products/library/",
+      "docs": "https://townlight.org/manuals/library.html"
     },
     {
       "name": "Parks",
@@ -275,8 +275,8 @@
       "line": "Parks facilities, reservations, programs, enrollment and maintenance.",
       "status": "beta",
       "repo": "https://github.com/townlight/parks",
-      "site": "https://townlight.github.io/products/parks/",
-      "docs": "https://townlight.github.io/manuals/parks.html"
+      "site": "https://townlight.org/products/parks/",
+      "docs": "https://townlight.org/manuals/parks.html"
     },
     {
       "name": "Safety",
@@ -284,7 +284,7 @@
       "line": "Public-safety administrative support: SOP answers, training and PIO drafts.",
       "status": "parked",
       "repo": "https://github.com/townlight/safety",
-      "site": "https://townlight.github.io/products/safety/"
+      "site": "https://townlight.org/products/safety/"
     },
     {
       "name": "Utilities",
@@ -292,8 +292,8 @@
       "line": "Cited payment-assistance replies on the original 311 case, sent to the resident by tracker and email.",
       "status": "beta",
       "repo": "https://github.com/townlight/utility",
-      "site": "https://townlight.github.io/products/utility/",
-      "docs": "https://townlight.github.io/manuals/utility.html"
+      "site": "https://townlight.org/products/utility/",
+      "docs": "https://townlight.org/manuals/utility.html"
     },
     {
       "name": "TownReporter",
@@ -605,7 +605,7 @@
       "status": "preview",
       "version": "0.1.0.dev15",
       "repo": "https://github.com/townlight/quorumrelay",
-      "site": "https://townlight.github.io/quorumrelay/",
+      "site": "https://townlight.org/quorumrelay/",
       "usedBy": [
         "townlight",
         "local-news"
@@ -631,11 +631,11 @@
       "line": "Shared accounts, audit trail, retained originals and a local runtime for every TownLight product.",
       "status": "beta",
       "repo": "https://github.com/townlight/core",
-      "docs": "https://townlight.github.io/manuals/core.html",
+      "docs": "https://townlight.org/manuals/core.html",
       "usedBy": [
         "townlight"
       ],
-      "site": "https://townlight.github.io/products/core/",
+      "site": "https://townlight.org/products/core/",
       "localAI": "Optional local model on the town's own computer. Works without AI too"
     },
     {

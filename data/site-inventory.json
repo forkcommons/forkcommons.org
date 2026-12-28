@@ -554,210 +554,210 @@
   },
   {
     "repo": "townlight/311",
-    "url": "https://townlight.github.io/products/311/",
+    "url": "https://townlight.org/products/311/",
     "host": "github-pages",
     "status": "built-new",
     "checked": "2026-11-19"
   },
   {
     "repo": "townlight/access",
-    "url": "https://townlight.github.io/products/access/",
+    "url": "https://townlight.org/products/access/",
     "host": "github-pages",
     "status": "verified",
     "checked": "2026-11-19"
   },
   {
     "repo": "townlight/boards",
-    "url": "https://townlight.github.io/products/boards/",
+    "url": "https://townlight.org/products/boards/",
     "host": "github-pages",
     "status": "verified",
     "checked": "2026-11-19"
   },
   {
     "repo": "townlight/budget",
-    "url": "https://townlight.github.io/products/budget/",
+    "url": "https://townlight.org/products/budget/",
     "host": "github-pages",
     "status": "built-new",
     "checked": "2026-11-19"
   },
   {
     "repo": "townlight/comms",
-    "url": "https://townlight.github.io/products/comms/",
+    "url": "https://townlight.org/products/comms/",
     "host": "github-pages",
     "status": "built-new",
     "checked": "2026-11-19"
   },
   {
     "repo": "townlight/contracts",
-    "url": "https://townlight.github.io/products/contracts/",
+    "url": "https://townlight.org/products/contracts/",
     "host": "github-pages",
     "status": "verified",
     "checked": "2026-11-19"
   },
   {
     "repo": "townlight/core",
-    "url": "https://townlight.github.io/products/core/",
+    "url": "https://townlight.org/products/core/",
     "host": "github-pages",
     "status": "verified",
     "checked": "2026-11-19"
   },
   {
     "repo": "townlight/court",
-    "url": "https://townlight.github.io/products/court/",
+    "url": "https://townlight.org/products/court/",
     "host": "github-pages",
     "status": "built-new",
     "checked": "2026-11-19"
   },
   {
     "repo": "townlight/data",
-    "url": "https://townlight.github.io/products/data/",
+    "url": "https://townlight.org/products/data/",
     "host": "github-pages",
     "status": "built-new",
     "checked": "2026-11-19"
   },
   {
     "repo": "townlight/elections",
-    "url": "https://townlight.github.io/products/elections/",
+    "url": "https://townlight.org/products/elections/",
     "host": "github-pages",
     "status": "built-new",
     "checked": "2026-11-19"
   },
   {
     "repo": "townlight/grants",
-    "url": "https://townlight.github.io/products/grants/",
+    "url": "https://townlight.org/products/grants/",
     "host": "github-pages",
     "status": "built-new",
     "checked": "2026-11-19"
   },
   {
     "repo": "townlight/hr",
-    "url": "https://townlight.github.io/products/hr/",
+    "url": "https://townlight.org/products/hr/",
     "host": "github-pages",
     "status": "built-new",
     "checked": "2026-11-19"
   },
   {
     "repo": "townlight/inspect",
-    "url": "https://townlight.github.io/products/inspections/",
+    "url": "https://townlight.org/products/inspections/",
     "host": "github-pages",
     "status": "verified",
     "checked": "2026-11-19"
   },
   {
     "repo": "townlight/legal",
-    "url": "https://townlight.github.io/products/legal/",
+    "url": "https://townlight.org/products/legal/",
     "host": "github-pages",
     "status": "built-new",
     "checked": "2026-11-19"
   },
   {
     "repo": "townlight/library",
-    "url": "https://townlight.github.io/products/library/",
+    "url": "https://townlight.org/products/library/",
     "host": "github-pages",
     "status": "built-new",
     "checked": "2026-11-19"
   },
   {
     "repo": "townlight/meetings",
-    "url": "https://townlight.github.io/products/meetings/",
+    "url": "https://townlight.org/products/meetings/",
     "host": "github-pages",
     "status": "verified",
     "checked": "2026-11-19"
   },
   {
     "repo": "townlight/notice",
-    "url": "https://townlight.github.io/products/notice/",
+    "url": "https://townlight.org/products/notice/",
     "host": "github-pages",
     "status": "verified",
     "checked": "2026-11-19"
   },
   {
     "repo": "townlight/ordinances",
-    "url": "https://townlight.github.io/products/code/",
+    "url": "https://townlight.org/products/code/",
     "host": "github-pages",
     "status": "verified",
     "checked": "2026-11-19"
   },
   {
     "repo": "townlight/parks",
-    "url": "https://townlight.github.io/products/parks/",
+    "url": "https://townlight.org/products/parks/",
     "host": "github-pages",
     "status": "built-new",
     "checked": "2026-11-19"
   },
   {
     "repo": "townlight/permit",
-    "url": "https://townlight.github.io/products/permitting/",
+    "url": "https://townlight.org/products/permitting/",
     "host": "github-pages",
     "status": "verified",
     "checked": "2026-11-19"
   },
   {
     "repo": "townlight/plan",
-    "url": "https://townlight.github.io/products/planning/",
+    "url": "https://townlight.org/products/planning/",
     "host": "github-pages",
     "status": "verified",
     "checked": "2026-11-19"
   },
   {
     "repo": "townlight/procure",
-    "url": "https://townlight.github.io/products/procurement/",
+    "url": "https://townlight.org/products/procurement/",
     "host": "github-pages",
     "status": "verified",
     "checked": "2026-11-19"
   },
   {
     "repo": "townlight/quorumrelay",
-    "url": "https://townlight.github.io/quorumrelay/",
+    "url": "https://townlight.org/quorumrelay/",
     "host": "github-pages",
     "status": "verified",
     "checked": "2026-11-19"
   },
   {
     "repo": "townlight/safety",
-    "url": "https://townlight.github.io/products/safety/",
+    "url": "https://townlight.org/products/safety/",
     "host": "github-pages",
     "status": "built-new",
     "checked": "2026-11-19"
   },
   {
     "repo": "townlight/station",
-    "url": "https://townlight.github.io/products/station/",
+    "url": "https://townlight.org/products/station/",
     "host": "github-pages",
     "status": "verified",
     "checked": "2026-11-19"
   },
   {
     "repo": "townlight/sunshine",
-    "url": "https://townlight.github.io/products/records/",
+    "url": "https://townlight.org/products/records/",
     "host": "github-pages",
     "status": "verified",
     "checked": "2026-11-19"
   },
   {
     "repo": "townlight/townlight",
-    "url": "https://townlight.github.io/",
+    "url": "https://townlight.org/",
     "host": "github-pages",
     "status": "verified",
     "checked": "2026-11-19"
   },
   {
     "repo": "townlight/townlight.github.io",
-    "url": "https://townlight.github.io/",
+    "url": "https://townlight.org/",
     "host": "github-pages",
     "status": "verified",
     "checked": "2026-11-19"
   },
   {
     "repo": "townlight/utility",
-    "url": "https://townlight.github.io/products/utility/",
+    "url": "https://townlight.org/products/utility/",
     "host": "github-pages",
     "status": "built-new",
     "checked": "2026-11-19"
   },
   {
     "repo": "townlight/zone",
-    "url": "https://townlight.github.io/products/zoning/",
+    "url": "https://townlight.org/products/zoning/",
     "host": "github-pages",
     "status": "verified",
     "checked": "2026-11-19"
