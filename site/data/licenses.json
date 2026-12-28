@@ -1,6 +1,7 @@
 {
   "forkcommons/CuePorch": "AGPL-3.0-or-later",
   "forkcommons/community-banking": "Apache-2.0",
+  "forkcommons/time-will-bill": "GPL-3.0",
   "forkcommons/towncompute": "AGPL-3.0",
   "scottconverse/AgentSuite": "MIT",
   "scottconverse/AgentSuiteLocal": "MIT",

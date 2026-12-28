@@ -166,6 +166,17 @@
     ],
     "needs": "You need an AI chatbot or model of your choice."
   },
+  "Time Will Bill": {
+    "title": "Self-hosted time tracking, expenses and billing: Time Will Bill",
+    "description": "Own your hours, hourly rates, receipts and client bills on one computer or office server you control. Built in Rust, TypeScript and SQLite under GPL-3.0.",
+    "summary": [
+      "Time Will Bill is a self-hosted alternative to per-seat cloud time trackers. Staff log hours from the web interface, browser toolbar extension or desktop tray app while idle prompts stay in sync across devices.",
+      "Every rate snapshot, discount, tax line and invoice total calculates in fixed-point integer money math instead of floating point, and draft invoices lock unbilled hours against double billing.",
+      "Bring existing clients, projects, rates, hours and invoices over from Harvest with the built-in importer, or keep daily backups inside one portable folder and zip archive."
+    ],
+    "needs": "Runs from signed installers for Windows x64 (server and desktop tray) and Apple Silicon macOS (arm64), or .deb, .rpm and .tar.gz packages on Linux. No Docker or external database server required. Chrome/Edge and Firefox extensions included.",
+    "docs": "https://github.com/forkcommons/time-will-bill/blob/rebuild/docs/USER-MANUAL.md"
+  },
   "Local AI layer": {
     "title": "Use local AI models on your own computer: the Fork Commons local AI layer",
     "description": "How many Fork Commons products use models on your own computer through Ollama, LM Studio or llama.cpp, with Whisper for speech-to-text.",
