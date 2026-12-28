@@ -503,6 +503,16 @@
       "site": "https://scottconverse.github.io/patentforge-prompts/"
     },
     {
+      "name": "Time Will Bill",
+      "program": "everyday",
+      "line": "Self-hosted time tracking, expenses and billing for teams, with a desktop tray timer, browser extension and Harvest migration. Runs on one SQLite file.",
+      "status": "released",
+      "version": "0.1.1",
+      "repo": "https://github.com/forkcommons/time-will-bill",
+      "site": "https://forkcommons.github.io/time-will-bill/",
+      "docs": "https://github.com/forkcommons/time-will-bill/blob/rebuild/docs/USER-MANUAL.md"
+    },
+    {
       "name": "Coffersmith",
       "program": "everyday",
       "line": "Core banking for community banks, credit unions and nonprofit-owned banks: books, teller window, loans, payments and online banking. An early prototype on synthetic data, not yet for real money.",
