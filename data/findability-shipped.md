@@ -32,3 +32,4 @@ Each code change is undone by reverting its merge commit on main.
 - forkcommons/forkcommons.org PR 42 (0dbb746): three question pages, a Questions list and footer link.
 - Cloudflare, townreporter.org, Security > Settings > AI Crawler and Agent access policies: Training and Agents set to Allow. Undo: set Training to Disallow and Agents to "Block on pages with ads", then Save.
 - Outreach: nothing sent yet. Reddit skipped by Scott's choice.
+- forkcommons/forkcommons.org PR 43 (ff44ac8): TownReporter version 0.9.1.
