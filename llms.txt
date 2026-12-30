@@ -4,6 +4,12 @@
 
 All projects: https://forkcommons.org/projects/
 
+## Questions
+
+- How can a school, library or club run its own AI? Put TownCompute on a computer you control. Your people open a web page, sign in and chat. You set the rules for who gets in and how much each person can use. Page: https://forkcommons.org/questions/run-your-own-ai.html
+- Is there free software for town meetings, agendas and minutes? Yes. Townlight Meetings is open source software that runs on a Windows computer your town controls. Page: https://forkcommons.org/questions/free-town-meeting-software.html
+- How can a small city handle public records requests on its own computers? Townlight Records keeps each request, its deadline, its files and the approved answer in one place, on a computer your city controls. Page: https://forkcommons.org/questions/public-records-requests.html
+
 ## Projects
 
 - Records (TownLight; Beta; Apache-2.0): From request intake to a reviewed release, with private attachments and verified staff downloads. Website: https://townlight.org/products/records/ | Manual: https://townlight.org/manuals/records.html | Code: https://github.com/townlight/sunshine

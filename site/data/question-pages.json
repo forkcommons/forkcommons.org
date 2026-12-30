@@ -1,0 +1,108 @@
+[
+  {
+    "slug": "run-your-own-ai",
+    "title": "How can a school, library or club run its own AI?",
+    "description": "Put TownCompute on a computer you control. Your people sign in and chat, and you set the rules.",
+    "answer": "Put TownCompute on a computer you control. Your people open a web page, sign in and chat. You set the rules for who gets in and how much each person can use.",
+    "sections": [
+      [
+        "Why do it",
+        "<p>Your people already use AI tools. Each one may have its own account, price and privacy terms. With your own hub, your organization sets one set of rules.</p>"
+      ],
+      [
+        "What you get",
+        "<ul><li>One sign-in for staff, members and guests.</li><li>A monthly allowance for each person.</li><li>Members’ saved chats are locked, so staff cannot open them. Staff chats are not locked.</li><li>A “local only” mode: no outside AI providers and no web search, so chats stay on your machines.</li></ul>"
+      ],
+      [
+        "What you need",
+        "<ul><li>A computer with Windows 10 or 11, Ubuntu 24.04 or Debian 12 (x86-64), or an Apple silicon Mac.</li><li>20 GB of free disk is advised. A computer with 8 GB of memory or less runs only small models.</li><li>A person to look after it.</li></ul>"
+      ],
+      [
+        "What to know first",
+        "<ul><li>The project is early.</li><li>Without “local only” mode, web search sends short search phrases to public search engines, and outside AI providers answer only if you allow them.</li><li>The hub reads questions in order to answer them.</li><li>Library-card sign-in is not built.</li></ul>"
+      ],
+      [
+        "Cost",
+        "<p>The software is free and open source (AGPL-3.0-or-later). You pay for your own computers, power and any outside AI provider you choose to use.</p>"
+      ]
+    ],
+    "links": [
+      [
+        "Set your organization’s rules",
+        "https://forkcommons.github.io/towncompute/governance.html"
+      ],
+      [
+        "Download TownCompute",
+        "https://github.com/forkcommons/towncompute/releases/latest"
+      ]
+    ]
+  },
+  {
+    "slug": "free-town-meeting-software",
+    "title": "Is there free software for town meetings, agendas and minutes?",
+    "description": "Yes. Townlight Meetings is open source software that runs on a Windows computer your town controls.",
+    "answer": "Yes. Townlight Meetings is open source software that runs on a Windows computer your town controls.",
+    "sections": [
+      [
+        "Why do it",
+        "<p>A meeting decision is only useful if you can find it later, with the papers behind it.</p>"
+      ],
+      [
+        "What it does",
+        "<ul><li>Attach documents and build the packet.</li><li>Capture motions, votes and actions for each agenda item.</li><li>Review and adopt minutes, then keep the agenda, packet and minutes together.</li><li>Keep proof that a notice was posted.</li></ul>"
+      ],
+      [
+        "What you need",
+        "<ul><li>A Windows computer.</li><li>A clerk. Clerks review and adopt the proceedings.</li></ul>"
+      ],
+      [
+        "What to know first",
+        "<ul><li>Townlight for Windows is a public beta. Read its acceptance and limits page before you use it.</li><li>A public website for residents, and meeting video, each need their own setup.</li></ul>"
+      ],
+      [
+        "Cost",
+        "<p>Free and open source (Apache-2.0). You pay for your own computer and staff time.</p>"
+      ]
+    ],
+    "links": [
+      [
+        "See Townlight Meetings",
+        "https://townlight.org/products/meetings/"
+      ]
+    ]
+  },
+  {
+    "slug": "public-records-requests",
+    "title": "How can a small city handle public records requests on its own computers?",
+    "description": "Townlight Records keeps each request, its deadline, its files and the approved answer in one place.",
+    "answer": "Townlight Records keeps each request, its deadline, its files and the approved answer in one place, on a computer your city controls.",
+    "sections": [
+      [
+        "Why do it",
+        "<p>A records request has a deadline. The work is easy to lose across email, shared folders and notes.</p>"
+      ],
+      [
+        "What it does",
+        "<ul><li>Record the request, the requester, the deadline and who has it.</li><li>Search your sources, link the originals and record why something is held back.</li><li>Approve the answer and keep a list of exactly what was released.</li><li>Count due dates under the Colorado and Massachusetts records laws.</li></ul>"
+      ],
+      [
+        "What you need",
+        "<ul><li>A Windows computer and named staff roles.</li></ul>"
+      ],
+      [
+        "What to know first",
+        "<ul><li>Townlight for Windows is a public beta. Try it first with a made-up request.</li><li>Staff decide what may be released. Suggestions from a local AI are drafts.</li><li>Check due dates against your own law. The software does not give legal advice.</li></ul>"
+      ],
+      [
+        "Cost",
+        "<p>Free and open source (Apache-2.0). You pay for your own computer and staff time.</p>"
+      ]
+    ],
+    "links": [
+      [
+        "See Townlight Records",
+        "https://townlight.org/products/records/"
+      ]
+    ]
+  }
+]
