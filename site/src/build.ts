@@ -281,7 +281,7 @@ const organization = {
 };
 
 // ---------- project pages ----------
-const FOOTER = '<footer class="site-footer"><div class="site-width"><div class="footer-top"><a class="wordmark" href="/"><img src="/assets/fork.svg" alt="" width="42" height="42">Fork Commons</a><nav aria-label="Footer navigation"><a href="/projects/">Projects</a><a href="/core.html">Shared core</a><a href="/workshop.html">Workshop</a><a href="/about.html">About</a><a href="/get-involved.html">Get involved</a></nav></div><div class="footer-bottom"><span>Forkcommons, a Colorado nonprofit corporation · 501(c)(3) application pending · Longmont, Colorado</span><div><a href="/get-involved.html#contact">Contact, security and privacy</a><a href="/credits.html">Image credits</a><a href="https://github.com/forkcommons">GitHub ↗</a></div></div></div></footer>';
+const FOOTER = '<footer class="site-footer"><div class="site-width"><div class="footer-top"><a class="wordmark" href="/"><img src="/assets/fork.svg" alt="" width="42" height="42">Fork Commons</a><nav aria-label="Footer navigation"><a href="/projects/">Projects</a><a href="/core.html">Shared core</a><a href="/workshop.html">Workshop</a><a href="/about.html">About</a><a href="/questions/">Questions</a><a href="/get-involved.html">Get involved</a></nav></div><div class="footer-bottom"><span>Forkcommons, a Colorado nonprofit corporation · 501(c)(3) application pending · Longmont, Colorado</span><div><a href="/get-involved.html#contact">Contact, security and privacy</a><a href="/credits.html">Image credits</a><a href="https://github.com/forkcommons">GitHub ↗</a></div></div></div></footer>';
 // The shared frame for generated pages. Paths start at "/", so it works at any depth.
 function frame(o: { title: string; description: string; kind: string; body: string; script?: string; noindex?: boolean }): string {
   return `<!doctype html>
@@ -424,6 +424,34 @@ function notFoundPage(): void {
   writeFileSync(join(out, "404.html"), frame({ title: "Page not found | Fork Commons", description: "There is no page at this address.", kind: "missing", body, noindex: true }));
 }
 
+// ---------- question pages ----------
+// Short answers to what people type into a search box. The words live in data/question-pages.json.
+interface Question { slug: string; title: string; description: string; answer: string; sections: [string, string][]; links: [string, string][] }
+const questions: Question[] = JSON.parse(readFileSync(join(root, "data", "question-pages.json"), "utf8"));
+function questionPages(): void {
+  for (const q of questions) {
+    const body = `${head('<a href="/questions/">Questions</a>', esc(q.title), esc(q.answer))}
+<section class="section"><div class="wrap"><div class="prose">
+${q.sections.map(([h, html]) => `<h2>${esc(h)}</h2>\n${html}`).join("\n")}
+<div class="actions">${q.links.map(([label, url], n) => `<a class="btn btn-${n ? "quiet" : "primary"}" href="${esc(url)}">${esc(label)}</a>`).join("")}</div>
+</div></div></section>`;
+    writePage(`questions/${q.slug}.html`, frame({ title: `${q.title} | Fork Commons`, description: q.description, kind: "project", body }), {
+      "@context": "https://schema.org", "@type": "FAQPage",
+      mainEntity: [{ "@type": "Question", name: q.title, acceptedAnswer: { "@type": "Answer", text: q.answer } }],
+    });
+  }
+  const list = questions.map((q) => `<li><a href="/questions/${q.slug}.html">${esc(q.title)}</a><br>${esc(q.answer)}</li>`).join("\n");
+  writePage("questions/index.html", frame({
+    title: "Questions people ask | Fork Commons",
+    description: "Short answers about running your own AI, free town meeting software and public records requests.",
+    kind: "project",
+    body: `${head("Fork Commons", "Questions people ask", "Short answers, with what each tool needs and what it cannot do yet.")}
+<section class="section"><div class="wrap"><div class="prose"><ul>
+${list}
+</ul></div></div></section>`,
+  }));
+}
+
 function llmsTxt(): string {
   const lines = entries.map((i) => {
     const page = pagePath(i);
@@ -435,6 +463,10 @@ function llmsTxt(): string {
 > Open source and openly licensed software for town halls, local newsrooms, public media, makers and neighbors. Run by Forkcommons, a Colorado nonprofit corporation. Its application for 501(c)(3) tax-exempt status is in process and not yet approved.
 
 All projects: ${urlFor("projects/index.html")}
+
+## Questions
+
+${questions.map((q) => `- ${q.title} ${q.answer} Page: ${urlFor(`questions/${q.slug}.html`)}`).join("\n")}
 
 ## Projects
 
@@ -457,6 +489,7 @@ for (const t of templates) {
   writePage(page, html, page === "index.html" ? organization : undefined);
 }
 directoryPage();
+questionPages();
 for (const p of paged) projectPage(p);
 notFoundPage();
 writeFileSync(join(out, "llms.txt"), llmsTxt());
