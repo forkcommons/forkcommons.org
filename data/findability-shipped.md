@@ -33,3 +33,15 @@ Each code change is undone by reverting its merge commit on main.
 - Cloudflare, townreporter.org, Security > Settings > AI Crawler and Agent access policies: Training and Agents set to Allow. Undo: set Training to Disallow and Agents to "Block on pages with ads", then Save.
 - Outreach: nothing sent yet. Reddit skipped by Scott's choice.
 - forkcommons/forkcommons.org PR 43 (ff44ac8): TownReporter version 0.9.1.
+
+## 2026-12-30: llms.txt files (text only)
+
+Undo any line: revert the merge commit.
+
+- forkcommons/CuePorch PR 407 (2abbec6)
+- forkcommons/time-will-bill PR 22 (ae44012), branch rebuild
+- scottconverse/civiccast PR 426 (6192203)
+- scottconverse/civiccast-lite PR 20 (c958954)
+- townlight/quorumrelay PR 10 (14c161f), plus one copy line in site/build.mjs
+- scottconverse/textflowkit PR 50 (deb426b)
+- forkcommons/towncompute PR 29 (4b55444): setup words in website/llms.txt
