@@ -15,3 +15,10 @@ Undo: revert the commit or pull request that added the Fork Commons link in that
 - local-ai-control-center: sitemap moved into landing/.
 - Undo: revert the commits dated 2026-12-28 in those three repositories.
 - Left: Google Search Console and Bing registration; phase 5 drafts not sent.
+
+## 2026-12-29: Google and Bing registration
+- Google Search Console: added domain properties forkcommons.org and townlight.org (both verified) and submitted each /sitemap.xml.
+- Bing Webmaster Tools: imported both from Search Console and submitted each /sitemap.xml. Bing has view-only access to Search Console.
+- DNS (Hostinger): one TXT record added at the apex of each domain, value starts google-site-verification=.
+- Undo: remove those two TXT records, remove the two properties in each tool, and remove bing.com access in the Google Account.
+- Not checked yet: whether Google or Bing has read the page lists or indexed pages.
