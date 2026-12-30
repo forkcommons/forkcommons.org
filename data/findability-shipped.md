@@ -22,3 +22,13 @@ Undo: revert the commit or pull request that added the Fork Commons link in that
 - DNS (Hostinger): one TXT record added at the apex of each domain, value starts google-site-verification=.
 - Undo: remove those two TXT records, remove the two properties in each tool, and remove bing.com access in the Google Account.
 - Not checked yet: whether Google or Bing has read the page lists or indexed pages.
+
+## 2026-12-29: findability site work
+Each code change is undone by reverting its merge commit on main.
+- townlight/townlight.github.io PR 55 (004e21e): llms.txt and software labels on townlight.org.
+- forkcommons/forkcommons.org PR 41 (d21f2d1): two old facts marked in the home page transcript.
+- forkcommons/towncompute PR 28 (af45314): llms.txt and software label on the website.
+- scottconverse/civiccast-brief PR 256 (ec9e507): sitemap.xml, robots.txt, llms.txt and truer home page words. Deployed to the Cloudflare Pages project civiccast-brief-home. Undo: revert, build the home page again and deploy it.
+- forkcommons/forkcommons.org PR 42 (0dbb746): three question pages, a Questions list and footer link.
+- Cloudflare, townreporter.org, Security > Settings > AI Crawler and Agent access policies: Training and Agents set to Allow. Undo: set Training to Disallow and Agents to "Block on pages with ads", then Save.
+- Outreach: nothing sent yet. Reddit skipped by Scott's choice.
