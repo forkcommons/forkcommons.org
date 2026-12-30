@@ -300,7 +300,7 @@
       "program": "local-news",
       "line": "A civic newsroom you run yourself: a public paper in front, an editor desk behind it.",
       "status": "live",
-      "version": "0.8.9",
+      "version": "0.9.1",
       "repo": "https://github.com/scottconverse/TownReporter",
       "live": "https://townreporter.org",
       "liveLabel": "townreporter.org",
