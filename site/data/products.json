@@ -653,7 +653,7 @@
       "role": "Shared intelligence",
       "line": "A shared AI hub that any organization runs on its own computers, under its own rules: a school, library, business group, co-op, nonprofit, club or town. Members get a private chat page; staff get a dashboard, allowances and usage receipts. Local machines answer first.",
       "status": "preview",
-      "version": "0.1.15",
+      "version": "0.2.0",
       "usesPlanned": true,
       "repo": "https://github.com/forkcommons/towncompute",
       "site": "https://forkcommons.github.io/towncompute/",
