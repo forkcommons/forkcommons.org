@@ -315,7 +315,7 @@ function agentPage(): void {
 <h2>You hold the switch</h2>
 <p>For Townlight and the other programs built to the ForkCommons standard:</p>
 <ul>
-<li>Agent access to your private work is off until a person issues an access key. The key can expire and can be cancelled.</li>
+<li>An agent gets no access key until a person issues one. The key can expire and can be cancelled.</li>
 <li>Keys let an agent read and draft. Publishing news, releasing records and changing who has access stay with people.</li>
 <li>Each call made with a key goes into a log.</li>
 <li>Reading what you already publish is on by default. Training AI models on it is off by default.</li>
