@@ -138,5 +138,50 @@
   "TownCompute (community AI)": {
     "released": 1,
     "next": 1
+  },
+  "TextFlowKit": {
+    "released": 3,
+    "next": 3,
+    "own": true
+  },
+  "Describer Workbench": {
+    "released": 3,
+    "next": 3,
+    "own": true
+  },
+  "CivicAvatar Studio": {
+    "released": 3,
+    "next": 3,
+    "own": true
+  },
+  "KimCad": {
+    "released": 3,
+    "next": 3,
+    "own": true
+  },
+  "ScadMill": {
+    "released": 3,
+    "next": 3,
+    "own": true
+  },
+  "PrintProof3D": {
+    "released": 3,
+    "next": 3,
+    "own": true
+  },
+  "Verdict": {
+    "released": 3,
+    "next": 3,
+    "own": true
+  },
+  "Siftwing": {
+    "released": 3,
+    "next": 3,
+    "own": true
+  },
+  "AgentSuite": {
+    "released": 3,
+    "next": 3,
+    "own": true
   }
 }

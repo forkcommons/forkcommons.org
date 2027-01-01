@@ -31,7 +31,8 @@ const licenses: Record<string, string> = JSON.parse(readFileSync(join(root, "dat
 const SITE = "https://forkcommons.org/";
 // Agent support per entry, copied from each repository's install-manifest.json.
 // released = level the current download ships; next = level merged in code for the next release.
-interface Agent { released: number; next: number }
+// own = the program's own MCP server is in its latest release; it does not use the standard's access keys.
+interface Agent { released: number; next: number; own?: boolean }
 const agents: Record<string, Agent> = JSON.parse(readFileSync(join(root, "data", "agent.json"), "utf8"));
 const CONTENT_SIGNAL = "search=yes, ai-input=yes, ai-train=no";
 const entries: Item[] = [...data.products, ...data.core, ...data.workshop, ...data.archive.map((a) => ({ ...a, status: "archived" as Status }))];
@@ -286,10 +287,10 @@ const organization = {
 };
 
 // ---------- agent support ----------
-const agentToday = (a: Agent): string => (a.released >= 3 ? "An agent can work in it" : a.released === 2 ? "An agent can install it and read its public data" : a.released === 1 ? "An agent can install it" : "Not yet");
+const agentToday = (a: Agent): string => (a.released >= 3 ? "An agent can work in it (MCP)" : a.released === 2 ? "An agent can install it and read its public data" : a.released === 1 ? "An agent can install it" : "Not yet");
 const agentNext = (a: Agent): string => (a.next <= a.released ? "" : a.next >= 3 ? "An agent can work in it, once you switch it on" : a.next === 2 ? "An agent can read its public data" : "An agent can install it");
 function agentPage(): void {
-  const named = entries.filter((i) => agents[i.name]);
+  const named = entries.filter((i) => agents[i.name]).sort((x, y) => Number(agents[y.name].own ?? false) - Number(agents[x.name].own ?? false));
   for (const name of Object.keys(agents)) if (!entries.some((i) => i.name === name)) throw new Error(`data/agent.json has "${name}", which is not in products.json`);
   const th = (t: string) => `<th role="columnheader" scope="col">${t}</th>`;
   const rows = named.map((i) => {
@@ -303,13 +304,16 @@ function agentPage(): void {
 <td role="cell" class="links"><a href="${esc(i.repo)}">Code</a></td>
 </tr>`;
   }).join("\n");
-  const body = `${head("For people who use AI agents", "Agent-friendly software. You hold the switch.", "Give your AI agent a Fork Commons program. This page says what it can do with each one today, and what comes in the next release.")}
+  const body = `${head("For people who use AI agents", "Agent-friendly software. You hold the switch.", "Give your AI agent a Fork Commons program. This page says what it can do with each one today, and what comes in the next release. Some work with agents now.")}
 <section class="section"><div class="wrap"><div class="prose">
-<h2>Today: your agent can install it</h2>
+<h2>Today: your agent can work in these</h2>
+<p>These have their own MCP (Model Context Protocol, the common plug between AI agents and software) connection in the current download: ${named.filter((i) => agents[i.name].own).map((i) => `<a href="${esc(i.repo)}">${esc(i.name)}</a>`).join(", ")}. Nothing connects until you add the program to your agent. Each one's code page says how, and what the agent can do.</p>
+<h2>Today: your agent can install these</h2>
 <p>The programs marked below publish an install file, <code>install-manifest.json</code>, in their code repository. It tells an agent what to download, how to check it and which commands to run. Point your agent at it.</p>
 <h2>Next release: your agent can work in it</h2>
-<p>Direct access through MCP (Model Context Protocol, the common plug between AI agents and software) is merged in the code of the programs marked below. It is not in their downloads yet.</p>
+<p>Direct access through MCP is merged in the code of more programs, marked below. It is not in their downloads yet.</p>
 <h2>You hold the switch</h2>
+<p>For Townlight and the other programs built to the ForkCommons standard:</p>
 <ul>
 <li>Agent access to your private work is off until a person issues an access key. The key can expire and can be cancelled.</li>
 <li>Keys let an agent read and draft. Publishing news, releasing records and changing who has access stay with people.</li>
@@ -327,7 +331,7 @@ ${rows}
 </div></section>`;
   writePage("agents.html", frame({
     title: "Agent-friendly open source software: Fork Commons",
-    description: "What AI agents can do with each Fork Commons program: install it today, and work in it in the next release, with a person holding the switch.",
+    description: "What AI agents can do with each Fork Commons program today and in the next release, with a person holding the switch.",
     kind: "project", body,
   }));
 }
