@@ -4,6 +4,14 @@
 
 All projects: https://forkcommons.org/projects/
 
+## AI agents
+
+Our main programs are built to be used with AI agents, with a person holding the switch. Training AI models on this site is not permitted (ai-train=no); reading it is.
+
+- What each program supports today and next: https://forkcommons.org/agents.html
+- Install files for agents: install-manifest.json at the root of a program's repository
+- Rules: https://github.com/forkcommons/.github/blob/main/docs/AGENT-READY-STANDARD.md
+
 ## Questions
 
 - How can a school, library or club run its own AI? Put TownCompute on a computer you control. Your people open a web page, sign in and chat. You set the rules for who gets in and how much each person can use. Page: https://forkcommons.org/questions/run-your-own-ai.html

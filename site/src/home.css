@@ -1012,3 +1012,11 @@
 .trust li + li {
   margin-top: 6px;
 }
+
+.hero-agent a { font-weight: 700; border-bottom: 3px solid var(--orange); }
+.agent-home { border-top: 4px solid var(--orange); border-bottom: 1px solid currentColor; }
+.agent-home-inner { display: grid; grid-template-columns: 1fr 1.2fr; gap: 28px 56px; align-items: start; padding-block: clamp(40px, 4.5vw, 72px); }
+.agent-home h2 { font: 700 clamp(34px, 3.4vw, 54px) / 1 var(--display); letter-spacing: -0.02em; margin: 12px 0 22px; }
+.agent-home ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 18px; font-size: 19px; }
+.agent-home li { border-left: 4px solid var(--orange); padding-left: 16px; }
+@media (max-width: 800px) { .agent-home-inner { grid-template-columns: 1fr; } }

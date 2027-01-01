@@ -389,7 +389,7 @@
       "program": "public-media",
       "line": "A smaller CivicCast for smaller stations: live meetings and recorded shows to cable, YouTube and your own viewer website.",
       "status": "preview",
-      "version": "0.1.0.16",
+      "version": "0.1.0.17",
       "repo": "https://github.com/scottconverse/civiccast-lite",
       "site": "https://scottconverse.github.io/civiccast-lite/",
       "docs": "https://github.com/scottconverse/civiccast-lite/blob/main/docs/USER-MANUAL.md"

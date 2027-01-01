@@ -29,6 +29,11 @@ interface PageWords { title: string; description: string; summary: string[]; nee
 const words: Record<string, PageWords> = JSON.parse(readFileSync(join(root, "data", "project-pages.json"), "utf8"));
 const licenses: Record<string, string> = JSON.parse(readFileSync(join(root, "data", "licenses.json"), "utf8"));
 const SITE = "https://forkcommons.org/";
+// Agent support per entry, copied from each repository's install-manifest.json.
+// released = level the current download ships; next = level merged in code for the next release.
+interface Agent { released: number; next: number }
+const agents: Record<string, Agent> = JSON.parse(readFileSync(join(root, "data", "agent.json"), "utf8"));
+const CONTENT_SIGNAL = "search=yes, ai-input=yes, ai-train=no";
 const entries: Item[] = [...data.products, ...data.core, ...data.workshop, ...data.archive.map((a) => ({ ...a, status: "archived" as Status }))];
 const slug = (name: string): string => name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 // Every live or released entry gets its own page.
@@ -280,8 +285,55 @@ const organization = {
   logo: `${SITE}assets/fork.svg`, sameAs: ["https://github.com/forkcommons", "https://github.com/townlight", "https://github.com/scottconverse"],
 };
 
+// ---------- agent support ----------
+const agentToday = (a: Agent): string => (a.released >= 3 ? "An agent can work in it" : a.released === 2 ? "An agent can install it and read its public data" : a.released === 1 ? "An agent can install it" : "Not yet");
+const agentNext = (a: Agent): string => (a.next <= a.released ? "" : a.next >= 3 ? "An agent can work in it, once you switch it on" : a.next === 2 ? "An agent can read its public data" : "An agent can install it");
+function agentPage(): void {
+  const named = entries.filter((i) => agents[i.name]);
+  for (const name of Object.keys(agents)) if (!entries.some((i) => i.name === name)) throw new Error(`data/agent.json has "${name}", which is not in products.json`);
+  const th = (t: string) => `<th role="columnheader" scope="col">${t}</th>`;
+  const rows = named.map((i) => {
+    const a = agents[i.name];
+    const href = pagePath(i) ? `/${pagePath(i)}` : i.site ?? i.repo;
+    return `<tr role="row">
+<td role="cell" class="name"><a class="pname" href="${esc(href)}">${esc(i.name)}</a></td>
+<td role="cell">${esc(groupsOf(i)[0].name)}</td>
+<td role="cell">${agentToday(a)}</td>
+<td role="cell">${agentNext(a) || "No change planned here"}</td>
+<td role="cell" class="links"><a href="${esc(i.repo)}">Code</a></td>
+</tr>`;
+  }).join("\n");
+  const body = `${head("For people who use AI agents", "Agent-friendly software. You hold the switch.", "Give your AI agent a Fork Commons program. This page says what it can do with each one today, and what comes in the next release.")}
+<section class="section"><div class="wrap"><div class="prose">
+<h2>Today: your agent can install it</h2>
+<p>The programs marked below publish an install file, <code>install-manifest.json</code>, in their code repository. It tells an agent what to download, how to check it and which commands to run. Point your agent at it.</p>
+<h2>Next release: your agent can work in it</h2>
+<p>Direct access through MCP (Model Context Protocol, the common plug between AI agents and software) is merged in the code of the programs marked below. It is not in their downloads yet.</p>
+<h2>You hold the switch</h2>
+<ul>
+<li>Agent access to your private work is off until a person issues an access key. The key can expire and can be cancelled.</li>
+<li>Keys let an agent read and draft. Publishing news, releasing records and changing who has access stay with people.</li>
+<li>Each call made with a key goes into a log.</li>
+<li>Reading what you already publish is on by default. Training AI models on it is off by default.</li>
+</ul>
+<p>These are the rules of the <a href="https://github.com/forkcommons/.github/blob/main/docs/AGENT-READY-STANDARD.md">ForkCommons Agent-Ready Standard</a>.</p>
+</div></div></section>
+<section class="section"><div class="wrap">
+<h2>Program by program</h2>
+<table class="ledger" role="table"><caption class="interior-sr-only">Agent support by program</caption><thead role="rowgroup"><tr role="row">${["Program", "Group", "In today's download", "In the next release", "Links"].map(th).join("")}</tr></thead><tbody role="rowgroup">
+${rows}
+</tbody></table>
+<p class="legend-note">Programs not listed here, including most Workshop tools, do not have agent support yet.</p>
+</div></section>`;
+  writePage("agents.html", frame({
+    title: "Agent-friendly open source software: Fork Commons",
+    description: "What AI agents can do with each Fork Commons program: install it today, and work in it in the next release, with a person holding the switch.",
+    kind: "project", body,
+  }));
+}
+
 // ---------- project pages ----------
-const FOOTER = '<footer class="site-footer"><div class="site-width"><div class="footer-top"><a class="wordmark" href="/"><img src="/assets/fork.svg" alt="" width="42" height="42">Fork Commons</a><nav aria-label="Footer navigation"><a href="/projects/">Projects</a><a href="/core.html">Shared core</a><a href="/workshop.html">Workshop</a><a href="/about.html">About</a><a href="/questions/">Questions</a><a href="/get-involved.html">Get involved</a></nav></div><div class="footer-bottom"><span>Forkcommons, a Colorado nonprofit corporation · 501(c)(3) application pending · Longmont, Colorado</span><div><a href="/get-involved.html#contact">Contact, security and privacy</a><a href="/credits.html">Image credits</a><a href="https://github.com/forkcommons">GitHub ↗</a></div></div></div></footer>';
+const FOOTER = '<footer class="site-footer"><div class="site-width"><div class="footer-top"><a class="wordmark" href="/"><img src="/assets/fork.svg" alt="" width="42" height="42">Fork Commons</a><nav aria-label="Footer navigation"><a href="/projects/">Projects</a><a href="/core.html">Shared core</a><a href="/workshop.html">Workshop</a><a href="/agents.html">Agents</a><a href="/about.html">About</a><a href="/questions/">Questions</a><a href="/get-involved.html">Get involved</a></nav></div><div class="footer-bottom"><span>Forkcommons, a Colorado nonprofit corporation · 501(c)(3) application pending · Longmont, Colorado</span><div><a href="/get-involved.html#contact">Contact, security and privacy</a><a href="/credits.html">Image credits</a><a href="https://github.com/forkcommons">GitHub ↗</a></div></div></div></footer>';
 // The shared frame for generated pages. Paths start at "/", so it works at any depth.
 function frame(o: { title: string; description: string; kind: string; body: string; script?: string; noindex?: boolean }): string {
   return `<!doctype html>
@@ -312,7 +364,7 @@ ${o.script ? `  <script src="/${o.script}" defer></script>\n` : ""}</head>
     <button class="theme-toggle" type="button" hidden><span aria-hidden="true">☾</span> Dark</button>
     <button class="menu-toggle" aria-controls="site-nav" aria-expanded="false" hidden>Menu <span aria-hidden="true">☰</span></button>
     <nav id="site-nav" class="site-nav" aria-label="Main navigation">
-      <a href="/projects/">Projects</a><a href="/#mission">Mission</a><a href="/community-ai.html">Community AI</a><a href="/about.html">About</a>
+      <a href="/projects/">Projects</a><a href="/#mission">Mission</a><a href="/agents.html">Agents</a><a href="/community-ai.html">Community AI</a><a href="/about.html">About</a>
       <a class="nav-action" href="/get-involved.html">Get involved <span aria-hidden="true">→</span></a>
     </nav>
   </div>
@@ -367,7 +419,7 @@ ${w.summary.map((p) => `<p>${esc(p)}</p>`).join("\n")}
 <dt>Status</dt><dd>${pill(status)}</dd>
 ${i.version ? `<dt>Version</dt><dd>${esc(i.version)}</dd>\n` : ""}<dt>License</dt><dd>${esc(license)}</dd>
 <dt>Price</dt><dd>No software license fee</dd>
-</dl>
+${agents[i.name] ? `<dt>AI agents</dt><dd><a href="/agents.html">${agentToday(agents[i.name])} today${agentNext(agents[i.name]) ? `. Next release: ${agentNext(agents[i.name]).toLowerCase()}` : ""}</a></dd>\n` : ""}</dl>
 <h3>Links</h3>
 <ul class="project-links">${links}</ul>
 </div>
@@ -464,6 +516,14 @@ function llmsTxt(): string {
 
 All projects: ${urlFor("projects/index.html")}
 
+## AI agents
+
+Our main programs are built to be used with AI agents, with a person holding the switch. Training AI models on this site is not permitted (ai-train=no); reading it is.
+
+- What each program supports today and next: ${urlFor("agents.html")}
+- Install files for agents: install-manifest.json at the root of a program's repository
+- Rules: https://github.com/forkcommons/.github/blob/main/docs/AGENT-READY-STANDARD.md
+
 ## Questions
 
 ${questions.map((q) => `- ${q.title} ${q.answer} Page: ${urlFor(`questions/${q.slug}.html`)}`).join("\n")}
@@ -489,11 +549,12 @@ for (const t of templates) {
   writePage(page, html, page === "index.html" ? organization : undefined);
 }
 directoryPage();
+agentPage();
 questionPages();
 for (const p of paged) projectPage(p);
 notFoundPage();
 writeFileSync(join(out, "llms.txt"), llmsTxt());
-writeFileSync(join(out, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`);
+writeFileSync(join(out, "robots.txt"), `User-agent: *\nContent-Signal: ${CONTENT_SIGNAL}\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`);
 writeFileSync(join(out, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemap.map((u) => `  <url><loc>${u}</loc></url>`).join("\n")}\n</urlset>\n`);
 for (const f of ["projects.js", "site.css", "interior.css", "home.css", "dark.css", "site.js", "interior.js", "home.js"]) copyFileSync(join(src, f), join(out, f));
 cpSync(join(src, "assets"), join(out, "assets"), { recursive: true });

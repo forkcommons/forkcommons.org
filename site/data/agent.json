@@ -1,0 +1,142 @@
+{
+  "Records": {
+    "released": 1,
+    "next": 3
+  },
+  "Meetings": {
+    "released": 1,
+    "next": 3
+  },
+  "Code": {
+    "released": 1,
+    "next": 3
+  },
+  "Zoning": {
+    "released": 1,
+    "next": 3
+  },
+  "Planning": {
+    "released": 1,
+    "next": 3
+  },
+  "Permitting": {
+    "released": 1,
+    "next": 3
+  },
+  "Inspections": {
+    "released": 1,
+    "next": 3
+  },
+  "Station": {
+    "released": 1,
+    "next": 3
+  },
+  "Access": {
+    "released": 1,
+    "next": 3
+  },
+  "Notice": {
+    "released": 1,
+    "next": 3
+  },
+  "Boards & Commissions": {
+    "released": 1,
+    "next": 3
+  },
+  "Contracts": {
+    "released": 1,
+    "next": 3
+  },
+  "Procurement": {
+    "released": 1,
+    "next": 3
+  },
+  "311": {
+    "released": 1,
+    "next": 3
+  },
+  "Budget": {
+    "released": 1,
+    "next": 3
+  },
+  "Communications": {
+    "released": 1,
+    "next": 3
+  },
+  "Courts": {
+    "released": 0,
+    "next": 3
+  },
+  "Data": {
+    "released": 1,
+    "next": 3
+  },
+  "Elections": {
+    "released": 1,
+    "next": 3
+  },
+  "Grants": {
+    "released": 1,
+    "next": 3
+  },
+  "HR": {
+    "released": 0,
+    "next": 3
+  },
+  "Legal": {
+    "released": 0,
+    "next": 3
+  },
+  "Library": {
+    "released": 1,
+    "next": 3
+  },
+  "Parks": {
+    "released": 1,
+    "next": 3
+  },
+  "Safety": {
+    "released": 0,
+    "next": 3
+  },
+  "Utilities": {
+    "released": 1,
+    "next": 3
+  },
+  "TownReporter": {
+    "released": 0,
+    "next": 2
+  },
+  "CivicCast Brief": {
+    "released": 1,
+    "next": 2
+  },
+  "CuePorch": {
+    "released": 1,
+    "next": 2
+  },
+  "CivicCast": {
+    "released": 1,
+    "next": 2
+  },
+  "CivicCast Lite": {
+    "released": 1,
+    "next": 3
+  },
+  "Time Will Bill": {
+    "released": 1,
+    "next": 3
+  },
+  "QuorumRelay": {
+    "released": 0,
+    "next": 3
+  },
+  "TownLight Core and Runtime": {
+    "released": 1,
+    "next": 1
+  },
+  "TownCompute (community AI)": {
+    "released": 1,
+    "next": 1
+  }
+}
